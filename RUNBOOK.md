@@ -50,3 +50,23 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 4. Écrire la fiche (voir docstring de `tools/make_enboucle.py`, exemple `clips/tests/test5_regles.json`). `cut_bottom` si le stream incruste du texte en bas.
 5. Rendu : `python3 tools/make_enboucle.py fiche.json out.mp4` (~1 min). Vérifier 4 images (début, effet, devine, fin).
 6. Exclure : nudité (y compris dans les jeux), contenu sexuel, haine, harcèlement, mineurs, drames privés.
+
+## Comptes (en cours de création par Mathieu)
+- TikTok @enboucle023 (secours @enboucle_023) — nom affiché « EN BOUCLE | Le meilleur d'Anyme ».
+- Bio TikTok : « Le meilleur d'Anyme. Encore et encore. ↻ / Média de clips indépendant, non officiel. »
+- YouTube « EN BOUCLE », @enboucle023. Description : « Bienvenue sur EN BOUCLE ↻ — Les moments les plus marquants d'Anyme023, racontés autrement. Réactions, séquences cultes, moments absurdes, discussions et extraits mémorables : on sélectionne les passages qui méritent de tourner en boucle. Un média indépendant consacré aux moments de live d'Anyme023. Cette chaîne n'est pas officielle et n'est pas affiliée à Anyme023. EN BOUCLE — Le meilleur d'Anyme. Encore et encore. »
+- Avatar = version verte (graphite sur #B5FF42), bannière YouTube = B « Bandeau ». Jamais le portrait d'Anyme dans l'habillage du compte.
+
+## Légendes et hashtags
+- Légende : 1re ligne = le moment précis (jamais la même phrase), puis « Le meilleur d'Anyme. Encore et encore. ↻ », puis « Média indépendant, non officiel. », puis les hashtags. Aucune intention ni fait inventé.
+- TikTok : 5 hashtags. #anyme023 #anyme TOUJOURS + 2 de catégorie + 1 de contexte.
+  - Réaction / fou rire : #reaction #twitchfr #clippinglife · Absurde : #humour #clipsdetwitch #twitchfr · GTA RP : #gtarp (+ #grandlinerp seulement si c'est vraiment ce serveur) #twitchfr · Discussion : #live #twitchfr #clipsdetwitch · Invité : #twitchfr + le hashtag de l'invité.
+- YouTube Shorts : 3 à 4 hashtags, ex. #Anyme023 #Anyme #TwitchFR #ClipsDeTwitch (variantes #Reaction, #Humour, #GTARP).
+- Exclus : #fyp #pourtoi #viral #tendance #shorts, et #gaming hors jeu vidéo.
+- Rotation contrôlée pendant les 2 semaines de test ; analyser vues issues de la recherche, termes de recherche, rétention, interactions.
+
+## Voix off (prochaine étape — en test)
+- Un DEUXIÈME PERSONNAGE qui réagit, pas une narration : voix masculine française originale, grave-médium, légèrement rauque, ironique, expressive, jamais une imitation d'Anyme.
+- 0 à 3 interventions par clip (aucune obligation), 0,5 à 2 s chacune, 1 à 5 mots (« Ah non… », « Il est parti. », « Personne n'était prêt. »).
+- Jamais pendant une phrase importante d'Anyme, jamais une répétition de ce qu'on vient d'entendre, jamais d'intention ou de fait inventé. Apporter une réaction, une contradiction ou une chute.
+- Test sur 10 clips : 3 ironiques, 3 réactions très courtes, 2 dramatiques, 2 sans voix. Comparer surtout la rétention.
