@@ -9,6 +9,7 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 - Une seule personne : Anyme023. Pas de partenariat demandé : on assume le risque, retrait immédiat si Anyme ou son équipe le demande.
 - But : aller vite. **5 clips par jour**, TikTok + YouTube Shorts, publication 100 % automatique (jamais de brouillon).
 - « Repost amélioré » : chaque clip apporte une vraie valeur ajoutée (accroche, mise en scène, effets narratifs, Devine la suite, plus tard voix off). Jamais d'astuce anti-détection (miroir, vitesse, son pitché).
+- Sources YouTube : circuit du Mac décrit dans sources/README.md (todo.txt écrit par la tâche, Mathieu lance REPLIK-sources.command le soir, sources dans la Release « sources »). Max 3 nouvelles entrées par jour dans todo.txt, vidéos d'Anyme (Anyme TV, etc.) de moins de 25 min ou passages précis.
 - Sources : Twitch en principal (clips + VOD, 100 % cloud : `tools/twitch_anyme.py`, `tools/twitch_dl.py`). YouTube (Anyme TV) en complément via le Mac de Mathieu, lancé à la main par lui le soir (à brancher plus tard).
 - Voix off survoltée : dernière grande évolution (pas avant validation des effets).
 
