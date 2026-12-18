@@ -19,7 +19,9 @@ Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé 
 - Voix off : la voix québécoise de référence (`tools/voix/ref_enboucle.wav`), TOUJOURS clonée avec `tools/voix_off.py` (jamais une autre voix, jamais VoiceDesign). Phrases courtes, rythmées, naturelles, pas de ton pub.
 - Prononciation : dictionnaire `tools/voix/prononciation.json` appliqué automatiquement (streamer = « strimé », subs = « seubs »…). Écrire les scripts en orthographe normale. Mathieu ajoute les mots au fil de l'eau ; si une prononciation douteuse apparaît (nom propre, anglicisme), la signaler dans le récap avec la graphie proposée, sans modifier le dictionnaire.
 - VÉRITÉ : la voix off ne dit QUE ce qu'on voit ou entend dans l'extrait (ou ce qui est sûr et vérifiable). Jamais d'information inventée pour enrichir le récit. Ton complice, jamais moqueur envers Anyme ou ses invités.
+- Pas de remplissage : la qualité du récit passe avant la quantité de voix off. Si un clip n'a besoin que d'une intro et d'une chute, on ne met pas de commentaire au milieu.
 - La chute : une phrase courte, drôle, qui correspond à ce qu'on voit (ex. « Moralité : même quand il ne stream pas… il stream. »).
+- Déclaration YouTube « contenu synthétique » = OUI (voix off générée par IA), décision du 18/12.
 - Sous-titres : voix off en bandeaux graphite / texte blanc ; parole d'Anyme au style habituel (1 mot vert). AUCUN passage parlé sans sous-titre.
 - Pas de badge EN BOUCLE pendant le clip : bandeau-titre discret en haut (sans logo) + barre de progression lime ; la signature EN BOUCLE n'apparaît QUE sur la carte de fin.
 - Effets : 1 MAXIMUM par clip, seulement s'il renforce une vraie réaction. Sticker placé automatiquement hors du visage et des sous-titres (`sticker` dans la fiche). SYSTEM ERROR = occasionnel (≈ 1 clip sur 5, quand « ça bugue »). Beaucoup de clips sans effet : la voix fait le travail.
