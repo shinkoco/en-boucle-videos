@@ -51,7 +51,10 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 5. Rendu : `python3 tools/make_enboucle.py fiche.json out.mp4` (~1 min). Vérifier 4 images (début, effet, devine, fin).
 6. Exclure : nudité (y compris dans les jeux), contenu sexuel, haine, harcèlement, mineurs, drames privés.
 
-## Comptes (en cours de création par Mathieu)
+## Comptes (créés le 18/12, connectés à Zernio)
+- Zernio : TikTok enboucle023 = `6b2559b1c2b14f710117cc47` ; YouTube enboucle023 = `6b2559c278b0ac9ac0b6c0ce`. NE JAMAIS publier sur les comptes Zernio de TELLR ni Partners in Vice.
+- Test de bout en bout réussi le 18/12 (clip 001 publié 17:30 TikTok / 17:35 YouTube).
+- TikTok : posts_create_post avec tiktokSettings {draft:false, privacyLevel PUBLIC_TO_EVERYONE, allowComment/Duet/Stitch true, contentPreviewConfirmed true, expressConsentGiven true}. YouTube : platformSpecificData {title ≤ 95 car., visibility public, categoryId "24", madeForKids false, containsSyntheticMedia false, firstComment, defaultLanguage "fr", defaultAudioLanguage "fr"} + tags SEO (≤ 15). Vidéo = URL raw GitHub (attendre le code 200).
 - TikTok @enboucle023 (secours @enboucle_023) — nom affiché « EN BOUCLE | Le meilleur d'Anyme ».
 - Bio TikTok (160 caractères max) : « Le meilleur d'Anyme023, remonté et raconté ↻ Accroches, sous-titres, arrêts sur image, Devine la suite. Média indépendant, non officiel. twitch.tv/anyme023 »
 - YouTube « EN BOUCLE », @enboucle023. Description : « Bienvenue sur EN BOUCLE ↻ — Les moments les plus marquants d'Anyme023, racontés autrement. Chaque clip est sélectionné puis remonté par nos soins : accroche et mise en contexte originales, sous-titres et mise en scène EN BOUCLE, arrêts sur image, réactions et « Devine la suite », un rythme pensé pour raconter le moment. Réactions, séquences cultes, moments absurdes, discussions et extraits mémorables : on sélectionne les passages qui méritent de tourner en boucle. Un média indépendant consacré aux moments de live d'Anyme023. Cette chaîne n'est pas officielle et n'est pas affiliée à Anyme023. Retrouve les lives d'Anyme sur twitch.tv/anyme023 (lien aussi dans la section Liens). EN BOUCLE — Le meilleur d'Anyme. Encore et encore. »

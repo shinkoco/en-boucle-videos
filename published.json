@@ -9,8 +9,14 @@
    "twitch_clip": "DiligentScaryTruffleSSSsss-jcj_qQseObqdgXIr",
    "effet": "sticker:choque",
    "format": "devine",
-   "tiktok": null,
-   "youtube": null,
+   "tiktok": {
+    "zernio_post": "6b255adb87084dfc78527dcd",
+    "publie": "2026-12-18T17:30"
+   },
+   "youtube": {
+    "zernio_post": "6b255adfbd279bb89f8607f9",
+    "publie": "2026-12-18T17:35"
+   },
    "test_bout_en_bout": true
   }
  ]
