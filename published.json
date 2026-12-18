@@ -1,1 +1,17 @@
-{"next_num": 1, "clips": []}
+{
+ "next_num": 2,
+ "clips": [
+  {
+   "num": 1,
+   "date": "2026-12-18",
+   "file": "clips/2026-12-18/enboucle_001.mp4",
+   "rubrique": "LE MOMENT",
+   "twitch_clip": "DiligentScaryTruffleSSSsss-jcj_qQseObqdgXIr",
+   "effet": "sticker:choque",
+   "format": "devine",
+   "tiktok": null,
+   "youtube": null,
+   "test_bout_en_bout": true
+  }
+ ]
+}
