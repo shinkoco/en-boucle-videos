@@ -1,0 +1,7 @@
+{
+ "_note": "Dictionnaire de prononciation de la voix off EN BOUCLE. Clé = mot écrit dans le script (insensible à la casse, mot entier), valeur = ce que la voix doit lire. Les sous-titres gardent toujours l'orthographe normale. Mathieu valide chaque ajout à l'oreille.",
+ "streamer": "strimé",
+ "streamé": "strimé",
+ "subs": "seubs",
+ "sub": "seub"
+}

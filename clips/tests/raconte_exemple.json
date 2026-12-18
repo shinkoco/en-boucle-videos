@@ -1,0 +1,106 @@
+{
+ "src": "stream.mp4",
+ "crop_x": 0.4,
+ "track": true,
+ "num": 2,
+ "speech": [
+  [
+   0.0,
+   1.4,
+   "Je suis désolé"
+  ],
+  [
+   1.4,
+   2.6,
+   "je reviens très vite"
+  ],
+  [
+   2.6,
+   3.9,
+   "On est *lancé* ? C'est quoi ?"
+  ],
+  [
+   8.1,
+   10.3,
+   "Non mais les gars, c'est pas *prévu*"
+  ],
+  [
+   10.5,
+   12.9,
+   "Je sors d'un tournage, là je suis sur un autre"
+  ],
+  [
+   13.2,
+   15.0,
+   "Je reviens très très vite"
+  ],
+  [
+   15.0,
+   16.1,
+   "Il y a des *projets*"
+  ],
+  [
+   16.1,
+   17.4,
+   "Merci pour les *subs* les gars"
+  ],
+  [
+   17.4,
+   19.3,
+   "Tu peux filmer les backstage"
+  ],
+  [
+   19.4,
+   21.2,
+   "Il y a un train de live qui s'affiche"
+  ],
+  [
+   21.3,
+   23.4,
+   "Et le *chat*, ça part en c…"
+  ]
+ ],
+ "title": "SON LIVE SE LANCE EN PLEIN TOURNAGE",
+ "rubrique": "RÉCIT",
+ "hook": "Son live se lance. Il est en plein tournage.",
+ "timeline": [
+  {
+   "clip": [
+    0,
+    8
+   ],
+   "vo": "vo/K1s.wav",
+   "vo_at": 0.4,
+   "vocap": "Anyme est en plein tournage. Il n'a pas prévu de streamer. Et pourtant… son live vient de se lancer."
+  },
+  {
+   "clip": [
+    8,
+    16.1
+   ]
+  },
+  {
+   "clip": [
+    16.1,
+    18.4
+   ],
+   "speed": 0.6,
+   "vo": "vo/K3b.wav",
+   "vo_at": 0.1,
+   "duck": 0.1,
+   "vocap": "Et pendant qu'il s'excuse… il remercie déjà les subs."
+  },
+  {
+   "clip": [
+    18.4,
+    23.4
+   ]
+  }
+ ],
+ "end_vo": "vo/K4.wav",
+ "end_vocap": "Moralité : même quand il ne stream pas… il stream.",
+ "sticker": {
+  "name": "malaise",
+  "at": 9.9
+ }
+}

@@ -278,11 +278,12 @@ def syserr_png(text, path):
 STICKERS = ["choque", "mort_de_rire", "ko", "suspect", "enerve", "en_larmes", "malaise", "404"]
 
 
-def sticker_pngs(name, tmp, tag):
+def sticker_pngs(name, tmp, tag, cx=None, cy=None, size=400):
     """Sticker (famille B) : 4 images pour l'apparition « pop » (0,2 s) + l'image finale.
     Placé à droite, sous le visage, dans la zone de sécurité, sans toucher aux sous-titres."""
     src = Image.open(os.path.join(HERE, "stickers", name + ".png")).convert("RGBA")
-    size, cx, cy = 400, SAFE_R - 200, 900  # centre du sticker
+    cx = SAFE_R - 200 if cx is None else cx  # centre du sticker (par défaut : à droite, sous le visage)
+    cy = 900 if cy is None else cy
     out = []
     for i, k in enumerate((0.45, 0.8, 1.12, 1.0)):
         im = canvas(); w = int(size * k)

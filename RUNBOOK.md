@@ -13,6 +13,20 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 - Sources : Twitch en principal (clips + VOD, 100 % cloud : `tools/twitch_anyme.py`, `tools/twitch_dl.py`). YouTube (Anyme TV) en complément via le Mac de Mathieu, lancé à la main par lui le soir (à brancher plus tard).
 - Voix off survoltée : dernière grande évolution (pas avant validation des effets).
 
+## FORMAT RACONTÉ — fait foi depuis le 18/12 au soir (remplace tout ce qui suit en cas de conflit)
+Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé « contenu non original » et retiré du Pour toi. EN BOUCLE devient un média qui RACONTE et COMMENTE les moments d'Anyme ; l'extrait sert d'illustration. Prototype validé : `clips/tests/raconte_exemple.json` (A5).
+- Structure : accroche courte (≤ 3 s) → voix off qui pose le contexte sur le début de l'extrait (son d'Anyme baissé) → Anyme seul, son plein, sous-titré → 1 commentaire éditorial ponctuel au milieu (souvent sur un ralenti 0,6) → chute mémorable dite sur la carte de fin. 25 à 45 s.
+- Voix off : la voix québécoise de référence (`tools/voix/ref_enboucle.wav`), TOUJOURS clonée avec `tools/voix_off.py` (jamais une autre voix, jamais VoiceDesign). Phrases courtes, rythmées, naturelles, pas de ton pub.
+- Prononciation : dictionnaire `tools/voix/prononciation.json` appliqué automatiquement (streamer = « strimé », subs = « seubs »…). Écrire les scripts en orthographe normale. Mathieu ajoute les mots au fil de l'eau ; si une prononciation douteuse apparaît (nom propre, anglicisme), la signaler dans le récap avec la graphie proposée, sans modifier le dictionnaire.
+- VÉRITÉ : la voix off ne dit QUE ce qu'on voit ou entend dans l'extrait (ou ce qui est sûr et vérifiable). Jamais d'information inventée pour enrichir le récit. Ton complice, jamais moqueur envers Anyme ou ses invités.
+- La chute : une phrase courte, drôle, qui correspond à ce qu'on voit (ex. « Moralité : même quand il ne stream pas… il stream. »).
+- Sous-titres : voix off en bandeaux graphite / texte blanc ; parole d'Anyme au style habituel (1 mot vert). AUCUN passage parlé sans sous-titre.
+- Pas de badge EN BOUCLE pendant le clip : bandeau-titre discret en haut (sans logo) + barre de progression lime ; la signature EN BOUCLE n'apparaît QUE sur la carte de fin.
+- Effets : 1 MAXIMUM par clip, seulement s'il renforce une vraie réaction. Sticker placé automatiquement hors du visage et des sous-titres (`sticker` dans la fiche). SYSTEM ERROR = occasionnel (≈ 1 clip sur 5, quand « ça bugue »). Beaucoup de clips sans effet : la voix fait le travail.
+- Choix des moments : RÉCENTS (moins de 7 jours de préférence) et peu repris ; jamais les grands classiques déjà repostés partout. Le moment doit avoir besoin d'être raconté (contexte, situation, chute).
+- Fabrication : script (2 à 3 phrases de voix off + chute) → `/tmp/qw/bin/python tools/voix_off.py vo "v1=…" "v2=…" "fin=…"` → fiche (docstring de `tools/make_raconte.py`) → `python3 tools/make_raconte.py fiche.json out.mp4` → vérifier 5 images (accroche, voix off, sticker éventuel, commentaire, fin) + durée des voix (chaque voix doit tenir dans son morceau : vo_at + durée ≤ (fin − début) / speed).
+- Installation voix (une fois par run) : `python3 -m venv /tmp/qw && /tmp/qw/bin/pip install -q qwen-tts` (le modèle ~4 Go se télécharge au premier appel, ~30 s par phrase sur CPU).
+
 ## Charte (template officiel validé le 18/12)
 - Canvas de référence : https://claude.ai/artifact/RkdVeniTQHouiH7Rm3opp6
 - Couleurs : vert acide #B5FF42, graphite #111318, blanc cassé #E9E9E9, violet #6657FF (rare).
@@ -81,8 +95,5 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
   - Premier commentaire : SEULEMENT si une vraie question suscite des réponses (« À sa place, tu aurais réagi comment ? », « Vous êtes d'accord avec lui ? », Devine la suite : « A ou B ? Tu as trois secondes pour choisir. »).
 - Analyse 2 semaines : vues issues de la recherche, termes de recherche, rétention, interactions.
 
-## Voix off (prochaine étape — en test)
-- Un DEUXIÈME PERSONNAGE qui réagit, pas une narration : voix masculine française originale, grave-médium, légèrement rauque, ironique, expressive, jamais une imitation d'Anyme.
-- 0 à 3 interventions par clip (aucune obligation), 0,5 à 2 s chacune, 1 à 5 mots (« Ah non… », « Il est parti. », « Personne n'était prêt. »).
-- Jamais pendant une phrase importante d'Anyme, jamais une répétition de ce qu'on vient d'entendre, jamais d'intention ou de fait inventé. Apporter une réaction, une contradiction ou une chute.
-- Test sur 10 clips : 3 ironiques, 3 réactions très courtes, 2 dramatiques, 2 sans voix. Comparer surtout la rétention.
+## Voix off
+Voir FORMAT RACONTÉ en haut (voix québécoise clonée, dictionnaire de prononciation). L'ancien projet de « deuxième personnage survolté » est abandonné.
