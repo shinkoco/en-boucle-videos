@@ -61,13 +61,20 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 - YouTube « EN BOUCLE », @enboucle023. Description : « Bienvenue sur EN BOUCLE ↻ — Les moments les plus marquants d'Anyme023, racontés autrement. Chaque clip est sélectionné puis remonté par nos soins : accroche et mise en contexte originales, sous-titres et mise en scène EN BOUCLE, arrêts sur image, réactions et « Devine la suite », un rythme pensé pour raconter le moment. Réactions, séquences cultes, moments absurdes, discussions et extraits mémorables : on sélectionne les passages qui méritent de tourner en boucle. Un média indépendant consacré aux moments de live d'Anyme023. Cette chaîne n'est pas officielle et n'est pas affiliée à Anyme023. Retrouve les lives d'Anyme sur twitch.tv/anyme023 (lien aussi dans la section Liens). EN BOUCLE — Le meilleur d'Anyme. Encore et encore. »
 - Avatar = version verte (graphite sur #B5FF42), bannière YouTube = B « Bandeau ». Jamais le portrait d'Anyme dans l'habillage du compte.
 
-## Légendes et hashtags
-- Légende : 1re ligne = le moment précis (jamais la même phrase), puis « Le meilleur d'Anyme. Encore et encore. ↻ », puis « Média indépendant, non officiel. », puis les hashtags. Aucune intention ni fait inventé.
-- TikTok : 5 hashtags. #anyme023 #anyme TOUJOURS + 2 de catégorie + 1 de contexte.
-  - Réaction / fou rire : #reaction #twitchfr #clippinglife · Absurde : #humour #clipsdetwitch #twitchfr · GTA RP : #gtarp (+ #grandlinerp seulement si c'est vraiment ce serveur) #twitchfr · Discussion : #live #twitchfr #clipsdetwitch · Invité : #twitchfr + le hashtag de l'invité.
-- YouTube Shorts : 3 à 4 hashtags, ex. #Anyme023 #Anyme #TwitchFR #ClipsDeTwitch (variantes #Reaction, #Humour, #GTARP).
-- Exclus : #fyp #pourtoi #viral #tendance #shorts, et #gaming hors jeu vidéo.
-- Rotation contrôlée pendant les 2 semaines de test ; analyser vues issues de la recherche, termes de recherche, rétention, interactions.
+## Légendes et hashtags (modèles validés le 18/12 — font foi)
+- Ton : chaque texte donne envie de voir le moment SANS raconter la chute. Jamais de phrase générique (« Vous n'êtes pas prêts »), jamais d'intention ou de fait inventé. 0 ou 1 emoji, seulement s'il apporte quelque chose (😭 gênant/drôle, 💀 absurde).
+- Légende TikTok (BROUILLON) :
+  [1 phrase courte qui présente le moment, avec un angle]
+  (ligne vide) Le meilleur d'Anyme. Encore et encore. ↻
+  (ligne vide) #anyme023 #anyme + 2 à 3 hashtags du contenu réel (4 à 5 au total).
+  PAS de « média indépendant, non officiel » dans les légendes (c'est dans la bio).
+- Familles de hashtags : Réaction #reaction #twitchfr · Humour #humour #twitchfr · Débat #debat #twitchfr · GTA RP #gtarp #roleplay · Insolite #insolite #twitchfr. Exclus : #fyp #pourtoi #viral #tendance #shorts.
+- YouTube Short :
+  - Titre : « Anyme » au début, naturel, descriptif, sans surenchère (95 car. max, pas besoin de les remplir).
+  - Description : 1 phrase sur le moment / ligne vide / « Le meilleur d'Anyme. Encore et encore. ↻ » / ligne vide / « Ses lives : https://www.twitch.tv/anyme023 » / ligne vide / 3 hashtags (#Anyme023 #Anyme + 1 ciblé). La mention non officielle reste dans la description de la chaîne, pas dans chaque vidéo.
+  - Mots-clés : ~10 adaptés au clip (anyme, anyme023, anyme twitch, clip anyme, best of anyme, twitch français, streamer français, [sujet], [invité éventuel]).
+  - Premier commentaire : SEULEMENT si une vraie question suscite des réponses (« À sa place, tu aurais réagi comment ? », « Vous êtes d'accord avec lui ? », Devine la suite : « A ou B ? Tu as trois secondes pour choisir. »).
+- Analyse 2 semaines : vues issues de la recherche, termes de recherche, rétention, interactions.
 
 ## Voix off (prochaine étape — en test)
 - Un DEUXIÈME PERSONNAGE qui réagit, pas une narration : voix masculine française originale, grave-médium, légèrement rauque, ironique, expressive, jamais une imitation d'Anyme.
