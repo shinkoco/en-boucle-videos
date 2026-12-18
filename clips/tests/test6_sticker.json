@@ -1,0 +1,61 @@
+{
+ "src": "regles.mp4",
+ "start": 3.6,
+ "end": 29.5,
+ "crop_x": 0.66,
+ "num": 1,
+ "rubrique": "LE MOMENT",
+ "hook": "Il teste le simulateur de douleurs de règles. En live.",
+ "captions": [
+  [
+   4.0,
+   6.6,
+   "Trois, deux…"
+  ],
+  [
+   6.7,
+   8.5,
+   "*Un* !"
+  ],
+  [
+   11.0,
+   12.6,
+   "Oh c'est *chaud*"
+  ],
+  [
+   12.6,
+   13.4,
+   "c'est chaud"
+  ],
+  [
+   13.4,
+   14.6,
+   "OK, OK…"
+  ],
+  [
+   22.8,
+   28.5,
+   "Je *survis*"
+  ]
+ ],
+ "devine": {
+  "at": 8.7,
+  "secs": 3,
+  "question": "Il tient combien de temps ?",
+  "a": "Il arrache tout direct",
+  "b": "Il tient jusqu'au bout"
+ },
+ "cut_bottom": 0.15,
+ "effects": [
+  {
+   "type": "freeze",
+   "at": 11.65,
+   "secs": 0.4
+  },
+  {
+   "type": "sticker",
+   "name": "ko",
+   "at": 13.8
+  }
+ ]
+}

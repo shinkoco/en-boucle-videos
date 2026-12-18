@@ -275,6 +275,22 @@ def syserr_png(text, path):
     im.save(path)
 
 
+STICKERS = ["choque", "mort_de_rire", "ko", "suspect", "enerve", "en_larmes", "malaise", "404"]
+
+
+def sticker_pngs(name, tmp, tag):
+    """Sticker (famille B) : 4 images pour l'apparition « pop » (0,2 s) + l'image finale.
+    Placé à droite, sous le visage, dans la zone de sécurité, sans toucher aux sous-titres."""
+    src = Image.open(os.path.join(HERE, "stickers", name + ".png")).convert("RGBA")
+    size, cx, cy = 400, SAFE_R - 200, 900  # centre du sticker
+    out = []
+    for i, k in enumerate((0.45, 0.8, 1.12, 1.0)):
+        im = canvas(); w = int(size * k)
+        im.alpha_composite(src.resize((w, w)), (cx - w // 2, cy - w // 2))
+        path = os.path.join(tmp, f"{tag}_{i}.png"); im.save(path); out.append(path)
+    return out
+
+
 def rawframe(src, t, cx, cb, out):
     k = 1 - cb
     run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t}", "-i", src, "-frames:v", "1", "-vf",
@@ -311,6 +327,18 @@ def main(spec_path, out):
             syserr_png(f["text"], P(f"err{i}.png"))
             read = min(4.5, max(3.0, 1.5 + 0.4 * len(f["text"].split())))  # lecture : 3 s mini, ~0,4 s/mot, 4,5 s maxi
             errs.append((P(f"err{i}.png"), f["at"], f.get("secs") or read))
+        elif f["type"] == "sticker":  # choisi par Claude selon la réaction réelle (image + son), jamais sur un simple mot
+            assert f["name"] in STICKERS, f["name"]
+            fr = sticker_pngs(f["name"], tmp, f"st{i}")
+            d = f.get("secs", 1.6)
+            for j, p in enumerate(fr[:3]):
+                errs.append((p, f["at"] + j * 0.05, 0.05))
+            errs.append((fr[3], f["at"] + 0.15, d - 0.15))
+    kinds = [f["type"] for f in fx]
+    if "sticker" in kinds and "system_error" in kinds:
+        raise SystemExit("sticker et SYSTEM ERROR occupent la même zone : choisir l'un ou l'autre")
+    if kinds.count("sticker") > 1:
+        raise SystemExit("1 sticker maximum par clip")
     stops = [("freeze", f["at"], f.get("secs", 0.4)) for f in fx if f["type"] == "freeze"]
     if spec.get("devine"):
         stops.append(("devine", spec["devine"]["at"], spec["devine"].get("secs", 3.0)))

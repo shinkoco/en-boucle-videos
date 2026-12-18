@@ -32,6 +32,7 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 - Freeze frame : 0,4 s, noir et blanc + léger zoom, au pic de la réaction (pic de volume du son près de la phrase).
 - SYSTEM ERROR : texte original, court, drôle, contextuel (ex. « DOULEUR.EXE a cessé de fonctionner »). Reste à l'écran 3 s mini, ~0,4 s par mot, 4,5 s MAXI (doit ponctuer, pas interrompre).
 - Flash couleur : 1 maximum, < 150 ms, jamais répété (pas de stroboscope).
+- Stickers (bibliothèque officielle, famille B, `tools/stickers/`) : choque, mort_de_rire, ko, suspect, enerve, en_larmes, malaise, 404. 1 maximum par clip, compté dans les 2 effets, jamais avec SYSTEM ERROR (même zone). Choisi selon la réaction RÉELLE (regarder les images et écouter), jamais sur un simple mot de la transcription. Apparition « pop » 0,2 s, ~1,6 s à l'écran.
 - Chaos Meter : reporté. Plus tard : format LE CHAOS uniquement, ≤ 25 % des publications.
 - Test 2 semaines : styles alternés sur des clips DIFFÉRENTS (jamais 2 versions du même extrait). Comparer les médianes (rétention 3 s, durée moyenne, complétion, relectures, commentaires/vues) dans le HUB.
 
