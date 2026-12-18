@@ -309,7 +309,7 @@ def main(spec_path, out):
     for i, f in enumerate(fx):
         if f["type"] == "system_error":
             syserr_png(f["text"], P(f"err{i}.png"))
-            read = max(3.0, 1.5 + 0.4 * len(f["text"].split()))  # temps de lecture : 3 s mini, ~0,4 s par mot
+            read = min(4.5, max(3.0, 1.5 + 0.4 * len(f["text"].split())))  # lecture : 3 s mini, ~0,4 s/mot, 4,5 s maxi
             errs.append((P(f"err{i}.png"), f["at"], f.get("secs") or read))
     stops = [("freeze", f["at"], f.get("secs", 0.4)) for f in fx if f["type"] == "freeze"]
     if spec.get("devine"):
