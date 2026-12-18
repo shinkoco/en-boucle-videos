@@ -326,20 +326,19 @@ def main(spec_path, out):
         if f["type"] == "system_error":
             syserr_png(f["text"], P(f"err{i}.png"))
             read = min(4.5, max(3.0, 1.5 + 0.4 * len(f["text"].split())))  # lecture : 3 s mini, ~0,4 s/mot, 4,5 s maxi
-            errs.append((P(f"err{i}.png"), f["at"], f.get("secs") or read))
+            errs.append({"at": f["at"], "frames": [(P(f"err{i}.png"), 0.0, f.get("secs") or read)]})
         elif f["type"] == "sticker":  # choisi par Claude selon la réaction réelle (image + son), jamais sur un simple mot
             assert f["name"] in STICKERS, f["name"]
             fr = sticker_pngs(f["name"], tmp, f"st{i}")
             d = f.get("secs", 1.6)
-            for j, p in enumerate(fr[:3]):
-                errs.append((p, f["at"] + j * 0.05, 0.05))
-            errs.append((fr[3], f["at"] + 0.15, d - 0.15))
+            errs.append({"at": f["at"], "frames": [(p, j * 0.05, 0.05) for j, p in enumerate(fr[:3])] + [(fr[3], 0.15, d - 0.15)]})
     kinds = [f["type"] for f in fx]
     if "sticker" in kinds and "system_error" in kinds:
         raise SystemExit("sticker et SYSTEM ERROR occupent la même zone : choisir l'un ou l'autre")
     if kinds.count("sticker") > 1:
         raise SystemExit("1 sticker maximum par clip")
-    stops = [("freeze", f["at"], f.get("secs", 0.4)) for f in fx if f["type"] == "freeze"]
+    st_at = [round(f["at"], 2) for f in fx if f["type"] == "sticker"]  # gel un peu plus long quand le sticker y apparaît
+    stops = [("freeze", f["at"], f.get("secs") or (0.6 if round(f["at"], 2) in st_at else 0.4)) for f in fx if f["type"] == "freeze"]
     if spec.get("devine"):
         stops.append(("devine", spec["devine"]["at"], spec["devine"].get("secs", 3.0)))
     stops.sort(key=lambda x: x[1])
@@ -351,10 +350,15 @@ def main(spec_path, out):
         for p, a, b in caps:
             if b > t0 and a < t1:
                 L.append((p, max(0, a - t0), min(t1, b) - t0))
-        for p, a, d in errs:
-            rest = d - frz.get(round(a, 2), 0)  # la part déjà montrée pendant l'arrêt sur image
-            if a + rest > t0 and a < t1:
-                L.append((p, max(0, a - t0), min(t1, a + rest) - t0))
+        for ef in errs:  # SYSTEM ERROR / sticker : s'il démarre sur un arrêt sur image, il commence PENDANT le gel
+            sh = frz.get(round(ef["at"], 2), 0)
+            for p, off, dur in ef["frames"]:
+                a, b = max(off, sh), off + dur  # temps de l'effet après le gel
+                if b <= a:
+                    continue
+                sa, sb = ef["at"] + a - sh, ef["at"] + b - sh  # en temps source
+                if sb > t0 and sa < t1:
+                    L.append((p, max(0, sa - t0), min(t1, sb) - t0))
         return L
 
     parts, t0 = [], s
@@ -363,7 +367,7 @@ def main(spec_path, out):
         if kind == "freeze":
             x_at = keys[-1][1] if keys else cx
             rawframe(spec["src"], t, x_at, cb, P(f"raw{i}.png"))
-            pngs = [(P("base.png"), 0, d)] + [(p, 0, d) for p, a, b in caps if a <= t < b] + [(p, 0, d) for p, a, _ in errs if abs(a - t) < 0.05]
+            pngs = [(P("base.png"), 0, d)] + [(p, 0, d) for p, a, b in caps if a <= t < b] + [(p, off, min(off + dur, d)) for ef in errs if abs(ef["at"] - t) < 0.05 for p, off, dur in ef["frames"] if off < d]
             freeze_clip(P(f"raw{i}.png"), d, pngs, P(f"f{i}.mp4")); parts.append(P(f"f{i}.mp4"))
         elif kind == "devine":
             run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.05", "-i", P(f"p{i}.mp4"), "-frames:v", "1", "-update", "1", P(f"dvf{i}.png")])

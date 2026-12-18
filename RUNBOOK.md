@@ -33,6 +33,13 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 - SYSTEM ERROR : texte original, court, drôle, contextuel (ex. « DOULEUR.EXE a cessé de fonctionner »). Reste à l'écran 3 s mini, ~0,4 s par mot, 4,5 s MAXI (doit ponctuer, pas interrompre).
 - Flash couleur : 1 maximum, < 150 ms, jamais répété (pas de stroboscope).
 - Stickers (bibliothèque officielle, famille B, `tools/stickers/`) : choque, mort_de_rire, ko, suspect, enerve, en_larmes, malaise, 404. 1 maximum par clip, compté dans les 2 effets, jamais avec SYSTEM ERROR (même zone). Choisi selon la réaction RÉELLE (regarder les images et écouter), jamais sur un simple mot de la transcription. Apparition « pop » 0,2 s, ~1,6 s à l'écran.
+- Arrêt sur image + effet : le sticker ou SYSTEM ERROR démarre PENDANT le gel (même `at`), puis reste quand le mouvement reprend. Gel 0,6 s avec un sticker, 0,4 s avec SYSTEM ERROR.
+- ALTERNANCE (décidée le 18/12) — le contenu décide d'abord :
+  - SYSTEM ERROR = quand « ça bugue » : raisonnement improbable, logique perdue, échec absurde, Anyme qui plante (texte drôle et original).
+  - Sticker = émotion pure et lisible : rire, choc, colère, larmes, malaise, K.O.
+  - Aucun effet = quand le moment se suffit (la réaction parle seule).
+  - Équilibre sur les 5 clips du jour : environ 2 SYSTEM ERROR, 2 stickers, 1 sans effet. Jamais le même type d'effet 2 clips de suite, jamais le même sticker 2 fois le même jour.
+  - Noter l'effet utilisé dans published.json (`effet`: system_error | sticker:<nom> | aucun) pour l'analyse des 2 semaines.
 - Chaos Meter : reporté. Plus tard : format LE CHAOS uniquement, ≤ 25 % des publications.
 - Test 2 semaines : styles alternés sur des clips DIFFÉRENTS (jamais 2 versions du même extrait). Comparer les médianes (rétention 3 s, durée moyenne, complétion, relectures, commentaires/vues) dans le HUB.
 
