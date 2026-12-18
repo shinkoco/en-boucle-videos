@@ -53,7 +53,7 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 
 ## Comptes (en cours de création par Mathieu)
 - TikTok @enboucle023 (secours @enboucle_023) — nom affiché « EN BOUCLE | Le meilleur d'Anyme ».
-- Bio TikTok (160 caractères max) : « Le meilleur d'Anyme023, remonté et raconté ↻ Accroches, sous-titres, arrêts sur image, Devine la suite. Média indépendant, non officiel. Lives : twitch.tv/anyme023 »
+- Bio TikTok (160 caractères max) : « Le meilleur d'Anyme023, remonté et raconté ↻ Accroches, sous-titres, arrêts sur image, Devine la suite. Média indépendant, non officiel. twitch.tv/anyme023 »
 - YouTube « EN BOUCLE », @enboucle023. Description : « Bienvenue sur EN BOUCLE ↻ — Les moments les plus marquants d'Anyme023, racontés autrement. Chaque clip est sélectionné puis remonté par nos soins : accroche et mise en contexte originales, sous-titres et mise en scène EN BOUCLE, arrêts sur image, réactions et « Devine la suite », un rythme pensé pour raconter le moment. Réactions, séquences cultes, moments absurdes, discussions et extraits mémorables : on sélectionne les passages qui méritent de tourner en boucle. Un média indépendant consacré aux moments de live d'Anyme023. Cette chaîne n'est pas officielle et n'est pas affiliée à Anyme023. Retrouve les lives d'Anyme sur twitch.tv/anyme023 (lien aussi dans la section Liens). EN BOUCLE — Le meilleur d'Anyme. Encore et encore. »
 - Avatar = version verte (graphite sur #B5FF42), bannière YouTube = B « Bandeau ». Jamais le portrait d'Anyme dans l'habillage du compte.
 
