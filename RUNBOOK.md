@@ -21,7 +21,7 @@ Le 19/12, les 5 clips étaient du gameplay GTA et des captures d'écran où on n
 - Modèle à suivre : 023 TEAM (son visage en gros plan, moments IRL, accroche courte au-dessus de sa tête).
 - La QUALITÉ avant le nombre : s'il n'y a que 2 ou 3 bons moments, on publie 2 ou 3 clips, jamais 5 clips moyens. Zéro bon moment = zéro clip (le dire dans le récap).
 - Jamais deux fois le même moment (vérifier published.json ET les prototypes de clips/tests/).
-- YouTube (19/12) : chaîne PRINCIPALE @Anyme0233 + Anyme TV. Priorité aux NOUVEAUTÉS (une vidéo sortie la veille passe en premier), puis aux ANCIENS CARTONS (≥ 1 M de vues). On prend leurs MEILLEURS MOMENTS comme les clippeurs : mode « top » du script du Mac (courbe « Les plus revus »), voir sources/README.md.
+- YouTube (19/12) : chaîne PRINCIPALE @Anyme0233 + Anyme TV. Priorité aux NOUVEAUTÉS (une vidéo sortie la veille passe en premier), puis aux ANCIENS CARTONS (≥ 500 k vues sur la chaîne principale). On prend leurs MEILLEURS MOMENTS comme les clippeurs : mode « top » du script du Mac (courbe « Les plus revus »), voir sources/README.md.
 - Vidéos sur un clash ou un drama entre créateurs (ex. Byilhan) : uniquement les moments drôles, la voix off ne prend jamais parti et ne se moque de personne.
 
 ## FORMAT RACONTÉ — fait foi depuis le 18/12 au soir (remplace tout ce qui suit en cas de conflit)

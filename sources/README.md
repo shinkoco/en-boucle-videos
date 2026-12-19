@@ -17,5 +17,5 @@ Ligne `id | lien | top | N` : le Mac lit la courbe « Les plus revus » de YouTu
 
 ## Priorités (Mathieu, 19/12)
 1. Les NOUVEAUTÉS : toute nouvelle vidéo de la chaîne principale ou d'Anyme TV, ajoutée le jour même en `top` (4 ou 5 moments).
-2. Les ANCIENS CARTONS : vidéos déjà très vues (≥ 1 M de vues sur la principale, ≥ 400 k sur Anyme TV), en `top` 3, en piochant dans les plus vues non encore traitées.
+2. Les ANCIENS CARTONS : vidéos déjà très vues (≥ 500 k vues sur la principale, ≥ 400 k sur Anyme TV), en `top` 3, en piochant dans les plus vues non encore traitées.
 Exclure les clips musicaux officiels. Max 3 nouvelles lignes par jour (1 nouveauté prioritaire + anciens cartons).
