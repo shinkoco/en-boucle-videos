@@ -13,6 +13,15 @@ Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni 
 - Sources : Twitch en principal (clips + VOD, 100 % cloud : `tools/twitch_anyme.py`, `tools/twitch_dl.py`). YouTube (Anyme TV) en complément via le Mac de Mathieu, lancé à la main par lui le soir (à brancher plus tard).
 - Voix off survoltée : dernière grande évolution (pas avant validation des effets).
 
+## RÈGLE N°1 — Mathieu, 19/12/2026 (NON NÉGOCIABLE, prime sur tout le reste)
+Le 19/12, les 5 clips étaient du gameplay GTA et des captures d'écran où on ne voyait pas Anyme : tous supprimés. PLUS JAMAIS ÇA.
+- ON VOIT ANYME : son visage bien visible sur au moins 80 % du clip ET sur la première image (miniature). Interdit : gameplay seul (GTA ou autre jeu), captures d'écran, écran de chat, clip sans sa tête. Un passage de jeu n'est accepté que si sa facecam est grande et que c'est SA réaction qui fait le clip.
+- SOURCES, dans cet ordre : 1) les vidéos YouTube d'Anyme (Anyme TV, vlogs, IRL, sorties, avec Léa et ses potes), récupérées via le script du Mac (Release « sources ») ; 2) Twitch, UNIQUEMENT des moments drôles où on voit sa tête (facecam ou IRL).
+- DRÔLE OU RIEN : fou rire, chute, moment absurde, réaction forte. Vérifier qu'il se passe vraiment quelque chose dans les 3 premières secondes. Un moment « moyen » est rejeté.
+- Modèle à suivre : 023 TEAM (son visage en gros plan, moments IRL, accroche courte au-dessus de sa tête).
+- La QUALITÉ avant le nombre : s'il n'y a que 2 ou 3 bons moments, on publie 2 ou 3 clips, jamais 5 clips moyens. Zéro bon moment = zéro clip (le dire dans le récap).
+- Jamais deux fois le même moment (vérifier published.json ET les prototypes de clips/tests/).
+
 ## FORMAT RACONTÉ — fait foi depuis le 18/12 au soir (remplace tout ce qui suit en cas de conflit)
 Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé « contenu non original » et retiré du Pour toi. EN BOUCLE devient un média qui RACONTE et COMMENTE les moments d'Anyme ; l'extrait sert d'illustration. Prototype validé : `clips/tests/raconte_exemple.json` (A5).
 - Structure : accroche courte (≤ 3 s) → voix off qui pose le contexte sur le début de l'extrait (son d'Anyme baissé) → Anyme seul, son plein, sous-titré → 1 commentaire éditorial ponctuel au milieu (souvent sur un ralenti 0,6) → chute mémorable dite sur la carte de fin. 25 à 45 s.
