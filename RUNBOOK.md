@@ -82,6 +82,10 @@ Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé 
 5. Rendu : `python3 tools/make_enboucle.py fiche.json out.mp4` (~1 min). Vérifier 4 images (début, effet, devine, fin).
 6. Exclure : nudité (y compris dans les jeux), contenu sexuel, haine, harcèlement, mineurs, drames privés.
 
+## YOUTUBE AUSSI EN « BROUILLON » (Mathieu, 19/12 au soir — prime sur toute mention de publication programmée YouTube)
+- Chaîne trop neuve : TOUT arrive en brouillon, YouTube compris. Chaque Short est envoyé tout de suite en PRIVÉ (publish_now + platformSpecificData.visibility = "private"), avec titre, description, tags, miniature et réglages complets. JAMAIS public, jamais programmé. Mathieu le passe lui-même en public au créneau conseillé.
+- Le récap donne pour chaque clip : le créneau conseillé, le lien YouTube Studio de la vidéo privée et la légende TikTok.
+
 ## Plateformes (décision du 19/12)
 - On reste sur TikTok et YouTube uniquement. Quand la monétisation sera atteinte : passage à des vidéos d'1 minute ou plus (TikTok Creator Rewards) et ouverture d'une Page Facebook (mêmes vidéos). Pas de X ni d'Instagram pour l'instant.
 
