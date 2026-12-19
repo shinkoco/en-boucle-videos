@@ -1,5 +1,5 @@
 {
- "next_num": 8,
+ "next_num": 9,
  "clips": [
   {
    "num": 1,
@@ -188,12 +188,41 @@
    "creneau": "2026-12-19 16:30",
    "valide_par": "Mathieu (19/12, 11:03)",
    "tiktok": {
-    "erreur": "Spam_risk_too_many_pending_share (brouillons du matin encore en attente) — à renvoyer"
+    "mode": "publié à la main par Mathieu (limite de brouillons TikTok)"
    },
    "youtube": {
     "zernio_post": "6b2657329fadd34825046876",
     "programme": "2026-12-19 16:30"
    }
+  },
+  {
+   "num": 8,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_008.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "XJlNGwZiX8E",
+   "extrait": "top2 (34,6 s → 77,2 s)",
+   "titre_source": "ANYME ASTERIX PARK (Anyme TV)",
+   "effet": "aucun",
+   "voix_off": [
+    "Parc Astérix, première attraction. Anyme a l'air très confiant.",
+    "Spoiler : c'était pas pour les petits.",
+    "Moralité : à Astérix… c'est le manège qui a gagné."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#parcasterix",
+    "#leaelui",
+    "#fourire"
+   ],
+   "creneau": "2026-12-19 18:45",
+   "valide_par": "Mathieu (19/12, 11:29)",
+   "tiktok": {
+    "mode": "publié à la main par Mathieu (limite de brouillons TikTok)"
+   },
+   "youtube": {}
   }
  ]
 }
