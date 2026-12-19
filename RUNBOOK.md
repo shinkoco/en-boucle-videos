@@ -82,6 +82,9 @@ Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé 
 5. Rendu : `python3 tools/make_enboucle.py fiche.json out.mp4` (~1 min). Vérifier 4 images (début, effet, devine, fin).
 6. Exclure : nudité (y compris dans les jeux), contenu sexuel, haine, harcèlement, mineurs, drames privés.
 
+## Plateformes (décision du 19/12)
+- On reste sur TikTok et YouTube uniquement. Quand la monétisation sera atteinte : passage à des vidéos d'1 minute ou plus (TikTok Creator Rewards) et ouverture d'une Page Facebook (mêmes vidéos). Pas de X ni d'Instagram pour l'instant.
+
 ## Comptes (créés le 18/12, connectés à Zernio)
 - Zernio : TikTok enboucle023 = `6b2559b1c2b14f710117cc47` ; YouTube enboucle023 = `6b2559c278b0ac9ac0b6c0ce`. NE JAMAIS publier sur les comptes Zernio de TELLR ni Partners in Vice.
 - Test du 18/12 : clip 001 publié en direct sur TikTok par erreur (non distribué, compte neuf) ; Mathieu le supprime à la main (l'API ne permet pas de supprimer sur TikTok) et il a été renvoyé en brouillon. YouTube publié le 18/12 à 17:35.
