@@ -33,6 +33,7 @@ Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé 
 - VÉRITÉ : la voix off ne dit QUE ce qu'on voit ou entend dans l'extrait (ou ce qui est sûr et vérifiable). Jamais d'information inventée pour enrichir le récit. Ton complice, jamais moqueur envers Anyme ou ses invités.
 - Pas de remplissage : la qualité du récit passe avant la quantité de voix off. Si un clip n'a besoin que d'une intro et d'une chute, on ne met pas de commentaire au milieu.
 - La chute : une phrase courte, drôle, qui correspond à ce qu'on voit (ex. « Moralité : même quand il ne stream pas… il stream. »).
+- MINIATURE (style A validé le 19/12) : `python3 tools/make_miniature.py source.mp4 <temps> <crop_x> "3 à 6 MOTS" clips/AAAA-MM-JJ/miniature_NNN.jpg A <zoom 1.1-1.2>` : le visage d'Anyme au pic de sa réaction (bouche ouverte, mains sur la tête, fou rire), net, centré ; texte en haut en bandeaux vert acide, qui intrigue sans donner la chute. Envoyée au Short YouTube via media_items[].thumbnail (URL raw GitHub). Vérifier l'image avant envoi (visage dégagé, pas flou).
 - Déclaration YouTube « contenu synthétique » = OUI (voix off générée par IA), décision du 18/12.
 - Sous-titres : voix off en bandeaux graphite / texte blanc ; parole d'Anyme au style habituel (1 mot vert). AUCUN passage parlé sans sous-titre.
 - Pas de badge EN BOUCLE pendant le clip : bandeau-titre discret en haut (sans logo) + barre de progression lime ; la signature EN BOUCLE n'apparaît QUE sur la carte de fin.
