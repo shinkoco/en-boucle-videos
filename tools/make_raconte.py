@@ -5,7 +5,7 @@ Fiche JSON :
   "src": "stream.mp4", "crop_x": 0.4, "cut_bottom": 0.0, "track": true,
   "num": 2, "rubrique": "RACONTÉ", "hook": "Il lance son live sans le vouloir.",
   "title": "LIVE LANCÉ PAR ACCIDENT",            # bandeau discret, tout le long (pas de logo)
-  "timeline": [                                  # morceaux de la source, dans l'ordre
+  "timeline": [                                  # morceaux de la source, dans l'ordre ; "crop_x"/"track" possibles par morceau (plusieurs personnes : cadrer sur Anyme)
     {"clip": [0, 8], "speed": 1.0, "duck": 0.15, "vo": "vo/A1.wav", "vo_at": 0.3, "vocap": "texte"},
     {"clip": [8, 23.4]}                          # sans vo : son d'Anyme plein, sous-titres de sa parole
   ],
@@ -138,7 +138,7 @@ def main(spec_path, out):
             scx, scy, ssz = sticker_spot(P("stf.png"))
             fr = M.sticker_pngs(st["name"], tmp, "st", scx, scy, ssz); o = st["at"] - a; dd = st.get("secs", 1.6)
             L += [(p, o + j * 0.05, o + j * 0.05 + 0.05) for j, p in enumerate(fr[:3])] + [(fr[3], o + 0.15, min(b - a, o + dd))]
-        last_keys = M.piece(src, a, b, cx, L, P(f"raw{i}.mp4"), follow, cb)
+        last_keys = M.piece(src, a, b, seg.get("crop_x", cx), L, P(f"raw{i}.mp4"), seg.get("track", follow), cb)
         # vitesse + mixage : son d'Anyme baissé sous la voix off
         duck = seg.get("duck", 0.15 if vo else 1.0)
         fa = f"[0:a]volume={duck}" + (f",atempo={sp}" if sp != 1.0 else "") + "[a0]"

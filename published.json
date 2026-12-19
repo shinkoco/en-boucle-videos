@@ -1,5 +1,5 @@
 {
- "next_num": 7,
+ "next_num": 8,
  "clips": [
   {
    "num": 1,
@@ -162,6 +162,33 @@
     "titre": "Anyme découvre un groupe de furries dans GTA 6"
    },
    "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
+  },
+  {
+   "num": 7,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_007.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "vyGfXk6LN4A",
+   "extrait": "top3 (24,8 s → 66,6 s)",
+   "titre_source": "MEETING MY NEW GIRLFRIEND (MARTINIQUE VLOG)",
+   "effet": "aucun",
+   "voix_off": [
+    "En Martinique, Anyme croise des gars du coin… et une voix lui dit quelque chose.",
+    "Le gars dont il écoute les sons… était juste devant lui.",
+    "Moralité : en Martinique, la star… c'était pas lui."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#vlog",
+    "#martinique",
+    "#fourire"
+   ],
+   "creneau": "2026-12-19 17:30",
+   "valide_par": "Mathieu (19/12, 11:03)",
+   "tiktok": {},
+   "youtube": {}
   }
  ]
 }
