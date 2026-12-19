@@ -22,6 +22,7 @@ Le 19/12, les 5 clips étaient du gameplay GTA et des captures d'écran où on n
 - La QUALITÉ avant le nombre : s'il n'y a que 2 ou 3 bons moments, on publie 2 ou 3 clips, jamais 5 clips moyens. Zéro bon moment = zéro clip (le dire dans le récap).
 - Jamais deux fois le même moment (vérifier published.json ET les prototypes de clips/tests/).
 - YouTube (19/12) : chaîne PRINCIPALE @Anyme0233 + Anyme TV. Priorité aux NOUVEAUTÉS (une vidéo sortie la veille passe en premier), puis aux ANCIENS CARTONS (≥ 500 k vues sur la chaîne principale). On prend leurs MEILLEURS MOMENTS comme les clippeurs : mode « top » du script du Mac (courbe « Les plus revus »), voir sources/README.md.
+- VEILLE (19/12) : `python3 tools/veille.py > /tmp/veille.json` liste les derniers Shorts de 023 TEAM, Anyme_CLIP023, La_Twitcherie_FR et des Shorts d'Anyme TV. Sert UNIQUEMENT au REPÉRAGE (quels moments marchent en ce moment, souvent repris par plusieurs chaînes = moment fort). On ne télécharge JAMAIS leurs montages : on retrouve l'ORIGINAL (vidéo YouTube d'Anyme → ligne `top` dans todo.txt avec plus de moments ; clip Twitch d'Anyme ; VOD Twitch) et on fait NOTRE version racontée. Si un moment est déjà partout, notre récit doit apporter un angle en plus.
 - Vidéos sur un clash ou un drama entre créateurs (ex. Byilhan) : uniquement les moments drôles, la voix off ne prend jamais parti et ne se moque de personne.
 
 ## FORMAT RACONTÉ — fait foi depuis le 18/12 au soir (remplace tout ce qui suit en cas de conflit)
