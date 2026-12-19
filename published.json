@@ -187,8 +187,13 @@
    ],
    "creneau": "2026-12-19 17:30",
    "valide_par": "Mathieu (19/12, 11:03)",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "erreur": "Spam_risk_too_many_pending_share (brouillons du matin encore en attente) — à renvoyer"
+   },
+   "youtube": {
+    "zernio_post": "6b2657329fadd34825046876",
+    "programme": "2026-12-19 17:30"
+   }
   }
  ]
 }
