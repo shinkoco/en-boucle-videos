@@ -1,0 +1,85 @@
+{
+ "src": "dl/excuses.mp4",
+ "crop_x": 0.38,
+ "track": false,
+ "rubrique": "RÉCIT",
+ "hook": "Live lancé par erreur. Il faut un coupable.",
+ "title": "LES EXCUSES DU CAMÉRAMAN",
+ "timeline": [
+  {
+   "clip": [
+    0,
+    7.9
+   ],
+   "vo": "vo/e1.wav",
+   "vo_at": 0.3,
+   "vocap": "Son live s'est lancé alors qu'il n'avait rien prévu. Anyme désigne le coupable : son caméraman."
+  },
+  {
+   "clip": [
+    7.9,
+    33.8
+   ]
+  }
+ ],
+ "speech": [
+  [
+   0.6,
+   4.6,
+   "Tu vas t'excuser aux gens, tu viens ici"
+  ],
+  [
+   4.1,
+   7.0,
+   "Tu dis pardon, j'ai appuyé sur un *mauvais* bouton"
+  ],
+  [
+   8.9,
+   12.5,
+   "Tu vas t'excuser à mon *chat*, tout immédiatement"
+  ],
+  [
+   12.5,
+   14.4,
+   "Y a pas de live ce soir les gars"
+  ],
+  [
+   14.4,
+   16.4,
+   "Je suis désolé, j'ai un *tournage*"
+  ],
+  [
+   16.4,
+   19.5,
+   "Excuse-toi ! Pardon, pardon…"
+  ],
+  [
+   19.6,
+   22.4,
+   "Pardon Anyme ? Non, pas *moi* !"
+  ],
+  [
+   22.4,
+   25.6,
+   "Pardon Tati ? Pas ma *mère* !"
+  ],
+  [
+   25.7,
+   28.6,
+   "Pardon qui ? Mais non, le *chat* !"
+  ],
+  [
+   28.7,
+   30.5,
+   "Bordel les gars…"
+  ],
+  [
+   30.6,
+   33.0,
+   "Il est désolé, y a pas de *live* ce soir"
+  ]
+ ],
+ "end_vo": "vo/efin.wav",
+ "end_vocap": "Moralité : il n'y a pas de live ce soir. Enfin… presque.",
+ "num": 4
+}

@@ -1,0 +1,56 @@
+{
+ "src": "dl/base.mp4",
+ "crop_x": 0.5,
+ "track": false,
+ "cut_bottom": 0.2,
+ "rubrique": "RÉCIT",
+ "hook": "Il sauve un furry. Il découvre la suite.",
+ "title": "LE GROUPE DE FURRIES",
+ "timeline": [
+  {
+   "clip": [
+    0,
+    8.2
+   ],
+   "vo": "vo/b1.wav",
+   "vo_at": 0.3,
+   "vocap": "Dans GTA 6, Anyme fuit la police. Avec le furry qu'il vient de sauver."
+  },
+  {
+   "clip": [
+    21,
+    36.5
+   ]
+  }
+ ],
+ "speech": [
+  [
+   21.1,
+   23.0,
+   "Y a des *renforts* ? Pourquoi ?"
+  ],
+  [
+   26.1,
+   28.0,
+   "Quoi ? J'ai sauvé le *furry* ?"
+  ],
+  [
+   30.8,
+   32.5,
+   "Quoi ? Un *groupe* de furries !"
+  ],
+  [
+   33.0,
+   34.4,
+   "Oh, le *dream* !"
+  ],
+  [
+   34.6,
+   36.4,
+   "C'est le jeu de l'*année* !"
+  ]
+ ],
+ "end_vo": "vo/bfin.wav",
+ "end_vocap": "Il voulait sauver un furry. Il a trouvé toute la famille.",
+ "num": 6
+}

@@ -1,0 +1,67 @@
+{
+ "src": "dl/mains.mp4",
+ "crop_x": 0.5,
+ "track": false,
+ "cut_bottom": 0.2,
+ "rubrique": "RÉCIT",
+ "hook": "Les agents visent un furry. Anyme arrive.",
+ "title": "ANYME SAUVE UN FURRY",
+ "timeline": [
+  {
+   "clip": [
+    0,
+    9
+   ],
+   "vo": "vo/m1.wav",
+   "vo_at": 0.3,
+   "vocap": "Dans GTA 6, des agents tiennent un furry en joue. Anyme regarde la scène."
+  },
+  {
+   "clip": [
+    20.4,
+    29.2
+   ]
+  },
+  {
+   "clip": [
+    30.3,
+    41
+   ]
+  }
+ ],
+ "speech": [
+  [
+   20.5,
+   23.6,
+   "Quatre pattes en l'air, *regardez*"
+  ],
+  [
+   24.5,
+   26.1,
+   "Merci pour le sub frérot"
+  ],
+  [
+   27.1,
+   28.8,
+   "Wouah, *arrêtez* !"
+  ],
+  [
+   30.4,
+   31.9,
+   "Mais les mains en l'air le *furry* !"
+  ],
+  [
+   34.3,
+   38.8,
+   "Ouais, j'*aide* le furry"
+  ],
+  [
+   39.3,
+   40.9,
+   "Mais bien *évidemment* que je vais t'aider"
+  ]
+ ],
+ "end_vo": "vo/mfin.wav",
+ "end_vocap": "Moralité : dans GTA 6, il a choisi son camp. Celui du furry.",
+ "num": 2
+}

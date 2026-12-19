@@ -1,0 +1,45 @@
+{
+ "src": "dl/sapin.mp4",
+ "crop_x": 0.45,
+ "track": false,
+ "cut_bottom": 0.1,
+ "rubrique": "RÉCIT",
+ "hook": "La commu envoie ses sapins. Un seul le fait craquer.",
+ "title": "LE SAPIN DE LA COMMU",
+ "timeline": [
+  {
+   "clip": [
+    0,
+    10
+   ],
+   "vo": "vo/s1.wav",
+   "vo_at": 0.3,
+   "vocap": "Anyme fait défiler les sapins de Noël envoyés par sa communauté. Puis il tombe sur cette vidéo."
+  },
+  {
+   "clip": [
+    10,
+    30
+   ]
+  }
+ ],
+ "speech": [
+  [
+   23.3,
+   26.0,
+   "Oh le *sapin* de m…"
+  ],
+  [
+   26.0,
+   28.9,
+   "Oh là là le sapin, le *sapin*"
+  ]
+ ],
+ "sticker": {
+  "name": "mort_de_rire",
+  "at": 16.0
+ },
+ "end_vo": "vo/sfin.wav",
+ "end_vocap": "Il cherchait le plus beau sapin. Il a trouvé le plus drôle.",
+ "num": 3
+}

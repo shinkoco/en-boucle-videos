@@ -1,5 +1,5 @@
 {
- "next_num": 2,
+ "next_num": 7,
  "clips": [
   {
    "num": 1,
@@ -18,6 +18,110 @@
     "publie": "2026-12-18T17:35"
    },
    "test_bout_en_bout": true
+  },
+  {
+   "num": 2,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_002.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "twitch",
+   "twitch_clip": "TallPolishedRutabagaPupper-QYSxy0kbKMmzfvhB",
+   "effet": "aucun",
+   "script": "Dans GTA 6, des agents tiennent un furry en joue. Anyme regarde la scène. / Moralité : dans GTA 6, il a choisi son camp. Celui du furry.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#gtarp",
+    "#twitchfr",
+    "#humourtwitch"
+   ],
+   "creneau": "12:30",
+   "tiktok": {},
+   "youtube": {}
+  },
+  {
+   "num": 3,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_003.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "twitch",
+   "twitch_clip": "AlertTastyAlligatorKreygasm-zqWW5O8qfwrWwaQk",
+   "effet": "sticker:mort_de_rire",
+   "script": "Anyme fait défiler les sapins de Noël envoyés par sa communauté. Puis il tombe sur cette vidéo. / Il cherchait le plus beau sapin. Il a trouvé le plus drôle.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#fourire",
+    "#momentdrole"
+   ],
+   "creneau": "15:30",
+   "tiktok": {},
+   "youtube": {}
+  },
+  {
+   "num": 4,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_004.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "twitch",
+   "twitch_clip": "RepleteEmpathicClipsmomCoolStoryBob-3KT6Y2O20BUpTqCR",
+   "effet": "aucun",
+   "script": "Son live s'est lancé alors qu'il n'avait rien prévu. Anyme désigne le coupable : son caméraman. / Moralité : il n'y a pas de live ce soir. Enfin… presque.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#twitchfr",
+    "#humourtwitch",
+    "#momentdrole"
+   ],
+   "creneau": "18:30",
+   "tiktok": {},
+   "youtube": {}
+  },
+  {
+   "num": 5,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_005.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "twitch",
+   "twitch_clip": "GlamorousViscousLatteCoolCat-QOTalf4vdUS-2vxd",
+   "effet": "sticker:suspect",
+   "script": "Anyme roule tranquillement dans GTA 6. Puis une passante croise sa portière. / Il s'excuse en anglais, puis en français… puis plus du tout. / Pour lui, c'était de l'autodéfense.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#gtarp",
+    "#clipsdetwitch",
+    "#wtf"
+   ],
+   "creneau": "20:30",
+   "tiktok": {},
+   "youtube": {}
+  },
+  {
+   "num": 6,
+   "date": "2026-12-19",
+   "file": "clips/2026-12-19/enboucle_006.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "twitch",
+   "twitch_clip": "WrongYawningGnatResidentSleeper-iF5fNXYFDBAXD6mc",
+   "effet": "aucun",
+   "script": "Dans GTA 6, Anyme fuit la police. Avec le furry qu'il vient de sauver. / Il voulait sauver un furry. Il a trouvé toute la famille.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#gtarp",
+    "#insolite",
+    "#momentinsolite"
+   ],
+   "creneau": "22:30",
+   "tiktok": {},
+   "youtube": {}
   }
  ]
 }

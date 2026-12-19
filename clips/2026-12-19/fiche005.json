@@ -1,0 +1,72 @@
+{
+ "src": "dl/portiere.mp4",
+ "crop_x": 0.5,
+ "track": false,
+ "cut_bottom": 0.12,
+ "rubrique": "RÉCIT",
+ "hook": "Une portière. Une passante. Zéro regret.",
+ "title": "LE COUP DE PORTIÈRE",
+ "timeline": [
+  {
+   "clip": [
+    0,
+    9
+   ],
+   "vo": "vo/p1.wav",
+   "vo_at": 0.3,
+   "vocap": "Anyme roule tranquillement dans GTA 6. Puis une passante croise sa portière."
+  },
+  {
+   "clip": [
+    9,
+    11.2
+   ]
+  },
+  {
+   "clip": [
+    11.2,
+    14.0
+   ],
+   "speed": 0.6,
+   "vo": "vo/p2.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Il s'excuse en anglais, puis en français… puis plus du tout."
+  },
+  {
+   "clip": [
+    14,
+    30
+   ]
+  }
+ ],
+ "speech": [
+  [
+   9.6,
+   10.6,
+   "*Sorry*"
+  ],
+  [
+   22.6,
+   24.0,
+   "Ça rentre en *boitant*"
+  ],
+  [
+   26.1,
+   28.0,
+   "Ah mais elle voulait me casser la gueule"
+  ],
+  [
+   28.0,
+   29.9,
+   "Excuse-moi, *autodéfense*"
+  ]
+ ],
+ "sticker": {
+  "name": "suspect",
+  "at": 27.6
+ },
+ "end_vo": "vo/pfin.wav",
+ "end_vocap": "Pour lui, c'était de l'autodéfense.",
+ "num": 5
+}
