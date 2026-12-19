@@ -1,0 +1,108 @@
+{
+ "updated": "2026-12-19T09:45:00+01:00",
+ "date_label": "Samedi 19 décembre",
+ "alerts": [],
+ "channel": {
+  "headline": [
+   "EN BOUCLE :",
+   "5 clips racontés prêts"
+  ],
+  "summary": "5 Shorts YouTube programmés (12:30 → 22:30) et 5 brouillons TikTok envoyés à Mathieu. Sources : clips Twitch d'Anyme (Release Mac vide).",
+  "kpis": [
+   {
+    "platform": "TikTok",
+    "label": "Brouillons",
+    "detail": "à publier à la main",
+    "value": null,
+    "unit": "vues",
+    "bar": 0
+   },
+   {
+    "platform": "YouTube",
+    "label": "Shorts programmés",
+    "detail": "5 aujourd'hui",
+    "value": null,
+    "unit": "vues",
+    "bar": 0
+   }
+  ],
+  "followers": {
+   "label": "Abonnés",
+   "value": null,
+   "goal": null
+  },
+  "today": [
+   {
+    "time": "12:30",
+    "platform": "YouTube",
+    "title": "Anyme sauve un furry dans GTA 6",
+    "status": "programmé"
+   },
+   {
+    "time": "12:30",
+    "platform": "TikTok",
+    "title": "Anyme sauve un furry dans GTA 6 (brouillon, à publier à la main)",
+    "status": "programmé"
+   },
+   {
+    "time": "15:30",
+    "platform": "YouTube",
+    "title": "Anyme craque devant le sapin d'un viewer",
+    "status": "programmé"
+   },
+   {
+    "time": "15:30",
+    "platform": "TikTok",
+    "title": "Anyme craque devant le sapin d'un viewer (brouillon, à publier à la main)",
+    "status": "programmé"
+   },
+   {
+    "time": "18:30",
+    "platform": "YouTube",
+    "title": "Anyme exige des excuses de son caméraman",
+    "status": "programmé"
+   },
+   {
+    "time": "18:30",
+    "platform": "TikTok",
+    "title": "Anyme exige des excuses de son caméraman (brouillon, à publier à la main)",
+    "status": "programmé"
+   },
+   {
+    "time": "20:30",
+    "platform": "YouTube",
+    "title": "Anyme et le coup de portière dans GTA 6",
+    "status": "programmé"
+   },
+   {
+    "time": "20:30",
+    "platform": "TikTok",
+    "title": "Anyme et le coup de portière dans GTA 6 (brouillon, à publier à la main)",
+    "status": "programmé"
+   },
+   {
+    "time": "22:30",
+    "platform": "YouTube",
+    "title": "Anyme découvre un groupe de furries dans GTA 6",
+    "status": "programmé"
+   },
+   {
+    "time": "22:30",
+    "platform": "TikTok",
+    "title": "Anyme découvre un groupe de furries dans GTA 6 (brouillon, à publier à la main)",
+    "status": "programmé"
+   }
+  ],
+  "upcoming": [
+   {
+    "day": "Ce soir",
+    "text": "Mac : 3 nouvelles vidéos Anyme TV dans sources/todo.txt"
+   }
+  ],
+  "notes": [
+   "Format raconté : voix québécoise clonée sur les 5 clips.",
+   "SYSTEM ERROR indisponible dans make_raconte.py : effets = 2 stickers, 3 sans effet.",
+   "Prononciation à vérifier : « furry », « GTA 6 »."
+  ]
+ }
+}

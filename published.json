@@ -37,8 +37,15 @@
     "#humourtwitch"
    ],
    "creneau": "12:30",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "brouillon": "6b2642a29b849cb855e658f9",
+    "creneau_conseille": "12:30"
+   },
+   "youtube": {
+    "zernio_post": "6b2642db29daefbdf8297e39",
+    "programme": "2026-12-19T12:30+01:00",
+    "titre": "Anyme sauve un furry dans GTA 6"
+   }
   },
   {
    "num": 3,
@@ -57,8 +64,15 @@
     "#momentdrole"
    ],
    "creneau": "15:30",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "brouillon": "6b2642b3150e48749af6b8b0",
+    "creneau_conseille": "15:30"
+   },
+   "youtube": {
+    "zernio_post": "6b2642dc3b38898d7bbf664a",
+    "programme": "2026-12-19T15:30+01:00",
+    "titre": "Anyme craque devant le sapin d'un viewer"
+   }
   },
   {
    "num": 4,
@@ -78,8 +92,15 @@
     "#momentdrole"
    ],
    "creneau": "18:30",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "brouillon": "6b2642b62274c15748c0c794",
+    "creneau_conseille": "18:30"
+   },
+   "youtube": {
+    "zernio_post": "6b2642dc2274c15748c0c841",
+    "programme": "2026-12-19T18:30+01:00",
+    "titre": "Anyme exige des excuses de son caméraman"
+   }
   },
   {
    "num": 5,
@@ -99,8 +120,15 @@
     "#wtf"
    ],
    "creneau": "20:30",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "brouillon": "6b2642bb29daefbdf8297dbd",
+    "creneau_conseille": "20:30"
+   },
+   "youtube": {
+    "zernio_post": "6b2642dc2274c15748c0c847",
+    "programme": "2026-12-19T20:30+01:00",
+    "titre": "Anyme et le coup de portière dans GTA 6"
+   }
   },
   {
    "num": 6,
@@ -120,8 +148,15 @@
     "#momentinsolite"
    ],
    "creneau": "22:30",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "brouillon": "6b2642bfb8c590105b526ea9",
+    "creneau_conseille": "22:30"
+   },
+   "youtube": {
+    "zernio_post": "6b2642dd2274c15748c0c850",
+    "programme": "2026-12-19T22:30+01:00",
+    "titre": "Anyme découvre un groupe de furries dans GTA 6"
+   }
   }
  ]
 }
