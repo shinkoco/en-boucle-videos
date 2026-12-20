@@ -1,5 +1,5 @@
 {
- "next_num": 9,
+ "next_num": 10,
  "clips": [
   {
    "num": 1,
@@ -228,6 +228,32 @@
     "programme": "2026-12-19 18:45",
     "miniature": "clips/2026-12-19/miniature_008.jpg"
    }
+  },
+  {
+   "num": 9,
+   "date": "2026-12-20",
+   "file": "clips/2026-12-20/enboucle_009.mp4",
+   "format": "raconte",
+   "source": "twitch",
+   "twitch_clip": "AffluentHilariousBaguetteCharlieBitMe-KsnFxJxHaEF3ufov",
+   "extrait": "0 → 28,4 s (live du 13/12)",
+   "effet": "aucun",
+   "voix_off": [
+    "Anyme en costard, version présentateur télé. Et ce soir, il est sans pitié.",
+    "Puis arrive un don. Un abonné qui fait des clips… sur Anyme.",
+    "Moralité : nous aussi, on fait des clips sur Anyme… mais on n'a rien demandé."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#twitchfr",
+    "#humourtwitch",
+    "#momentdrole"
+   ],
+   "creneau_conseille": "2026-12-20 12:30",
+   "miniature": "clips/2026-12-20/miniature_009.jpg",
+   "tiktok": {},
+   "youtube": {}
   }
  ]
 }

@@ -1,0 +1,79 @@
+{
+ "src": "(Twitch) AffluentHilariousBaguetteCharlieBitMe-KsnFxJxHaEF3ufov",
+ "src_ref": "Twitch AffluentHilariousBaguetteCharlieBitMe-KsnFxJxHaEF3ufov (live du 13/12)",
+ "crop_x": 0.45,
+ "track": true,
+ "num": 9,
+ "rubrique": "RÉCIT",
+ "hook": "Il demande à Anyme de reposter ses clips",
+ "title": "ANYME LIT LES DONS EN COSTARD",
+ "speech": [
+  [
+   6.2,
+   7.4,
+   "J'ai raté énormément de *choses*"
+  ],
+  [
+   7.5,
+   9.1,
+   "C'est quoi ta montre ? C'est une *Rolex*"
+  ],
+  [
+   9.4,
+   10.7,
+   "Toi t'as pas les sous, *dégage*"
+  ],
+  [
+   21.8,
+   24.9,
+   "« Salut Anyme, je fais des clips sur toi, faudrait les *republier* et les aimer »"
+  ],
+  [
+   25.3,
+   26.9,
+   "Euh non… non *désolé*"
+  ],
+  [
+   27.0,
+   28.2,
+   "Trop *bas de gamme*"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    0,
+    5.6
+   ],
+   "vo": "vo/a1.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Anyme en costard, version présentateur télé. Et ce soir, il est sans pitié."
+  },
+  {
+   "clip": [
+    6.2,
+    10.9
+   ]
+  },
+  {
+   "clip": [
+    16.8,
+    21.7
+   ],
+   "vo": "vo/a2.wav",
+   "vo_at": 0.2,
+   "duck": 0.15,
+   "vocap": "Puis arrive un don. Un abonné qui fait des clips… sur Anyme."
+  },
+  {
+   "clip": [
+    21.7,
+    28.4
+   ]
+  }
+ ],
+ "end_vo": "vo/fin.wav",
+ "end_vocap": "Moralité : nous aussi, on fait des clips sur Anyme… mais on n'a rien demandé.",
+ "end_secs": 5.8
+}
