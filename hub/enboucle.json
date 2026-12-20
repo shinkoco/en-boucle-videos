@@ -1,13 +1,18 @@
 {
- "updated": "2026-12-19T09:45:00+01:00",
- "date_label": "Samedi 19 décembre",
- "alerts": [],
+ "updated": "2026-12-20T05:35:00+01:00",
+ "date_label": "Dimanche 20 décembre",
+ "alerts": [
+  {
+   "level": "warning",
+   "text": "TikTok refuse les brouillons (trop de brouillons en attente) : importer la vidéo 009 à la main depuis le lien GitHub."
+  }
+ ],
  "channel": {
   "headline": [
    "EN BOUCLE :",
-   "5 clips racontés prêts"
+   "1 clip raconté prêt"
   ],
-  "summary": "5 Shorts YouTube programmés (12:30 → 22:30) et 5 brouillons TikTok envoyés à Mathieu. Sources : clips Twitch d'Anyme (Release Mac vide).",
+  "summary": "Qualité avant nombre : 1 seul moment assez drôle avec Anyme bien visible aujourd'hui. Short YouTube envoyé en privé, à passer en public à 12:30.",
   "kpis": [
    {
     "platform": "TikTok",
@@ -19,8 +24,8 @@
    },
    {
     "platform": "YouTube",
-    "label": "Shorts programmés",
-    "detail": "5 aujourd'hui",
+    "label": "Shorts privés",
+    "detail": "1 à publier à la main",
     "value": null,
     "unit": "vues",
     "bar": 0
@@ -35,62 +40,14 @@
    {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme sauve un furry dans GTA 6",
-    "status": "programmé"
+    "title": "Anyme refuse de reposter les clips d'un abonné (privé, à passer en public)",
+    "status": "à publier"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme sauve un furry dans GTA 6 (brouillon, à publier à la main)",
-    "status": "programmé"
-   },
-   {
-    "time": "15:30",
-    "platform": "YouTube",
-    "title": "Anyme craque devant le sapin d'un viewer",
-    "status": "programmé"
-   },
-   {
-    "time": "15:30",
-    "platform": "TikTok",
-    "title": "Anyme craque devant le sapin d'un viewer (brouillon, à publier à la main)",
-    "status": "programmé"
-   },
-   {
-    "time": "18:30",
-    "platform": "YouTube",
-    "title": "Anyme exige des excuses de son caméraman",
-    "status": "programmé"
-   },
-   {
-    "time": "18:30",
-    "platform": "TikTok",
-    "title": "Anyme exige des excuses de son caméraman (brouillon, à publier à la main)",
-    "status": "programmé"
-   },
-   {
-    "time": "20:30",
-    "platform": "YouTube",
-    "title": "Anyme et le coup de portière dans GTA 6",
-    "status": "programmé"
-   },
-   {
-    "time": "20:30",
-    "platform": "TikTok",
-    "title": "Anyme et le coup de portière dans GTA 6 (brouillon, à publier à la main)",
-    "status": "programmé"
-   },
-   {
-    "time": "22:30",
-    "platform": "YouTube",
-    "title": "Anyme découvre un groupe de furries dans GTA 6",
-    "status": "programmé"
-   },
-   {
-    "time": "22:30",
-    "platform": "TikTok",
-    "title": "Anyme découvre un groupe de furries dans GTA 6 (brouillon, à publier à la main)",
-    "status": "programmé"
+    "title": "Même clip (import manuel, brouillon refusé)",
+    "status": "à publier"
    }
   ],
   "upcoming": [

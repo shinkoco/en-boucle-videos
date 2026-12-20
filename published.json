@@ -252,8 +252,16 @@
    ],
    "creneau_conseille": "2026-12-20 12:30",
    "miniature": "clips/2026-12-20/miniature_009.jpg",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "zernio_post": "6b2759fba1f39ef3250b59cd",
+    "statut": "refusé (Spam_risk_too_many_pending_share), import manuel"
+   },
+   "youtube": {
+    "zernio_post": "6b275a0969d908793934f18f",
+    "video_id": "kCaka0tfCq0",
+    "visibilite": "privée",
+    "titre": "Anyme refuse de reposter les clips d'un abonné en plein live"
+   }
   }
  ]
 }
