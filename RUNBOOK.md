@@ -127,3 +127,7 @@ Voir FORMAT RACONTÉ en haut (voix québécoise clonée, dictionnaire de prononc
 
 ## PAS DE LIENS DANS LES DESCRIPTIONS (Mathieu, 20/12 19:22)
 Aucun lien cliquable (http, https, www, twitch.tv/…, youtu.be/…) dans les descriptions YouTube, les légendes TikTok ni la description de la chaîne. Pas de « 🎥 Extrait de la vidéo d'Anyme : <lien> » ni de « Ses lives : … ». Vérifier avant l'envoi : aucune chaîne « http » ni « .tv/ » ni « .com » dans les textes. Les liens ne vont que dans le récap à Mathieu.
+
+
+## PLUS DE MENTION « IA » (Mathieu, 20/12 22:51, dès le 21/12)
+On ne coche plus « contenu généré par IA » : TikTok tiktok_settings.videoMadeWithAi = false ; YouTube containsSyntheticMedia = false. Valable pour tous les envois à partir du 21/12.
