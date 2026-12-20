@@ -1,5 +1,5 @@
 {
- "next_num": 10,
+ "next_num": 12,
  "clips": [
   {
    "num": 1,
@@ -262,6 +262,60 @@
     "visibilite": "privée",
     "titre": "Anyme refuse de reposter les clips d'un abonné en plein live"
    }
+  },
+  {
+   "num": 10,
+   "date": "2026-12-20",
+   "file": "clips/2026-12-20/enboucle_010.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "icV7iDMhRi4",
+   "extrait": "top1 (17,6 s → 70,4 s)",
+   "titre_source": "JE DÉCOUVRE UNE ILE INCROYABLE ! (VLOG A LA RÉUNION)",
+   "effet": "aucun",
+   "voix_off": [
+    "À La Réunion, on lui sert un plat créole… à manger avec les mains.",
+    "Moralité : meilleur plat de sa vie… c'est aussi le seul qu'il a goûté."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#vlog",
+    "#lareunion",
+    "#cuisinecreole"
+   ],
+   "creneau_conseille": "2026-12-20 16:30",
+   "miniature": "clips/2026-12-20/miniature_010.jpg",
+   "fait_par": "session manuelle (rattrapage 20/12)",
+   "tiktok": {},
+   "youtube": {}
+  },
+  {
+   "num": 11,
+   "date": "2026-12-20",
+   "file": "clips/2026-12-20/enboucle_011.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "icV7iDMhRi4",
+   "extrait": "top3 (44,6 s → 84,3 s)",
+   "titre_source": "JE DÉCOUVRE UNE ILE INCROYABLE ! (VLOG A LA RÉUNION)",
+   "effet": "aucun",
+   "voix_off": [
+    "À La Réunion, on lui met une canne à pêche dans les mains. Petit problème : il n'a jamais pêché.",
+    "Moralité : premier poisson de sa vie… et il en est dégoûté."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#vlog",
+    "#lareunion",
+    "#peche"
+   ],
+   "creneau_conseille": "2026-12-20 18:45",
+   "miniature": "clips/2026-12-20/miniature_011.jpg",
+   "fait_par": "session manuelle (rattrapage 20/12)",
+   "tiktok": {},
+   "youtube": {}
   }
  ]
 }

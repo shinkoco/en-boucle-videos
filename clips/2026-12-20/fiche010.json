@@ -1,0 +1,137 @@
+{
+ "src": "(Release) icV7iDMhRi4_top1.mp4",
+ "crop_x": 0.58,
+ "track": false,
+ "num": 10,
+ "rubrique": "RÉCIT",
+ "hook": "Il doit noter le plat… devant le cuisinier",
+ "title": "ANYME GOÛTE LA CUISINE CRÉOLE",
+ "speech": [
+  [
+   22.9,
+   25.0,
+   "Tu prends la viande et tu manges"
+  ],
+  [
+   25.1,
+   25.9,
+   "Avec les *mains* ?"
+  ],
+  [
+   26.0,
+   27.7,
+   "Ah, avec les mains."
+  ],
+  [
+   27.8,
+   29.2,
+   "Comme ça ?"
+  ],
+  [
+   29.3,
+   30.4,
+   "Ouais, vas-y."
+  ],
+  [
+   36.0,
+   37.0,
+   "Alors, d'après toi, c'est quoi ?"
+  ],
+  [
+   37.1,
+   38.9,
+   "Saucisse ?"
+  ],
+  [
+   42.1,
+   42.9,
+   "Il y a du poulet, non ?"
+  ],
+  [
+   43.0,
+   44.0,
+   "Non, c'est pas du poulet."
+  ],
+  [
+   44.9,
+   45.8,
+   "C'est du porc ?"
+  ],
+  [
+   45.9,
+   47.9,
+   "Ouais, c'est du *boucané*."
+  ],
+  [
+   52.3,
+   55.1,
+   "Alors le chef, tu peux nous dire ce que t'as fait cuire ?"
+  ],
+  [
+   55.2,
+   58.5,
+   "Rougail saucisse, boucané, avec riz jaune"
+  ],
+  [
+   59.9,
+   61.4,
+   "C'est *validé* !"
+  ],
+  [
+   61.5,
+   62.2,
+   "Vraiment, c'est trop bon."
+  ],
+  [
+   62.3,
+   63.2,
+   "Tu donnes quelle note au chef ?"
+  ],
+  [
+   63.3,
+   64.2,
+   "C'est mon papa qui a cuisiné."
+  ],
+  [
+   64.8,
+   67.6,
+   "En vrai, c'est un *10*… j'en ai pas goûté d'autres"
+  ],
+  [
+   68.2,
+   70.2,
+   "Donc pour moi, ce sera le meilleur."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    17.6,
+    22.0
+   ],
+   "vo": "vo/d1.wav",
+   "vo_at": 0.1,
+   "vocap": "À La Réunion, on lui sert un plat créole… à manger avec les mains."
+  },
+  {
+   "clip": [
+    22.8,
+    30.5
+   ]
+  },
+  {
+   "clip": [
+    35.9,
+    48.0
+   ]
+  },
+  {
+   "clip": [
+    52.2,
+    70.4
+   ]
+  }
+ ],
+ "end_vo": "vo/d3.wav",
+ "end_vocap": "Moralité : meilleur plat de sa vie… c'est aussi le seul qu'il a goûté."
+}
