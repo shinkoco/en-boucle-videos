@@ -287,8 +287,15 @@
    "creneau_conseille": "2026-12-20 16:30",
    "miniature": "clips/2026-12-20/miniature_010.jpg",
    "fait_par": "session manuelle (rattrapage 20/12)",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "zernio_post": "6b27ade689e49b8c9d6e7d91",
+    "statut": "brouillon envoyé"
+   },
+   "youtube": {
+    "zernio_post": "6b27adcc7be644376f1d596f",
+    "video_id": "MXw0JrA1dLU",
+    "visibilite": "privée"
+   }
   },
   {
    "num": 11,
@@ -314,8 +321,15 @@
    "creneau_conseille": "2026-12-20 18:45",
    "miniature": "clips/2026-12-20/miniature_011.jpg",
    "fait_par": "session manuelle (rattrapage 20/12)",
-   "tiktok": {},
-   "youtube": {}
+   "tiktok": {
+    "zernio_post": "6b27adeeb13cec2bb7b6b169",
+    "statut": "brouillon envoyé"
+   },
+   "youtube": {
+    "zernio_post": "6b27add829a26486a1494ca8",
+    "video_id": "ym5H3jGizZE",
+    "visibilite": "privée"
+   }
   }
  ]
 }
