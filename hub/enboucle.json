@@ -1,31 +1,26 @@
 {
- "updated": "2026-12-20T05:35:00+01:00",
- "date_label": "Dimanche 20 décembre",
- "alerts": [
-  {
-   "level": "warning",
-   "text": "TikTok refuse les brouillons (trop de brouillons en attente) : importer la vidéo 009 à la main depuis le lien GitHub."
-  }
- ],
+ "updated": "2026-12-21T05:50:00+01:00",
+ "date_label": "Lundi 21 décembre",
+ "alerts": [],
  "channel": {
   "headline": [
    "EN BOUCLE :",
-   "1 clip raconté prêt"
+   "5 clips prêts"
   ],
-  "summary": "Qualité avant nombre : 1 seul moment assez drôle avec Anyme bien visible aujourd'hui. Short YouTube envoyé en privé, à passer en public à 12:30.",
+  "summary": "5 clips racontés (Anyme visible) : YouTube programmé en public aux 5 créneaux, TikTok en brouillons à publier à la main. Plus de mention IA, aucun lien dans les textes.",
   "kpis": [
    {
     "platform": "TikTok",
     "label": "Brouillons",
-    "detail": "à publier à la main",
+    "detail": "5 à publier à la main",
     "value": null,
     "unit": "vues",
     "bar": 0
    },
    {
     "platform": "YouTube",
-    "label": "Shorts privés",
-    "detail": "1 à publier à la main",
+    "label": "Shorts programmés",
+    "detail": "5 publics, créneaux auto",
     "value": null,
     "unit": "vues",
     "bar": 0
@@ -38,28 +33,76 @@
   },
   "today": [
    {
+    "time": "07:30",
+    "platform": "YouTube",
+    "title": "Anyme au Live Explosif : un bras de fer qui finit en fou rire",
+    "status": "programmé"
+   },
+   {
+    "time": "07:30",
+    "platform": "TikTok",
+    "title": "Anyme au Live Explosif : un bras de fer qui finit en fou rire",
+    "status": "brouillon à publier"
+   },
+   {
+    "time": "10:00",
+    "platform": "YouTube",
+    "title": "Anyme découvre un toboggan géant",
+    "status": "programmé"
+   },
+   {
+    "time": "10:00",
+    "platform": "TikTok",
+    "title": "Anyme découvre un toboggan géant",
+    "status": "brouillon à publier"
+   },
+   {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme refuse de reposter les clips d'un abonné (privé, à passer en public)",
-    "status": "à publier"
+    "title": "Anyme déguisé au Parc Astérix",
+    "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Même clip (import manuel, brouillon refusé)",
-    "status": "à publier"
+    "title": "Anyme déguisé au Parc Astérix",
+    "status": "brouillon à publier"
+   },
+   {
+    "time": "16:30",
+    "platform": "YouTube",
+    "title": "Anyme en haut d'un toboggan",
+    "status": "programmé"
+   },
+   {
+    "time": "16:30",
+    "platform": "TikTok",
+    "title": "Anyme en haut d'un toboggan",
+    "status": "brouillon à publier"
+   },
+   {
+    "time": "18:45",
+    "platform": "YouTube",
+    "title": "Anyme au Parc Astérix : « J'ai peur de tout, frère »",
+    "status": "programmé"
+   },
+   {
+    "time": "18:45",
+    "platform": "TikTok",
+    "title": "Anyme au Parc Astérix : « J'ai peur de tout, frère »",
+    "status": "brouillon à publier"
    }
   ],
   "upcoming": [
    {
     "day": "Ce soir",
-    "text": "Mac : 3 nouvelles vidéos Anyme TV dans sources/todo.txt"
+    "text": "Mac : 4 nouvelles vidéos dans sources/todo.txt"
    }
   ],
   "notes": [
-   "Format raconté : voix québécoise clonée sur les 5 clips.",
-   "SYSTEM ERROR indisponible dans make_raconte.py : effets = 2 stickers, 3 sans effet.",
-   "Prononciation à vérifier : « furry », « GTA 6 »."
+   "Format raconté : voix québécoise clonée, 5 clips sans effet.",
+   "Release : encore ~15 extraits non utilisés.",
+   "Clips 013 et 014 : visage parfois partiel (caméra GoPro / nuit)."
   ]
  }
 }
