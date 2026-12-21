@@ -131,3 +131,6 @@ Aucun lien cliquable (http, https, www, twitch.tv/…, youtu.be/…) dans les de
 
 ## PLUS DE MENTION « IA » (Mathieu, 20/12 22:51, dès le 21/12)
 On ne coche plus « contenu généré par IA » : TikTok tiktok_settings.videoMadeWithAi = false ; YouTube containsSyntheticMedia = false. Valable pour tous les envois à partir du 21/12.
+
+## PLUS DE MINIATURE YOUTUBE (Mathieu, 21/12 08:32)
+On ne génère plus de miniature : pas d'appel à tools/make_miniature.py, pas de champ thumbnail dans media_items YouTube (YouTube choisit l'image lui-même). Cette règle remplace la section « miniature style A ». Les outils et les anciennes miniatures restent dans le dépôt, sans usage.
