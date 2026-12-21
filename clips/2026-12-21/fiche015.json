@@ -1,0 +1,74 @@
+{
+ "src": "/tmp/src/fTJ90DUgtSU_top4.mp4",
+ "crop_x": 0.3,
+ "track": false,
+ "num": 15,
+ "rubrique": "RÉCIT",
+ "hook": "Bras de fer en plein Live Explosif",
+ "title": "ANYME : BRAS DE FER",
+ "speech": [
+  [
+   19.8,
+   21.7,
+   "Ah, juste, attendez : et là, t'as *forcé* après."
+  ],
+  [
+   74.8,
+   76.3,
+   "En fait, c'est même pas de la *peinture*, les gars."
+  ],
+  [
+   76.7,
+   78.5,
+   "On dirait de la *salive* dégueulasse."
+  ],
+  [
+   83.7,
+   85.3,
+   "Je connais très bien ce *produit*, frérot."
+  ],
+  [
+   85.6,
+   87.0,
+   "Je sais que c'est *comestible*, ça, en plus."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    5.0,
+    9.5
+   ],
+   "vo": "/tmp/w/vo/d1.wav",
+   "vo_at": 0.1,
+   "vocap": "Au Live Explosif, Anyme se lance dans un bras de fer.",
+   "crop_x": 0.25,
+   "track": false
+  },
+  {
+   "clip": [
+    9.5,
+    11.7
+   ],
+   "crop_x": 0.22,
+   "track": false
+  },
+  {
+   "clip": [
+    18.0,
+    22.5
+   ],
+   "crop_x": 0.6,
+   "track": false
+  },
+  {
+   "clip": [
+    74.6,
+    88.5
+   ],
+   "track": true
+  }
+ ],
+ "end_vo": "/tmp/w/vo/d2.wav",
+ "end_vocap": "Moralité : il connaît très bien le produit… enfin, il le dit."
+}

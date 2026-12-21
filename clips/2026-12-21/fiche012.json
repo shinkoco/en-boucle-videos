@@ -1,0 +1,88 @@
+{
+ "src": "/tmp/src/sW8dPpSoexg_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 12,
+ "rubrique": "RÉCIT",
+ "hook": "« J'étais pas prêt pour ça »",
+ "title": "ANYME AU PARC AQUATIQUE",
+ "speech": [
+  [
+   15.6,
+   17.3,
+   "La vache, la *vache*, la vache."
+  ],
+  [
+   17.5,
+   18.6,
+   "Qu'est-ce que je fais sans *toi* ?"
+  ],
+  [
+   31.6,
+   32.4,
+   "Ça va trop *vite*."
+  ],
+  [
+   36.7,
+   38.4,
+   "What the *f**k* !"
+  ],
+  [
+   38.7,
+   39.8,
+   "J'ai *peur*, j'ai peur."
+  ],
+  [
+   44.5,
+   46.4,
+   "J'étais pas *prêt* pour ça."
+  ],
+  [
+   49.9,
+   51.7,
+   "C'était quoi cette *pente* ?"
+  ],
+  [
+   51.7,
+   54.2,
+   "Mais les gars, c'est *énorme* !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    11.5,
+    15.8
+   ],
+   "vo": "/tmp/w/vo/a1.wav",
+   "vo_at": 0.1,
+   "vocap": "Dans un parc aquatique, Anyme se prépare à tester les toboggans."
+  },
+  {
+   "clip": [
+    15.8,
+    19.5
+   ]
+  },
+  {
+   "clip": [
+    31.2,
+    41.5
+   ]
+  },
+  {
+   "clip": [
+    44.0,
+    47.2
+   ]
+  },
+  {
+   "clip": [
+    49.5,
+    54.5
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/a2.wav",
+ "end_vocap": "Moralité : la pente était plus grande que lui."
+}

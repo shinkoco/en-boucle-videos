@@ -1,0 +1,123 @@
+{
+ "src": "/tmp/src/XJlNGwZiX8E_top3.mp4",
+ "crop_x": 0.55,
+ "track": false,
+ "num": 14,
+ "rubrique": "RÉCIT",
+ "hook": "« J'ai peur de tout, frère »",
+ "title": "ANYME AU PARC ASTÉRIX DE NUIT",
+ "speech": [
+  [
+   26.9,
+   27.8,
+   "Mais c'est *trempé*, non ?"
+  ],
+  [
+   27.9,
+   29.0,
+   "Puis moi je m'assois du côté *trempé*."
+  ],
+  [
+   30.4,
+   31.7,
+   "J'ai *peur* de tout, frère."
+  ],
+  [
+   43.0,
+   44.3,
+   "Je vais *vomir*, les gars."
+  ],
+  [
+   63.0,
+   64.6,
+   "Oh, l'eau par *terre*…"
+  ],
+  [
+   64.8,
+   66.1,
+   "C'est juste l'eau par terre qui me *casse*."
+  ],
+  [
+   66.3,
+   66.9,
+   "Oh la *vache*."
+  ],
+  [
+   67.5,
+   68.4,
+   "Oh, l'eau par *terre*."
+  ],
+  [
+   69.3,
+   70.3,
+   "Eh, ça *bouge*, hein."
+  ],
+  [
+   71.5,
+   72.4,
+   "Je pense que je peux *tomber*."
+  ],
+  [
+   74.6,
+   77.2,
+   "Tenez-vous, c'est hyper *dangereux* !"
+  ],
+  [
+   77.6,
+   78.9,
+   "Mais attends, mais *pourquoi* ?"
+  ],
+  [
+   80.0,
+   81.6,
+   "Qu'est-ce qu'on a fait pour *arriver* là ?"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    28.0,
+    33.3
+   ],
+   "vo": "/tmp/w/vo/c1.wav",
+   "vo_at": 0.05,
+   "vocap": "Parc Astérix, de nuit. Anyme monte dans une attraction, et il a déjà peur.",
+   "crop_x": 0.57,
+   "track": false
+  },
+  {
+   "clip": [
+    40.7,
+    45.0
+   ],
+   "crop_x": 0.65,
+   "track": false
+  },
+  {
+   "clip": [
+    62.4,
+    65.8
+   ],
+   "crop_x": 0.62,
+   "track": false
+  },
+  {
+   "clip": [
+    67.0,
+    72.6
+   ],
+   "crop_x": 0.6,
+   "track": false
+  },
+  {
+   "clip": [
+    74.2,
+    81.6
+   ],
+   "crop_x": 0.5,
+   "track": false
+  }
+ ],
+ "end_vo": "/tmp/w/vo/c2.wav",
+ "end_vocap": "Moralité : il avait raison d'avoir peur… de tout."
+}

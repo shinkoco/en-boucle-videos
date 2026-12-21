@@ -1,0 +1,99 @@
+{
+ "src": "/tmp/src/sW8dPpSoexg_top3.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 13,
+ "rubrique": "RÉCIT",
+ "hook": "À 14 mètres : « Je suis pas du tout rassuré »",
+ "title": "ANYME EN HAUT DU TOBOGGAN",
+ "speech": [
+  [
+   34.3,
+   37.2,
+   "J'ai *froid*, parce qu'on est à 14 mètres d'altitude."
+  ],
+  [
+   40.2,
+   42.4,
+   "Qu'est-ce que j'ai pas fait dans ma vie, *fréro* ?"
+  ],
+  [
+   42.9,
+   43.9,
+   "Non, c'est *chaud*, frère."
+  ],
+  [
+   49.9,
+   51.0,
+   "Je suis pas du tout *rassuré*."
+  ],
+  [
+   62.7,
+   63.5,
+   "C'est bon, les *gars* ?"
+  ],
+  [
+   63.7,
+   65.7,
+   "Wouh… c'est trop *chaud*, là."
+  ],
+  [
+   76.1,
+   76.8,
+   "C'est *prêt* ?"
+  ],
+  [
+   78.2,
+   78.9,
+   "Comme *ça* ?"
+  ],
+  [
+   82.2,
+   83.5,
+   "Vas-y."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    43.8,
+    47.6
+   ],
+   "vo": "/tmp/w/vo/b1.wav",
+   "vo_at": 0.1,
+   "vocap": "En haut d'un toboggan, Anyme n'a pas l'air rassuré."
+  },
+  {
+   "clip": [
+    47.6,
+    51.2
+   ]
+  },
+  {
+   "clip": [
+    33.6,
+    38.0
+   ]
+  },
+  {
+   "clip": [
+    40.0,
+    44.0
+   ]
+  },
+  {
+   "clip": [
+    61.5,
+    67.0
+   ]
+  },
+  {
+   "clip": [
+    76.0,
+    84.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/b2.wav",
+ "end_vocap": "Moralité : à quatorze mètres de haut, personne n'est rassuré."
+}

@@ -1,0 +1,86 @@
+{
+ "src": "/tmp/src/XJlNGwZiX8E_top1.mp4",
+ "crop_x": 0.46,
+ "track": true,
+ "num": 16,
+ "rubrique": "RÉCIT",
+ "hook": "« Je sais pas où on va »",
+ "title": "ANYME DÉGUISÉ AU PARC ASTÉRIX",
+ "speech": [
+  [
+   6.1,
+   8.0,
+   "Bon, alors les gars, je sais pas *où* on va."
+  ],
+  [
+   8.1,
+   10.9,
+   "Moi, je follow… je connais pas ce *parc*."
+  ],
+  [
+   11.3,
+   12.3,
+   "C'est *stylé*, hein."
+  ],
+  [
+   12.9,
+   14.2,
+   "On va aller chercher notre *invité*."
+  ],
+  [
+   14.4,
+   15.6,
+   "Je sais pas où elle est *cachée*."
+  ],
+  [
+   15.9,
+   17.5,
+   "Vous vous doutez un peu de *qui* c'est, j'imagine."
+  ],
+  [
+   18.5,
+   19.0,
+   "Ah, c'est *là*."
+  ],
+  [
+   19.0,
+   20.2,
+   "Oh, c'est *stylé*."
+  ],
+  [
+   55.4,
+   58.5,
+   "On est avec *Léa* ce soir. On va faire les attractions du parc Astérix."
+  ],
+  [
+   59.0,
+   59.9,
+   "Ça va être un peu *tard*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    0.0,
+    5.5
+   ],
+   "vo": "/tmp/w/vo/e1.wav",
+   "vo_at": 0.1,
+   "vocap": "Parc Astérix, la nuit. Anyme part chercher son invitée, déguisé façon Astérix."
+  },
+  {
+   "clip": [
+    5.5,
+    20.5
+   ]
+  },
+  {
+   "clip": [
+    55.0,
+    62.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/e2.wav",
+ "end_vocap": "Moralité : il a une moustache… et aucune idée d'où il va."
+}

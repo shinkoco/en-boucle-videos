@@ -1,5 +1,5 @@
 {
- "next_num": 12,
+ "next_num": 17,
  "clips": [
   {
    "num": 1,
@@ -330,6 +330,131 @@
     "video_id": "ym5H3jGizZE",
     "visibilite": "privée"
    }
+  },
+  {
+   "num": 12,
+   "date": "2026-12-21",
+   "file": "clips/2026-12-21/enboucle_012.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "sW8dPpSoexg",
+   "extrait": "top1 (parc aquatique, toboggans)",
+   "titre_source": "Vlog parc aquatique d'Anyme",
+   "effet": "aucun",
+   "voix_off": [
+    "Dans un parc aquatique, Anyme se prépare à tester les toboggans.",
+    "Moralité : la pente était plus grande que lui."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#vlog",
+    "#toboggan"
+   ],
+   "creneau_conseille": "2026-12-21 10:00",
+   "miniature": "clips/2026-12-21/miniature_012.jpg",
+   "legende_tiktok": "Premier toboggan, première pente… et Anyme n'était pas prêt 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #vlog #toboggan",
+   "fait_par": "tâche planifiée 21/12"
+  },
+  {
+   "num": 13,
+   "date": "2026-12-21",
+   "file": "clips/2026-12-21/enboucle_013.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "sW8dPpSoexg",
+   "extrait": "top3 (en haut du toboggan)",
+   "titre_source": "Vlog parc aquatique d'Anyme",
+   "effet": "aucun",
+   "voix_off": [
+    "En haut d'un toboggan, Anyme n'a pas l'air rassuré.",
+    "Moralité : à quatorze mètres de haut, personne n'est rassuré."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#vlog",
+    "#toboggan"
+   ],
+   "creneau_conseille": "2026-12-21 16:30",
+   "miniature": "clips/2026-12-21/miniature_013.jpg",
+   "legende_tiktok": "À quatorze mètres de haut, Anyme n'est pas du tout rassuré 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #vlog #toboggan",
+   "fait_par": "tâche planifiée 21/12"
+  },
+  {
+   "num": 14,
+   "date": "2026-12-21",
+   "file": "clips/2026-12-21/enboucle_014.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "XJlNGwZiX8E",
+   "extrait": "top3 (attraction de nuit)",
+   "titre_source": "Anyme TV au Parc Astérix",
+   "effet": "aucun",
+   "voix_off": [
+    "Parc Astérix, de nuit. Anyme monte dans une attraction, et il a déjà peur.",
+    "Moralité : il avait raison d'avoir peur… de tout."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#parcasterix",
+    "#reaction"
+   ],
+   "creneau_conseille": "2026-12-21 18:45",
+   "miniature": "clips/2026-12-21/miniature_014.jpg",
+   "legende_tiktok": "Siège trempé, attraction qui bouge : Anyme a peur de tout 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #parcasterix #reaction",
+   "fait_par": "tâche planifiée 21/12"
+  },
+  {
+   "num": 15,
+   "date": "2026-12-21",
+   "file": "clips/2026-12-21/enboucle_015.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "fTJ90DUgtSU",
+   "extrait": "top4 (Live Explosif, bras de fer + fin)",
+   "titre_source": "Le Live Explosif d'Anyme (collaboration)",
+   "effet": "aucun",
+   "voix_off": [
+    "Au Live Explosif, Anyme se lance dans un bras de fer.",
+    "Moralité : il connaît très bien le produit… enfin, il le dit."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#liveexplosif",
+    "#humourtwitch"
+   ],
+   "creneau_conseille": "2026-12-21 07:30",
+   "miniature": "clips/2026-12-21/miniature_015.jpg",
+   "legende_tiktok": "Un bras de fer, de la peinture partout et un Anyme qui connaît « très bien le produit » 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #liveexplosif #humourtwitch",
+   "fait_par": "tâche planifiée 21/12"
+  },
+  {
+   "num": 16,
+   "date": "2026-12-21",
+   "file": "clips/2026-12-21/enboucle_016.mp4",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "XJlNGwZiX8E",
+   "extrait": "top1 (Parc Astérix de nuit, déguisement)",
+   "titre_source": "Anyme TV au Parc Astérix",
+   "effet": "aucun",
+   "voix_off": [
+    "Parc Astérix, la nuit. Anyme part chercher son invitée, déguisé façon Astérix.",
+    "Moralité : il a une moustache… et aucune idée d'où il va."
+   ],
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#parcasterix",
+    "#insolite"
+   ],
+   "creneau_conseille": "2026-12-21 12:30",
+   "miniature": "clips/2026-12-21/miniature_016.jpg",
+   "legende_tiktok": "Déguisé façon Astérix, Anyme traverse le parc de nuit… sans savoir où il va 💀\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #parcasterix #insolite",
+   "fait_par": "tâche planifiée 21/12"
   }
  ]
 }
