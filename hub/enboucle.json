@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T05:50:00+01:00",
- "date_label": "Lundi 21 décembre",
+ "updated": "2026-12-22T06:20:00+01:00",
+ "date_label": "Mardi 22 décembre",
  "alerts": [],
  "channel": {
   "headline": [
    "EN BOUCLE :",
    "5 clips prêts"
   ],
-  "summary": "5 clips racontés (Anyme visible) : YouTube programmé en public aux 5 créneaux, TikTok en brouillons à publier à la main. Plus de mention IA, aucun lien dans les textes.",
+  "summary": "5 clips racontés : YouTube programmé en public aux 5 créneaux, TikTok en brouillons à publier à la main. Plus de mention IA, aucun lien dans les textes, pas de miniature. Le clip 21 (Gliss Park) est court (20 s) et son premier plan montre peu le visage d'Anyme.",
   "kpis": [
    {
     "platform": "TikTok",
@@ -35,74 +35,73 @@
    {
     "time": "07:30",
     "platform": "YouTube",
-    "title": "Anyme au Live Explosif : un bras de fer qui finit en fou rire",
+    "title": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
     "status": "programmé"
    },
    {
     "time": "07:30",
     "platform": "TikTok",
-    "title": "Anyme au Live Explosif : un bras de fer qui finit en fou rire",
+    "title": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
     "status": "brouillon à publier"
    },
    {
     "time": "10:00",
     "platform": "YouTube",
-    "title": "Anyme découvre un toboggan géant",
+    "title": "Anyme et Mamie en voiture sur circuit : on s'accroche",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "TikTok",
-    "title": "Anyme découvre un toboggan géant",
+    "title": "Anyme et Mamie en voiture sur circuit : on s'accroche",
     "status": "brouillon à publier"
    },
    {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme déguisé au Parc Astérix",
+    "title": "Anyme sort un tour de cartes chez MrBeast",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme déguisé au Parc Astérix",
+    "title": "Anyme sort un tour de cartes chez MrBeast",
     "status": "brouillon à publier"
    },
    {
     "time": "16:30",
     "platform": "YouTube",
-    "title": "Anyme en haut d'un toboggan",
+    "title": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "TikTok",
-    "title": "Anyme en haut d'un toboggan",
+    "title": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
     "status": "brouillon à publier"
    },
    {
     "time": "18:45",
     "platform": "YouTube",
-    "title": "Anyme au Parc Astérix : « J'ai peur de tout, frère »",
+    "title": "Anyme au Gliss Park : l'envie pressante",
     "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "TikTok",
-    "title": "Anyme au Parc Astérix : « J'ai peur de tout, frère »",
+    "title": "Anyme au Gliss Park : l'envie pressante",
     "status": "brouillon à publier"
    }
   ],
   "upcoming": [
    {
     "day": "Ce soir",
-    "text": "Mac : 4 nouvelles vidéos dans sources/todo.txt"
+    "text": "Mac : 1 nouvelle vidéo dans sources/todo.txt (WfUrDg6Gx3I, Les Ardentes)"
    }
   ],
   "notes": [
    "Format raconté : voix québécoise clonée, 5 clips sans effet.",
-   "Release : encore ~15 extraits non utilisés.",
-   "Clips 013 et 014 : visage parfois partiel (caméra GoPro / nuit)."
+   "Release : 37 extraits YouTube encore disponibles."
   ]
  }
 }
