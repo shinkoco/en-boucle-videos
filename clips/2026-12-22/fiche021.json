@@ -1,0 +1,67 @@
+{
+ "src": "/tmp/src/sW8dPpSoexg_top2.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 21,
+ "rubrique": "RÉCIT",
+ "hook": "Il doit y aller… maintenant",
+ "title": "ANYME AU GLISS PARK",
+ "speech": [
+  [
+   54.3,
+   55.0,
+   "C'est pas grave, *hein*."
+  ],
+  [
+   55.1,
+   56.0,
+   "Celui-là, il dure une heure et *demie*."
+  ],
+  [
+   56.2,
+   57.3,
+   "Ça commence à taper dans les *jambes*."
+  ],
+  [
+   59.3,
+   61.3,
+   "J'ai vraiment envie de *pipi*."
+  ],
+  [
+   62.2,
+   63.0,
+   "Je suis…"
+  ],
+  [
+   63.8,
+   64.4,
+   "Trop *tard*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    51.2,
+    54.2
+   ],
+   "vo": "/tmp/w/vo/g1.wav",
+   "vo_at": 0.1,
+   "vocap": "Au Gliss Park, Anyme fait la tournée des toboggans."
+  },
+  {
+   "clip": [
+    54.2,
+    62.0
+   ]
+  },
+  {
+   "clip": [
+    62.0,
+    65.2
+   ],
+   "speed": 0.8
+  }
+ ],
+ "end_vo": "/tmp/w/vo/g2.wav",
+ "end_vocap": "Moralité : au Gliss Park, mieux vaut passer aux toilettes avant."
+}

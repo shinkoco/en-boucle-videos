@@ -1,0 +1,104 @@
+{
+ "src": "/tmp/src/c6W0FHkRujQ_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.1,
+ "num": 17,
+ "rubrique": "RÉCIT",
+ "hook": "Il a failli rater son avion",
+ "title": "ANYME PRESQUE EN RETARD À L'AÉROPORT",
+ "speech": [
+  [
+   8.5,
+   10.9,
+   "Mais gros, t'as juste failli *louper* l'avion."
+  ],
+  [
+   11.3,
+   14.7,
+   "L'enregistrement fermait à 10h20, t'es arrivé à quelle heure ?"
+  ],
+  [
+   14.8,
+   16.0,
+   "Je suis arrivé à *28*."
+  ],
+  [
+   40.3,
+   42.1,
+   "On est à deux doigts de *louper* l'avion, en plus."
+  ],
+  [
+   42.2,
+   44.8,
+   "Les gars, là, c'était appel final pour l'embarquement."
+  ],
+  [
+   45.1,
+   46.8,
+   "On revient en sprint, c'est *chaud*."
+  ],
+  [
+   80.9,
+   82.7,
+   "Vous êtes un groupe de *musique* ?"
+  ],
+  [
+   82.9,
+   84.6,
+   "Euh, non… on est des *streamers*."
+  ],
+  [
+   84.8,
+   85.3,
+   "Quoi ?"
+  ],
+  [
+   85.4,
+   87.2,
+   "On stream sur *Twitch*."
+  ],
+  [
+   87.4,
+   87.9,
+   "Oh."
+  ],
+  [
+   88.0,
+   89.5,
+   "Comme des *YouTubeurs*."
+  ],
+  [
+   89.6,
+   90.0,
+   "OK."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    5.0,
+    16.2
+   ],
+   "vo": "/tmp/w/vo/a1.wav",
+   "vo_at": 0.1,
+   "vocap": "Anyme a failli rater son avion.",
+   "crop_x": 0.22,
+   "track": false
+  },
+  {
+   "clip": [
+    40.1,
+    47.0
+   ]
+  },
+  {
+   "clip": [
+    80.3,
+    90.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/a2.wav",
+ "end_vocap": "Moralité : dans un avion, personne ne sait ce qu'est un streamer."
+}

@@ -1,0 +1,67 @@
+{
+ "src": "/tmp/src/U9uXPtl_A7I_top5.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 20,
+ "rubrique": "RÉCIT",
+ "hook": "« T'es prête pour ma vie ? »",
+ "title": "ANYME AU VOLANT AVEC MAMIE",
+ "speech": [
+  [
+   48.7,
+   49.6,
+   "T'es prête pour ma *vie* ?"
+  ],
+  [
+   49.7,
+   50.1,
+   "*Oui* !"
+  ],
+  [
+   50.2,
+   50.6,
+   "Allez !"
+  ],
+  [
+   51.4,
+   52.1,
+   "On y va !"
+  ],
+  [
+   79.4,
+   80.1,
+   "Ah bah, j'aime *bien*."
+  ],
+  [
+   82.0,
+   84.5,
+   "Il y a quoi *maintenant* ?"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    45.0,
+    52.2
+   ],
+   "vo": "/tmp/w/vo/f1.wav",
+   "vo_at": 0.1,
+   "vocap": "Anyme prend le volant, Mamie à côté."
+  },
+  {
+   "clip": [
+    52.2,
+    59.2
+   ],
+   "track": false
+  },
+  {
+   "clip": [
+    73.0,
+    84.6
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/f2.wav",
+ "end_vocap": "Moralité : Mamie était prête. Anyme, moins sûr."
+}

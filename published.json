@@ -1,5 +1,5 @@
 {
- "next_num": 17,
+ "next_num": 22,
  "clips": [
   {
    "num": 1,
@@ -499,6 +499,202 @@
     "zernio_post": "6b28af0ba2d8d651e2249fad",
     "visibilite": "publique programmée",
     "programme": "2026-12-21 12:30"
+   }
+  },
+  {
+   "num": 17,
+   "date": "2026-12-22",
+   "file": "clips/2026-12-22/enboucle_017.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "c6W0FHkRujQ",
+   "extrait": "top1",
+   "effet": "aucun",
+   "script": "Anyme a failli rater son avion. / Moralité : dans un avion, personne ne sait ce qu'est un streamer.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#insolite",
+    "#momentdrole",
+    "#twitchfr"
+   ],
+   "creneau": "07:30",
+   "legende_tiktok": "Course contre la montre à l'aéroport, puis la question qui tue dans l'avion.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #insolite #momentdrole #twitchfr",
+   "youtube": {
+    "titre": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
+    "description": "Course à l'aéroport, puis la question qui fâche dans l'avion : « Vous êtes un groupe de musique ? »\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "aéroport",
+     "avion",
+     "vlog",
+     "streamers",
+     "youtubeur"
+    ],
+    "first_comment": "Dans l'avion, quelqu'un lui demande s'il est dans un groupe de musique. À ton avis, c'est quoi la meilleure réponse ?"
+   }
+  },
+  {
+   "num": 18,
+   "date": "2026-12-22",
+   "file": "clips/2026-12-22/enboucle_018.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "U9uXPtl_A7I",
+   "extrait": "top4",
+   "effet": "aucun",
+   "script": "Le défi : perdre le moins d'affaires possible sur la piste. Avec Mamie. / Moralité : en voiture avec Mamie, on s'accroche.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#humourtwitch",
+    "#foudire",
+    "#twitchfr"
+   ],
+   "creneau": "10:00",
+   "legende_tiktok": "Défi circuit avec Mamie : le fou rire d'Anyme vaut le détour.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #humourtwitch #foudire #twitchfr",
+   "youtube": {
+    "titre": "Anyme et Mamie en voiture sur circuit : on s'accroche",
+    "description": "Défi circuit avec SuperCarMamie : Anyme au volant, fou rire et portière.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "supercarmamie",
+     "circuit",
+     "défi voiture",
+     "fou rire"
+    ],
+    "first_comment": "Tu aurais osé monter en voiture avec Mamie ?"
+   }
+  },
+  {
+   "num": 19,
+   "date": "2026-12-22",
+   "file": "clips/2026-12-22/enboucle_019.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "c6W0FHkRujQ",
+   "extrait": "top5",
+   "effet": "aucun",
+   "script": "Chez MrBeast, Anyme sort son plus beau tour de cartes. / Moralité : il a dit je suis un magicien… et l'autre n'a rien compris.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#mrbeast",
+    "#tourdemagie",
+    "#momentdrole"
+   ],
+   "creneau": "12:30",
+   "legende_tiktok": "Anyme se prend pour un magicien chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #tourdemagie #momentdrole",
+   "youtube": {
+    "titre": "Anyme sort un tour de cartes chez MrBeast",
+    "description": "Anyme se prend pour un magicien en plein tournage chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "mrbeast",
+     "tour de magie",
+     "tour de cartes",
+     "vlog"
+    ],
+    "first_comment": "Tu as trouvé le tour de magie ?"
+   }
+  },
+  {
+   "num": 20,
+   "date": "2026-12-22",
+   "file": "clips/2026-12-22/enboucle_020.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "U9uXPtl_A7I",
+   "extrait": "top5",
+   "effet": "aucun",
+   "script": "Anyme prend le volant, Mamie à côté. / Moralité : Mamie était prête. Anyme, moins sûr.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#humourtwitch",
+    "#supercarmamie",
+    "#twitchfr"
+   ],
+   "creneau": "16:30",
+   "legende_tiktok": "« T'es prête pour ma vie ? » Mamie a dit oui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #humourtwitch #supercarmamie #twitchfr",
+   "youtube": {
+    "titre": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
+    "description": "Mamie monte à côté d'Anyme dans une cabriolet sur circuit. Elle a dit oui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "supercarmamie",
+     "circuit",
+     "cabriolet",
+     "drift"
+    ],
+    "first_comment": "À sa place, tu aurais dit oui ?"
+   }
+  },
+  {
+   "num": 21,
+   "date": "2026-12-22",
+   "file": "clips/2026-12-22/enboucle_021.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "sW8dPpSoexg",
+   "extrait": "top2",
+   "effet": "aucun",
+   "script": "Au Gliss Park, Anyme fait la tournée des toboggans. / Moralité : au Gliss Park, mieux vaut passer aux toilettes avant.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#glisspark",
+    "#momentdrole",
+    "#twitchfr"
+   ],
+   "creneau": "18:45",
+   "legende_tiktok": "Au Gliss Park, certaines envies ne peuvent pas attendre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #glisspark #momentdrole #twitchfr",
+   "youtube": {
+    "titre": "Anyme au Gliss Park : l'envie pressante",
+    "description": "Au Gliss Park, entre deux toboggans, une envie qui ne peut pas attendre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "gliss park",
+     "toboggans",
+     "parc aquatique",
+     "vlog"
+    ],
+    "first_comment": "Ça t'est déjà arrivé en pleine file d'attente ?"
    }
   }
  ]

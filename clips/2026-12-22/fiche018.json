@@ -1,0 +1,56 @@
+{
+ "src": "/tmp/src/U9uXPtl_A7I_top4.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 18,
+ "rubrique": "RÉCIT",
+ "hook": "Défi circuit avec Mamie",
+ "title": "ANYME ET MAMIE SUR LE CIRCUIT",
+ "speech": [
+  [
+   67.9,
+   69.2,
+   "On *arrache* !"
+  ],
+  [
+   70.8,
+   72.6,
+   "Toutes les voitures *s'arrachent*."
+  ],
+  [
+   83.8,
+   85.3,
+   "Je me ferme la *portière*."
+  ],
+  [
+   85.4,
+   87.9,
+   "Je sais pas comment ça va *finir*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    49.0,
+    56.5
+   ],
+   "vo": "/tmp/w/vo/b1.wav",
+   "vo_at": 0.1,
+   "vocap": "Le défi : perdre le moins d'affaires possible sur la piste. Avec Mamie."
+  },
+  {
+   "clip": [
+    60.6,
+    73.0
+   ]
+  },
+  {
+   "clip": [
+    83.4,
+    88.4
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/b2.wav",
+ "end_vocap": "Moralité : en voiture avec Mamie, on s'accroche."
+}

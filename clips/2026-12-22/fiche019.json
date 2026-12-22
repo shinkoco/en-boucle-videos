@@ -1,0 +1,76 @@
+{
+ "src": "/tmp/src/c6W0FHkRujQ_top5.mp4",
+ "crop_x": 0.8,
+ "track": false,
+ "cut_bottom": 0.1,
+ "num": 19,
+ "rubrique": "RÉCIT",
+ "hook": "« Je suis un magicien »",
+ "title": "ANYME FAIT UN TOUR DE CARTES",
+ "speech": [
+  [
+   30.0,
+   32.8,
+   "Tu peux le mettre *ici*, ici ou ici."
+  ],
+  [
+   33.1,
+   36.0,
+   "Et je vais le faire *disparaître*."
+  ],
+  [
+   41.1,
+   43.8,
+   "Je peux le claquer, le frapper ou le *tapoter*."
+  ],
+  [
+   44.4,
+   47.0,
+   "Tu veux que je le claque, le frappe ou le *tapote* ?"
+  ],
+  [
+   48.3,
+   49.0,
+   "*Tapote*."
+  ],
+  [
+   50.1,
+   52.0,
+   "Prends la carte du *dessus*."
+  ],
+  [
+   54.8,
+   56.4,
+   "C'est pas la carte, *hein* ?"
+  ],
+  [
+   56.6,
+   57.2,
+   "Non."
+  ],
+  [
+   58.6,
+   59.8,
+   "Mais *comment* ?"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    26.0,
+    30.0
+   ],
+   "vo": "/tmp/w/vo/c1.wav",
+   "vo_at": 0.1,
+   "vocap": "Chez MrBeast, Anyme sort son plus beau tour de cartes."
+  },
+  {
+   "clip": [
+    30.0,
+    60.2
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/c2.wav",
+ "end_vocap": "Moralité : il a dit « je suis un magicien »… et l'autre n'a rien compris."
+}
