@@ -1,0 +1,3 @@
+[ WARN:0@1.413] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@18.310] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@78.194] global net_impl_backend.cpp:345 setPreferableTarget Targets are not supported by the new graph engine for now
