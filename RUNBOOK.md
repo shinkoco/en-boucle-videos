@@ -5,7 +5,7 @@ Signature : **« EN BOUCLE ↻ — Le meilleur d'Anyme. Encore et encore. »**
 Ce dépôt est SÉPARÉ de TELLR : ne jamais toucher au dépôt, aux tâches ni aux comptes de TELLR, Tamko, Partners in Vice, Kess Quiz, TRAME.
 
 ## Décisions de Mathieu (18/12/2026 — font foi)
-- TIKTOK = BROUILLONS UNIQUEMENT (Mathieu, 18/12, fait foi, remplace « publication 100 % automatique » pour TikTok) : compte neuf à chauffer, chaque vidéo est envoyée en BROUILLON (tiktokSettings.draft = true, publishNow) et c'est Mathieu qui la publie à la main dans l'appli. JAMAIS de publication directe ni programmée sur TikTok. YouTube reste en publication automatique.
+- (ANCIEN, REMPLACÉ le 22/12 par « TOUT EN AUTOMATIQUE » en bas du fichier) TIKTOK = BROUILLONS UNIQUEMENT (Mathieu, 18/12, fait foi, remplace « publication 100 % automatique » pour TikTok) : compte neuf à chauffer, chaque vidéo est envoyée en BROUILLON (tiktokSettings.draft = true, publishNow) et c'est Mathieu qui la publie à la main dans l'appli. JAMAIS de publication directe ni programmée sur TikTok. YouTube reste en publication automatique.
 - Une seule personne : Anyme023. Pas de partenariat demandé : on assume le risque, retrait immédiat si Anyme ou son équipe le demande.
 - But : aller vite. **5 clips par jour**, TikTok + YouTube Shorts, publication 100 % automatique (jamais de brouillon).
 - « Repost amélioré » : chaque clip apporte une vraie valeur ajoutée (accroche, mise en scène, effets narratifs, Devine la suite, plus tard voix off). Jamais d'astuce anti-détection (miroir, vitesse, son pitché).
@@ -134,3 +134,9 @@ On ne coche plus « contenu généré par IA » : TikTok tiktok_settings.videoMa
 
 ## PLUS DE MINIATURE YOUTUBE (Mathieu, 21/12 08:32)
 On ne génère plus de miniature : pas d'appel à tools/make_miniature.py, pas de champ thumbnail dans media_items YouTube (YouTube choisit l'image lui-même). Cette règle remplace la section « miniature style A ». Les outils et les anciennes miniatures restent dans le dépôt, sans usage.
+
+
+## TOUT EN AUTOMATIQUE, YOUTUBE ET TIKTOK (Mathieu, 22/12 13:05, dès le 23/12) — FAIT FOI
+- Plus de brouillon TikTok : la tâche PROGRAMME les 5 clips sur TikTok @enboucle023 ET sur YouTube, aux mêmes créneaux (07:30, 10:00, 12:30, 16:30, 18:45 Paris), sans intervention de Mathieu.
+- TikTok : posts_create_post avec scheduled_for + timezone Europe/Paris et tiktok_settings {draft:false, privacyLevel:"PUBLIC_TO_EVERYONE", allowComment:true, allowDuet:true, allowStitch:true, contentPreviewConfirmed:true, expressConsentGiven:true, videoMadeWithAi:false}. Jamais publish_now. Vérifier statut « scheduled » et draft false. Même vidéo, même créneau que le Short YouTube (TikTok à l'heure pile ou +5 min).
+- Autres règles inchangées : aucun lien dans les textes, pas de mention IA, pas de miniature. Si TikTok refuse une programmation, réessayer une fois, puis le noter dans le récap (pas de brouillon de secours).
