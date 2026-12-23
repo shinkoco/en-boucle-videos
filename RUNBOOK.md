@@ -129,7 +129,7 @@ Voir FORMAT RACONTÉ en haut (voix québécoise clonée, dictionnaire de prononc
 Aucun lien cliquable (http, https, www, twitch.tv/…, youtu.be/…) dans les descriptions YouTube, les légendes TikTok ni la description de la chaîne. Pas de « 🎥 Extrait de la vidéo d'Anyme : <lien> » ni de « Ses lives : … ». Vérifier avant l'envoi : aucune chaîne « http » ni « .tv/ » ni « .com » dans les textes. Les liens ne vont que dans le récap à Mathieu.
 
 
-## PLUS DE MENTION « IA » (Mathieu, 20/12 22:51, dès le 21/12)
+## PLUS DE MENTION « IA » (ANCIEN, REMPLACÉ le 23/12 par « MENTION IA : OUI » en bas du fichier) (Mathieu, 20/12 22:51, dès le 21/12)
 On ne coche plus « contenu généré par IA » : TikTok tiktok_settings.videoMadeWithAi = false ; YouTube containsSyntheticMedia = false. Valable pour tous les envois à partir du 21/12.
 
 ## PLUS DE MINIATURE YOUTUBE (Mathieu, 21/12 08:32)
@@ -153,3 +153,6 @@ Rotation (pour ne jamais publier deux jours de suite le même jeu de hashtags) :
 - TikTok, 5 hashtags : #anyme023 + #anyme toujours ; 1 autre ANYME en rotation (#anymecore, #anymeedit, #anymesvideos) ; 1 de la famille de la plateforme d'origine du moment (TWITCH si extrait de live Twitch, YOUTUBE si extrait d'un vlog YouTube) ; 1 d'HUMOUR ou de STREAMS en alternance. #twitchgaming et #youtubegaming seulement si le moment est vraiment dans un jeu.
 - YouTube, 3 hashtags : #anyme023 + 1 de la famille de la plateforme d'origine + 1 d'HUMOUR ou de STREAMS.
 - Tenir un compteur de rotation dans published.json (champ hashtags de chaque clip) et prendre à chaque clip les hashtags les moins utilisés récemment.
+
+## MENTION « IA » : OUI (Mathieu, 23/12 23:04 — FAIT FOI, remplace « PLUS DE MENTION IA », dès le 24/12)
+On repasse à la mention « contenu généré par IA » sur TOUS les envois : TikTok tiktok_settings.videoMadeWithAi = TRUE ; YouTube containsSyntheticMedia = TRUE (et posts_update_post_metadata contains_synthetic_media true si besoin). Partout où ce fichier dit « videoMadeWithAi false », « containsSyntheticMedia false » ou « pas de mention IA », c'est désormais true / mention IA oui.
