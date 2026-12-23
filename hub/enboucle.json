@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22T06:20:00+01:00",
- "date_label": "Mardi 22 décembre",
+ "updated": "2026-12-23T05:50:00+01:00",
+ "date_label": "Mercredi 23 décembre",
  "alerts": [],
  "channel": {
   "headline": [
    "EN BOUCLE :",
-   "5 clips prêts"
+   "5 clips programmés"
   ],
-  "summary": "5 clips racontés : YouTube programmé en public aux 5 créneaux, TikTok en brouillons à publier à la main. Plus de mention IA, aucun lien dans les textes, pas de miniature. Le clip 21 (Gliss Park) est court (20 s) et son premier plan montre peu le visage d'Anyme.",
+  "summary": "5 clips racontés programmés en public aux 5 créneaux, sur YouTube ET TikTok (plus de brouillon). Aucun lien dans les textes, pas de mention IA, pas de miniature. Les clips 22 (27 s) et 25 (28,6 s) sont un peu sous les 30 s ; le 23 a un plan de rayon sans visage.",
   "kpis": [
    {
     "platform": "TikTok",
-    "label": "Brouillons",
-    "detail": "5 à publier à la main",
+    "label": "Vidéos programmées",
+    "detail": "5 publiques, créneaux auto",
     "value": null,
     "unit": "vues",
     "bar": 0
@@ -35,62 +35,62 @@
    {
     "time": "07:30",
     "platform": "YouTube",
-    "title": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
+    "title": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
     "status": "programmé"
    },
    {
     "time": "07:30",
     "platform": "TikTok",
-    "title": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
-    "status": "brouillon à publier"
-   },
-   {
-    "time": "10:00",
-    "platform": "YouTube",
-    "title": "Anyme et Mamie en voiture sur circuit : on s'accroche",
+    "title": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
     "status": "programmé"
    },
    {
     "time": "10:00",
-    "platform": "TikTok",
-    "title": "Anyme et Mamie en voiture sur circuit : on s'accroche",
-    "status": "brouillon à publier"
+    "platform": "YouTube",
+    "title": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
+    "status": "programmé"
    },
    {
-    "time": "12:30",
-    "platform": "YouTube",
-    "title": "Anyme sort un tour de cartes chez MrBeast",
+    "time": "10:00",
+    "platform": "TikTok",
+    "title": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
     "status": "programmé"
    },
    {
     "time": "12:30",
+    "platform": "YouTube",
+    "title": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
+    "status": "programmé"
+   },
+   {
+    "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme sort un tour de cartes chez MrBeast",
-    "status": "brouillon à publier"
+    "title": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
+    "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "YouTube",
-    "title": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
+    "title": "Anyme débarque dans le hangar de MrBeast",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "TikTok",
-    "title": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
-    "status": "brouillon à publier"
+    "title": "Anyme débarque dans le hangar de MrBeast",
+    "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "YouTube",
-    "title": "Anyme au Gliss Park : l'envie pressante",
+    "title": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
     "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "TikTok",
-    "title": "Anyme au Gliss Park : l'envie pressante",
-    "status": "brouillon à publier"
+    "title": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
+    "status": "programmé"
    }
   ],
   "upcoming": [
