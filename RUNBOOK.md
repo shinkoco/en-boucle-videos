@@ -107,16 +107,16 @@ Pourquoi : le 1er clip TikTok (ancien format, extrait habillé) a été classé 
 - Légende TikTok (BROUILLON) :
   [1 phrase courte qui présente le moment, avec un angle]
   (ligne vide) Le meilleur d'Anyme. Encore et encore. ↻
-  (ligne vide) #anyme023 #anyme + 2 à 3 hashtags du contenu réel (4 à 5 au total).
+  (ligne vide) 5 hashtags de la LISTE DE HASHTAGS (en bas du fichier).
   PAS de « média indépendant, non officiel » dans les légendes (c'est dans la bio).
-- Hashtags TikTok (18/12) : #anyme023 #anyme TOUJOURS + 2 à 3 selon le CONTENU RÉEL (pas le nom du format ; un débat drôle peut mêler débat et humour). Rotations de départ : A Humour #twitchfr #humourtwitch #momentdrole · B Réaction #clipsdetwitch #reaction #reactiontwitch · C Débat #twitchfrance #debat #discussion · D Insolite #clipsdetwitch #insolite #momentinsolite · E GTA RP #gtarp #gtarpfr #twitchfr. Autres candidats : #clipstwitch #humourfr #fourire #reactionlive #debatlive #wtf #roleplay #momentculte #bestofstream #streamerfr. Aucun hashtag sans rapport ; exclus : #fyp #pourtoi #viral #tendance #shorts.
-- Hashtags YouTube : 3 seulement = #Anyme023 #Anyme + 1 selon le contenu (#TwitchFR, #HumourTwitch, #Reaction, #Debat, #GTARP, #Insolite).
+- Hashtags TikTok (LISTE DE MATHIEU, 23/12, remplace toutes les anciennes listes) : voir « LISTE DE HASHTAGS » en bas du fichier. 5 hashtags par légende, en rotation.
+- Hashtags YouTube : 3 seulement, pris dans la LISTE DE HASHTAGS en bas du fichier (#anyme023 + 1 de plateforme + 1 d'humour ou de streams).
 - Tags YouTube : 10 à 15. Socle : anyme, anyme023, anyme twitch, clip anyme, clip anyme023, streamer anyme, live anyme, twitch français, streamer français, clips twitch ; + sujet exact, personnes présentes, contexte. Pas de bourrage (le titre compte bien plus).
 - Mots-clés de la chaîne YouTube (réglés à la main par Mathieu dans Studio) : « Anyme, Anyme023, Anyme Twitch, streamer Anyme, live Anyme, clips Anyme, clip Anyme023, best of Anyme, extraits Anyme, moments Anyme, moments cultes Anyme, réactions Anyme, Twitch français, Twitch FR, streamer français, streamers français, clips Twitch, extraits Twitch, moments Twitch, meilleurs moments Twitch, live français, clips de live, réactions en live, humour Twitch, moments drôles Twitch, débat Twitch, discussion Twitch, réaction streamer, culture Twitch, actualité streamers, EN BOUCLE FR ».
 - Horaires (décision du 19/12, test 14 jours à partir du 20/12, sans changer le format en même temps) : 07:30, 10:00, 12:30, 16:30, 18:45 (Paris) — corrigés le 19/12 : rien après 19 h, comme les plages les plus fréquentes de 023 TEAM (7 h, 9 h, 11 h, 13 h, 17 h, 19 h). Hypothèse de test, pas une conclusion. Mêmes créneaux visés sur TikTok (Mathieu publie les brouillons) et YouTube (programmés). Créneau déjà passé au moment du run = programmé le lendemain. Bilan après 14 jours : vues à 24 h et 48 h, durée moyenne, complétion, abonnés gagnés par vidéo.
 - YouTube Short :
   - Titre : « Anyme » au début, naturel, descriptif, sans surenchère (95 car. max, pas besoin de les remplir).
-  - Description : 1 phrase sur le moment / ligne vide / « Le meilleur d'Anyme. Encore et encore. ↻ » / ligne vide / 3 hashtags (#Anyme023 #Anyme + 1 ciblé). La mention non officielle reste dans la description de la chaîne, pas dans chaque vidéo.
+  - Description : 1 phrase sur le moment / ligne vide / « Le meilleur d'Anyme. Encore et encore. ↻ » / ligne vide / 3 hashtags (voir LISTE DE HASHTAGS). La mention non officielle reste dans la description de la chaîne, pas dans chaque vidéo.
   - Mots-clés : ~10 adaptés au clip (anyme, anyme023, anyme twitch, clip anyme, best of anyme, twitch français, streamer français, [sujet], [invité éventuel]).
   - Premier commentaire : SEULEMENT si une vraie question suscite des réponses (« À sa place, tu aurais réagi comment ? », « Vous êtes d'accord avec lui ? », Devine la suite : « A ou B ? Tu as trois secondes pour choisir. »).
 - Analyse 2 semaines : vues issues de la recherche, termes de recherche, rétention, interactions.
@@ -140,3 +140,16 @@ On ne génère plus de miniature : pas d'appel à tools/make_miniature.py, pas d
 - Plus de brouillon TikTok : la tâche PROGRAMME les 5 clips sur TikTok @enboucle023 ET sur YouTube, aux mêmes créneaux (07:30, 10:00, 12:30, 16:30, 18:45 Paris), sans intervention de Mathieu.
 - TikTok : posts_create_post avec scheduled_for + timezone Europe/Paris et tiktok_settings {draft:false, privacyLevel:"PUBLIC_TO_EVERYONE", allowComment:true, allowDuet:true, allowStitch:true, contentPreviewConfirmed:true, expressConsentGiven:true, videoMadeWithAi:false}. Jamais publish_now. Vérifier statut « scheduled » et draft false. Même vidéo, même créneau que le Short YouTube (TikTok à l'heure pile ou +5 min).
 - Autres règles inchangées : aucun lien dans les textes, pas de mention IA, pas de miniature. Si TikTok refuse une programmation, réessayer une fois, puis le noter dans le récap (pas de brouillon de secours).
+
+
+## LISTE DE HASHTAGS (Mathieu, 23/12 — FAIT FOI, supprime les anciennes listes : #twitchfr #humourtwitch #momentdrole #clipsdetwitch #reaction #debat #insolite #gtarp #vlog, etc.)
+Seuls ces hashtags sont autorisés, en minuscules, jamais d'autres :
+- ANYME : #anyme023 #anyme #anymecore #anymeedit #anymesvideos
+- TWITCH : #twitch #twitchclips #twitchstream #twitchgaming #twitchlive
+- YOUTUBE : #youtube #youtubevideo #youtubegaming #youtubevideos #youtubeclips
+- STREAMS : #streams #streaming #streamers #streamclips
+- HUMOUR : #humour #humours #fun #drole #drole_videos #drolehumour
+Rotation (pour ne jamais publier deux jours de suite le même jeu de hashtags) :
+- TikTok, 5 hashtags : #anyme023 + #anyme toujours ; 1 autre ANYME en rotation (#anymecore, #anymeedit, #anymesvideos) ; 1 de la famille de la plateforme d'origine du moment (TWITCH si extrait de live Twitch, YOUTUBE si extrait d'un vlog YouTube) ; 1 d'HUMOUR ou de STREAMS en alternance. #twitchgaming et #youtubegaming seulement si le moment est vraiment dans un jeu.
+- YouTube, 3 hashtags : #anyme023 + 1 de la famille de la plateforme d'origine + 1 d'HUMOUR ou de STREAMS.
+- Tenir un compteur de rotation dans published.json (champ hashtags de chaque clip) et prendre à chaque clip les hashtags les moins utilisés récemment.
