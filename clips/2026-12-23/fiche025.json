@@ -1,0 +1,67 @@
+{
+ "src": "/tmp/src/c6W0FHkRujQ_top2.mp4",
+ "hook": "Il débarque chez MrBeast",
+ "title": "ANYME CHEZ MRBEAST",
+ "speech": [
+  [
+   18.9,
+   20.3,
+   "…au *lieu*…"
+  ],
+  [
+   20.4,
+   24.5,
+   "On va tourner, on va essayer nos *tenues*, je sais pas quoi."
+  ],
+  [
+   24.7,
+   25.6,
+   "*Wesh* !"
+  ],
+  [
+   27.9,
+   28.9,
+   "*Wesh* !"
+  ],
+  [
+   84.5,
+   86.5,
+   "Oh my *God* !"
+  ],
+  [
+   86.6,
+   89.4,
+   "J'ai vu une *entrevue*, franchement c'est bien."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    14.0,
+    18.9
+   ],
+   "vo": "/tmp/w/vo/a25.wav",
+   "vo_at": 0.1,
+   "vocap": "Anyme débarque dans le hangar de MrBeast, à vingt-deux heures."
+  },
+  {
+   "clip": [
+    18.9,
+    30.5
+   ]
+  },
+  {
+   "clip": [
+    82.5,
+    89.8
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z25.wav",
+ "end_vocap": "Moralité : arrivé en rose, reparti en violet.",
+ "num": 25,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}

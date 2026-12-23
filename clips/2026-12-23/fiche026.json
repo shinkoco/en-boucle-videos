@@ -1,0 +1,93 @@
+{
+ "src": "/tmp/src/c6W0FHkRujQ_top4.mp4",
+ "hook": "Menthe ou liquide vaisselle ?",
+ "title": "LA MENTHE DE MRBEAST",
+ "speech": [
+  [
+   31.8,
+   34.5,
+   "C'est *dégueulasse*."
+  ],
+  [
+   34.6,
+   36.2,
+   "Il fait *chaud*, frère."
+  ],
+  [
+   36.3,
+   37.5,
+   "Attends, on doit parler en *anglais* ?"
+  ],
+  [
+   37.6,
+   38.8,
+   "Non, on peut parler en français, ils vont *traduire*."
+  ],
+  [
+   42.2,
+   43.4,
+   "Ils vont *traduire* comme ça."
+  ],
+  [
+   43.5,
+   46.2,
+   "It's so *hot*…"
+  ],
+  [
+   46.3,
+   48.5,
+   "C'est parti pour la *destruction*."
+  ],
+  [
+   57.1,
+   58.5,
+   "Là, en gros, il y a toutes les *cibles*."
+  ],
+  [
+   58.6,
+   59.7,
+   "Il y a un truc de *paintball*."
+  ],
+  [
+   59.8,
+   64.4,
+   "Les cinq cibles qui ont reçu le plus de coups sont *éliminées* de la vidéo."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    30.0,
+    33.6
+   ],
+   "vo": "/tmp/w/vo/a26.wav",
+   "vo_at": 0.1,
+   "vocap": "Chez MrBeast, une pastille à la menthe fait débat."
+  },
+  {
+   "clip": [
+    33.6,
+    38.8
+   ]
+  },
+  {
+   "clip": [
+    42.1,
+    48.6
+   ]
+  },
+  {
+   "clip": [
+    55.0,
+    64.5
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z26.wav",
+ "end_vocap": "Moralité : menthe ou liquide vaisselle… il n'a pas tranché.",
+ "num": 26,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}

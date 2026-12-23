@@ -1,0 +1,88 @@
+{
+ "src": "/tmp/src/vyGfXk6LN4A_top1.mp4",
+ "hook": "Un chocolat… qui sent le gâteau de Noël",
+ "title": "PETIT DÉJEUNER ÉPICÉ",
+ "speech": [
+  [
+   38.6,
+   41.6,
+   "Ah, c'est trop *bon* !"
+  ],
+  [
+   41.8,
+   44.0,
+   "Un peu pain d'épices, mais en même temps gâteau de *Noël*."
+  ],
+  [
+   44.1,
+   45.7,
+   "Comme un peu un *chai latté*, non ?"
+  ],
+  [
+   49.2,
+   52.3,
+   "On dirait un chai latté au *chocolat*."
+  ],
+  [
+   52.4,
+   55.2,
+   "Je mange des gâteaux d'*apéro* après manger."
+  ],
+  [
+   55.3,
+   58.0,
+   "L'apéro, il n'y a pas d'*heure*."
+  ],
+  [
+   66.4,
+   67.7,
+   "C'est bon, tu vas te faire couper les *cheveux*."
+  ],
+  [
+   67.8,
+   70.2,
+   "Vous allez me dire : mais pourquoi tu veux te couper les cheveux ?"
+  ],
+  [
+   70.3,
+   72.4,
+   "Je vais être très *moche*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    35.4,
+    39.8
+   ],
+   "vo": "/tmp/w/vo/a24.wav",
+   "vo_at": 0.1,
+   "vocap": "Anyme goûte le petit déjeuner local : un chocolat épicé."
+  },
+  {
+   "clip": [
+    39.8,
+    48.9
+   ]
+  },
+  {
+   "clip": [
+    48.9,
+    58.0
+   ]
+  },
+  {
+   "clip": [
+    66.2,
+    72.6
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z24.wav",
+ "end_vocap": "Moralité : pas d'heure pour l'apéro… ni pour la coupe de cheveux.",
+ "num": 24,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}

@@ -1,0 +1,79 @@
+{
+ "src": "/tmp/src/K2NgsXz_8Hs_top1.mp4",
+ "hook": "Le chauffeur l'emmène… à la poste",
+ "title": "VISITE GUIDÉE AU VIETNAM",
+ "speech": [
+  [
+   6.7,
+   8.6,
+   "Ce gentil monsieur nous a fait faire le *tour* de la ville,"
+  ],
+  [
+   12.9,
+   15.6,
+   "pour nous amener au… *bureau de poste*."
+  ],
+  [
+   20.8,
+   23.5,
+   "Quelle *chaleur*, frérot…"
+  ],
+  [
+   24.0,
+   26.9,
+   "Ah, thank you. It was *cool*, hein."
+  ],
+  [
+   27.0,
+   28.0,
+   "Si vous venez au *Vietnam*,"
+  ],
+  [
+   28.1,
+   34.0,
+   "allez le voir directement ici. J'ai pas l'adresse, j'ai pas le *nom*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    2.6,
+    6.7
+   ],
+   "vo": "/tmp/w/vo/a22.wav",
+   "vo_at": 0.1,
+   "vocap": "Au Vietnam, un chauffeur de moto lui fait visiter la ville."
+  },
+  {
+   "clip": [
+    6.7,
+    8.6
+   ]
+  },
+  {
+   "clip": [
+    12.9,
+    15.6
+   ]
+  },
+  {
+   "clip": [
+    20.8,
+    27.4
+   ]
+  },
+  {
+   "clip": [
+    27.4,
+    34.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z22.wav",
+ "end_vocap": "Moralité : au Vietnam, la plus belle visite… c'est la poste.",
+ "num": 22,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}

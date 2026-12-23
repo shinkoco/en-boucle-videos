@@ -1,5 +1,5 @@
 {
- "next_num": 22,
+ "next_num": 27,
  "clips": [
   {
    "num": 1,
@@ -695,6 +695,231 @@
      "vlog"
     ],
     "first_comment": "Ça t'est déjà arrivé en pleine file d'attente ?"
+   }
+  },
+  {
+   "num": 22,
+   "date": "2026-12-23",
+   "file": "clips/2026-12-23/enboucle_022.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "K2NgsXz_8Hs",
+   "extrait": "top1",
+   "effet": "aucun",
+   "script": "Au Vietnam, un chauffeur de moto lui fait visiter la ville. / Moralité : au Vietnam, la plus belle visite… c'est la poste.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#insolite",
+    "#vietnam",
+    "#momentdrole"
+   ],
+   "creneau": "07:30",
+   "legende_tiktok": "Un chauffeur de moto, une visite guidée du Vietnam… qui finit à la poste.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #insolite #vietnam #momentdrole",
+   "youtube": {
+    "titre": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
+    "description": "Un chauffeur de moto fait visiter la ville à Anyme au Vietnam, et la visite se termine à la poste.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme vietnam",
+     "chauffeur de moto",
+     "visite guidée",
+     "bureau de poste",
+     "vlog anyme"
+    ],
+    "firstComment": "Toi, tu aurais fini la visite à la poste ?",
+    "hashtags": [
+     "#Anyme023",
+     "#Anyme",
+     "#Insolite"
+    ]
+   }
+  },
+  {
+   "num": 23,
+   "date": "2026-12-23",
+   "file": "clips/2026-12-23/enboucle_023.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "K2NgsXz_8Hs",
+   "extrait": "top5",
+   "effet": "aucun",
+   "script": "Au Vietnam, Anyme cherche un cadeau pour un ami. / Moralité : l'ami en question, c'était lui.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#momentdrole",
+    "#humourtwitch",
+    "#mickey"
+   ],
+   "creneau": "10:00",
+   "legende_tiktok": "Il cherche un cadeau pour un pote… et c'est pour lui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #momentdrole #humourtwitch #mickey",
+   "youtube": {
+    "titre": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
+    "description": "Anyme fait ses courses au Vietnam et cherche un cadeau pour un ami. L'ami, c'est lui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme vietnam",
+     "mickey",
+     "collection",
+     "blind box",
+     "vlog anyme"
+    ],
+    "firstComment": "Tu t'offres des cadeaux à toi-même aussi ?",
+    "hashtags": [
+     "#Anyme023",
+     "#Anyme",
+     "#HumourTwitch"
+    ]
+   }
+  },
+  {
+   "num": 24,
+   "date": "2026-12-23",
+   "file": "clips/2026-12-23/enboucle_024.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "vyGfXk6LN4A",
+   "extrait": "top1",
+   "effet": "aucun",
+   "script": "Anyme goûte le petit déjeuner local : un chocolat épicé. / Moralité : pas d'heure pour l'apéro… ni pour la coupe de cheveux.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#momentdrole",
+    "#humourtwitch",
+    "#vlog"
+   ],
+   "creneau": "12:30",
+   "legende_tiktok": "Un chocolat épicé, de l'apéro au petit déj, et une coupe de cheveux annoncée moche.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #momentdrole #humourtwitch #vlog",
+   "youtube": {
+    "titre": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
+    "description": "Petit déjeuner local pour Anyme : un chocolat épicé, de l'apéro après manger, et une coupe de cheveux qui s'annonce très moche.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme petit déjeuner",
+     "chocolat épicé",
+     "coupe de cheveux",
+     "vlog anyme",
+     "moment drôle anyme"
+    ],
+    "firstComment": "Apéro après le repas : tu valides ou pas ?",
+    "hashtags": [
+     "#Anyme023",
+     "#Anyme",
+     "#HumourTwitch"
+    ]
+   }
+  },
+  {
+   "num": 25,
+   "date": "2026-12-23",
+   "file": "clips/2026-12-23/enboucle_025.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "c6W0FHkRujQ",
+   "extrait": "top2",
+   "effet": "aucun",
+   "script": "Anyme débarque dans le hangar de MrBeast, à vingt-deux heures. / Moralité : arrivé en rose, reparti en violet.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#mrbeast",
+    "#insolite",
+    "#momentdrole"
+   ],
+   "creneau": "16:30",
+   "legende_tiktok": "Anyme débarque dans le hangar de MrBeast. Arrivé en rose, reparti en violet.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #insolite #momentdrole",
+   "youtube": {
+    "titre": "Anyme débarque dans le hangar de MrBeast",
+    "description": "Anyme arrive dans le hangar de MrBeast à 22h, essaie les tenues, et finit en survêtement violet.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #MrBeast",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme mrbeast",
+     "hangar mrbeast",
+     "beast games",
+     "vlog anyme",
+     "anyme états-unis"
+    ],
+    "firstComment": "Toi, tu serais resté calme chez MrBeast ?",
+    "hashtags": [
+     "#Anyme023",
+     "#Anyme",
+     "#MrBeast"
+    ]
+   }
+  },
+  {
+   "num": 26,
+   "date": "2026-12-23",
+   "file": "clips/2026-12-23/enboucle_026.mp4",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "c6W0FHkRujQ",
+   "extrait": "top4",
+   "effet": "aucun",
+   "script": "Chez MrBeast, une pastille à la menthe fait débat. / Moralité : menthe ou liquide vaisselle… il n'a pas tranché.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#mrbeast",
+    "#humourtwitch",
+    "#momentdrole"
+   ],
+   "creneau": "18:45",
+   "legende_tiktok": "Menthe ou liquide vaisselle ? Le débat est lancé chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #humourtwitch #momentdrole",
+   "youtube": {
+    "titre": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
+    "description": "Chez MrBeast, une pastille à la menthe divise : menthe ou liquide vaisselle ? Anyme n'a pas tranché.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #MrBeast",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme mrbeast",
+     "beast games",
+     "pastille menthe",
+     "liquide vaisselle",
+     "moment drôle anyme"
+    ],
+    "firstComment": "Menthe ou liquide vaisselle : ton verdict ?",
+    "hashtags": [
+     "#Anyme023",
+     "#Anyme",
+     "#MrBeast"
+    ]
    }
   }
  ]

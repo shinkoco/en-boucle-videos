@@ -1,0 +1,103 @@
+{
+ "src": "/tmp/src/K2NgsXz_8Hs_top5.mp4",
+ "hook": "Un cadeau pour son meilleur pote",
+ "title": "ANYME FAIT SES COURSES",
+ "speech": [
+  [
+   0.0,
+   2.9,
+   "Mais t'as pas un pote à qui tu penses, à qui tu veux ramener un petit truc ?"
+  ],
+  [
+   3.0,
+   5.0,
+   "T'as bien raison. Je pense à ce *pote*."
+  ],
+  [
+   5.1,
+   5.9,
+   "Ce pote, c'est *moi*."
+  ],
+  [
+   5.95,
+   7.2,
+   "Parce que je suis mon seul *ami*, ok ?"
+  ],
+  [
+   7.3,
+   8.4,
+   "Et je suis *addict* de collection,"
+  ],
+  [
+   8.5,
+   11.0,
+   "donc là on va en acheter *plein*."
+  ],
+  [
+   70.5,
+   72.4,
+   "C'est des Mickey un peu spéciaux, un peu *stylés*."
+  ],
+  [
+   72.5,
+   74.4,
+   "Le *Rainbow* Mickey."
+  ],
+  [
+   74.5,
+   76.7,
+   "Là, j'espère avoir le Rainbow Mickey."
+  ],
+  [
+   76.9,
+   79.2,
+   "Attends, mais tu te *penches* ?"
+  ],
+  [
+   85.9,
+   88.4,
+   "Il y a une chance sur *12*."
+  ],
+  [
+   88.5,
+   90.0,
+   "Mais il est pas mal, en *vrai*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    0.0,
+    4.0
+   ],
+   "vo": "/tmp/w/vo/a23.wav",
+   "vo_at": 0.1,
+   "vocap": "Au Vietnam, Anyme cherche un cadeau pour un ami."
+  },
+  {
+   "clip": [
+    4.0,
+    13.5
+   ]
+  },
+  {
+   "clip": [
+    70.2,
+    79.2
+   ]
+  },
+  {
+   "clip": [
+    85.4,
+    90.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z23.wav",
+ "end_vocap": "Moralité : l'ami en question, c'était lui.",
+ "num": 23,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}
