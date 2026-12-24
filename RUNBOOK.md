@@ -159,3 +159,6 @@ On repasse à la mention « contenu généré par IA » sur TOUS les envois : Ti
 
 ## CADRAGE PLUS FLUIDE (Mathieu, 24/12 : « le suivi des visages fait mal à la tête, la caméra bouge par à-coups »)
 tools/make_enboucle.py track() refait : plan fixe tant qu'Anyme reste au centre ; s'il s'en écarte, glissement doux en courbe en S (0,6 s) qui démarre juste AVANT son déplacement ; recadrage net (sans glissement) à chaque changement de plan de la source ; médiane glissante contre les sauts du détecteur. Ne pas revenir à l'ancien suivi image par image.
+
+## 8 MOMENTS PAR GROSSE VIDÉO (Mathieu, 25/12 00:46 — FAIT FOI)
+Pour inonder les réseaux plus longtemps : dans sources/todo.txt, « top | 8 » pour toute NOUVELLE vidéo d'Anyme et pour toute vidéo ≥ 1 million de vues ; « top | 5 » pour les autres. Une vidéo n'est déclarée épuisée (done.txt) qu'après avoir tiré les 8 moments (ou tous les bons). Plusieurs clips d'une même vidéo sont normaux, mais pas deux le même jour.

@@ -1,19 +1,19 @@
 # id | lien YouTube | début (s ou auto) | fin (s)
 79TD1vz8LHc | https://www.youtube.com/watch?v=79TD1vz8LHc | auto | auto
 O_8Ba-5IpuI | https://www.youtube.com/watch?v=O_8Ba-5IpuI | top | 4
-vyGfXk6LN4A | https://www.youtube.com/watch?v=vyGfXk6LN4A | top | 5
-MZgLdey5dZY | https://www.youtube.com/watch?v=MZgLdey5dZY | top | 4
-fTJ90DUgtSU | https://www.youtube.com/watch?v=fTJ90DUgtSU | top | 4
+vyGfXk6LN4A | https://www.youtube.com/watch?v=vyGfXk6LN4A | top | 8
+MZgLdey5dZY | https://www.youtube.com/watch?v=MZgLdey5dZY | top | 8
+fTJ90DUgtSU | https://www.youtube.com/watch?v=fTJ90DUgtSU | top | 8
 icV7iDMhRi4 | https://www.youtube.com/watch?v=icV7iDMhRi4 | top | 3
 z5rOra3nM_0 | https://www.youtube.com/watch?v=z5rOra3nM_0 | top | 3
-XJlNGwZiX8E | https://www.youtube.com/watch?v=XJlNGwZiX8E | top | 6
+XJlNGwZiX8E | https://www.youtube.com/watch?v=XJlNGwZiX8E | top | 8
 sW8dPpSoexg | https://www.youtube.com/watch?v=sW8dPpSoexg | top | 3
 -A1kjhoa2eQ | https://www.youtube.com/watch?v=-A1kjhoa2eQ | top | 3
 hF7X_U-_1W8 | https://www.youtube.com/watch?v=hF7X_U-_1W8 | top | 3
-kNFSm_ytm3Y | https://www.youtube.com/watch?v=kNFSm_ytm3Y | top | 5
+kNFSm_ytm3Y | https://www.youtube.com/watch?v=kNFSm_ytm3Y | top | 8
 c6W0FHkRujQ | https://www.youtube.com/watch?v=c6W0FHkRujQ | top | 5
 U9uXPtl_A7I | https://www.youtube.com/watch?v=U9uXPtl_A7I | top | 5
 K2NgsXz_8Hs | https://www.youtube.com/watch?v=K2NgsXz_8Hs | top | 5
 WfUrDg6Gx3I | https://www.youtube.com/watch?v=WfUrDg6Gx3I | top | 5
 kZIFyDGYD7U | https://www.youtube.com/watch?v=kZIFyDGYD7U | top | 5
-71egLhEpC2k | https://www.youtube.com/watch?v=71egLhEpC2k | top | 5
+71egLhEpC2k | https://www.youtube.com/watch?v=71egLhEpC2k | top | 8
