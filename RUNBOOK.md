@@ -156,3 +156,6 @@ Rotation (pour ne jamais publier deux jours de suite le même jeu de hashtags) :
 
 ## MENTION « IA » : OUI (Mathieu, 23/12 23:04 — FAIT FOI, remplace « PLUS DE MENTION IA », dès le 24/12)
 On repasse à la mention « contenu généré par IA » sur TOUS les envois : TikTok tiktok_settings.videoMadeWithAi = TRUE ; YouTube containsSyntheticMedia = TRUE (et posts_update_post_metadata contains_synthetic_media true si besoin). Partout où ce fichier dit « videoMadeWithAi false », « containsSyntheticMedia false » ou « pas de mention IA », c'est désormais true / mention IA oui.
+
+## CADRAGE PLUS FLUIDE (Mathieu, 24/12 : « le suivi des visages fait mal à la tête, la caméra bouge par à-coups »)
+tools/make_enboucle.py track() refait : plan fixe tant qu'Anyme reste au centre ; s'il s'en écarte, glissement doux en courbe en S (0,6 s) qui démarre juste AVANT son déplacement ; recadrage net (sans glissement) à chaque changement de plan de la source ; médiane glissante contre les sauts du détecteur. Ne pas revenir à l'ancien suivi image par image.

@@ -216,15 +216,48 @@ def track(src, t0, t1, cx, step=0.25):
             xs.append((x + w / 2) / sw if w * h > 0.004 * sw * sh else None)
         else:
             xs.append(None)
-    last = cx  # trous : on garde la dernière position connue
-    for i, v in enumerate(xs):
-        xs[i] = last = v if v is not None else last
-    out, cur = [], xs[0] if xs else cx  # lissage + zone morte : la caméra ne bouge que si le visage sort du centre
-    for v in xs:
-        if abs(v - cur) > 0.03:
-            cur += (v - cur) * 0.35
-        out.append(cur)
-    return [(i * step, v) for i, v in enumerate(out)] or [(0, cx)]
+    # changements de plan de la source (jump cuts) : histogrammes de couleur d'une image à l'autre
+    hists = [cv2.normalize(cv2.calcHist([f], [0, 1, 2], None, [8, 8, 8], [0, 256] * 3), None).flatten() for f in frames]
+    cuts = [0] + [i for i in range(1, len(hists)) if cv2.compareHist(hists[i - 1], hists[i], cv2.HISTCMP_CORREL) < 0.55] + [len(xs)]
+    if not xs:
+        return [(0, cx)]
+    ZONE, EDGE, HOLD, GLIDE = 0.06, 0.10, max(1, int(0.5 / step)), 0.6
+    keys, cur = [], cx
+    for sa, sb in zip(cuts, cuts[1:]):
+        seg = xs[sa:sb]
+        known = [v for v in seg if v is not None]
+        if not known:  # pas de visage dans ce plan : on garde le cadrage
+            keys.append((sa * step, cur)); continue
+        last = known[0]
+        for j, v in enumerate(seg):
+            seg[j] = last = v if v is not None else last
+        med = [float(np.median(seg[max(0, j - 3):j + 4])) for j in range(len(seg))]
+        cur = float(np.median(med[:4]))  # nouveau plan : recadrage NET, sans glissement
+        keys.append((sa * step, cur))
+        t_out, j = 0, 0
+        while j < len(med):
+            if abs(med[j] - cur) > ZONE:
+                t_out += 1
+                if t_out >= HOLD or abs(med[j] - cur) > EDGE:
+                    tgt = float(np.median(med[j:j + 4]))
+                    t0 = max((sa + j - t_out + 1) * step - 0.25, keys[-1][0])  # anticipe : on connaît la suite
+                    keys.append((t0, cur))
+                    for k in range(1, 9):  # courbe en S : démarrage et arrêt en douceur
+                        u = k / 8
+                        keys.append((t0 + GLIDE * u, cur + (tgt - cur) * u * u * (3 - 2 * u)))
+                    cur, t_out = tgt, 0
+                    j = max(j + 1, int((t0 + GLIDE) / step) - sa)
+                    continue
+            else:
+                t_out = 0
+            j += 1
+        keys.append((sb * step - 0.04, cur))  # tenu jusqu'à la coupe suivante
+    keys.sort(key=lambda k: k[0])
+    out = [keys[0]]
+    for t, v in keys[1:]:
+        if t > out[-1][0] + 1e-3:
+            out.append((t, v))
+    return out
 
 
 def xexpr(keys):
