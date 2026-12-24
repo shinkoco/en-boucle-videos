@@ -132,7 +132,7 @@ Aucun lien cliquable (http, https, www, twitch.tv/…, youtu.be/…) dans les de
 ## PLUS DE MENTION « IA » (ANCIEN, REMPLACÉ le 23/12 par « MENTION IA : OUI » en bas du fichier) (Mathieu, 20/12 22:51, dès le 21/12)
 On ne coche plus « contenu généré par IA » : TikTok tiktok_settings.videoMadeWithAi = false ; YouTube containsSyntheticMedia = false. Valable pour tous les envois à partir du 21/12.
 
-## PLUS DE MINIATURE YOUTUBE (Mathieu, 21/12 08:32)
+## PLUS DE MINIATURE YOUTUBE (ANCIEN, REMPLACÉ le 25/12 par « MINIATURE = CAPTURE DU CLIP » en bas) (Mathieu, 21/12 08:32)
 On ne génère plus de miniature : pas d'appel à tools/make_miniature.py, pas de champ thumbnail dans media_items YouTube (YouTube choisit l'image lui-même). Cette règle remplace la section « miniature style A ». Les outils et les anciennes miniatures restent dans le dépôt, sans usage.
 
 
@@ -162,3 +162,8 @@ tools/make_enboucle.py track() refait : plan fixe tant qu'Anyme reste au centre 
 
 ## 8 MOMENTS PAR GROSSE VIDÉO (Mathieu, 25/12 00:46 — FAIT FOI)
 Pour inonder les réseaux plus longtemps : dans sources/todo.txt, « top | 8 » pour toute NOUVELLE vidéo d'Anyme et pour toute vidéo ≥ 1 million de vues ; « top | 5 » pour les autres. Une vidéo n'est déclarée épuisée (done.txt) qu'après avoir tiré les 8 moments (ou tous les bons). Plusieurs clips d'une même vidéo sont normaux, mais pas deux le même jour.
+
+## MINIATURE = CAPTURE DU CLIP (Mathieu, 25/12 00:48 — FAIT FOI, remplace « PLUS DE MINIATURE »)
+On ne CRÉE plus de miniature (jamais make_miniature.py), mais on donne à YouTube une CAPTURE nette du clip pendant l'accroche (gros texte vert + titre visibles, visage d'Anyme) :
+python3 tools/thumb_frame.py clips/AAAA-MM-JJ/enboucle_NNN.mp4 clips/AAAA-MM-JJ/enboucle_NNN.jpg
+Contrôle visuel (texte lisible, Anyme net), commit + push, attendre 200 sur l'URL raw, puis YouTube media_items = [{"type":"video","url":<mp4 raw>,"thumbnail":<jpg raw>}]. Si YouTube refuse la miniature, publier quand même sans, et le noter dans le récap.
