@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T05:50:00+01:00",
- "date_label": "Mercredi 23 décembre",
+ "updated": "2026-12-24T06:45:00+01:00",
+ "date_label": "Jeudi 24 décembre",
  "alerts": [],
  "channel": {
   "headline": [
    "EN BOUCLE :",
    "5 clips programmés"
   ],
-  "summary": "5 clips racontés programmés en public aux 5 créneaux, sur YouTube ET TikTok (plus de brouillon). Aucun lien dans les textes, pas de mention IA, pas de miniature. Les clips 22 (27 s) et 25 (28,6 s) sont un peu sous les 30 s ; le 23 a un plan de rayon sans visage.",
+  "summary": "5 clips racontés programmés en public aux 5 créneaux, sur YouTube ET TikTok, mention IA cochée, sans lien ni miniature. Les clips 27 (24,9 s), 28 (28,8 s) et 31 (23,5 s) sont sous les 30 s ; le 29 (nuit, parc) a des plans sombres où Anyme est moins visible. Les extraits étant en AV1, ils ont été convertis avant montage.",
   "kpis": [
    {
     "platform": "TikTok",
@@ -35,61 +35,61 @@
    {
     "time": "07:30",
     "platform": "YouTube",
-    "title": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
+    "title": "Anyme apprend à pêcher sur une jetée… et attrape un poisson",
     "status": "programmé"
    },
    {
     "time": "07:30",
     "platform": "TikTok",
-    "title": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
+    "title": "Anyme apprend à pêcher sur une jetée… et attrape un poisson",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "YouTube",
-    "title": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
+    "title": "Anyme et son pote : qui fait vraiment 1m80 ?",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "TikTok",
-    "title": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
+    "title": "Anyme et son pote : qui fait vraiment 1m80 ?",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
+    "title": "Anyme de nuit dans un parc : une attraction trempée",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
+    "title": "Anyme de nuit dans un parc : une attraction trempée",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "YouTube",
-    "title": "Anyme débarque dans le hangar de MrBeast",
+    "title": "Anyme au Vietnam : c'est quoi la dernière fois que t'as pleuré ?",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "TikTok",
-    "title": "Anyme débarque dans le hangar de MrBeast",
+    "title": "Anyme au Vietnam : c'est quoi la dernière fois que t'as pleuré ?",
     "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "YouTube",
-    "title": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
+    "title": "Anyme chez MrBeast : les mesures de sa pièce de stream",
     "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "TikTok",
-    "title": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
+    "title": "Anyme chez MrBeast : les mesures de sa pièce de stream",
     "status": "programmé"
    }
   ],
