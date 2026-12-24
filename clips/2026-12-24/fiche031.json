@@ -1,0 +1,47 @@
+{
+ "src": "/tmp/hq/c6W0FHkRujQ_top3.mp4",
+ "hook": "Ils veulent les mesures de sa pièce.",
+ "title": "CHEZ MRBEAST",
+ "speech": [
+  [
+   71.4,
+   77.3,
+   "Ils m'ont demandé les mesures de ma pièce de *stream*, les objets, les photos, *tous les murs*."
+  ],
+  [
+   78.7,
+   83.5,
+   "Ils ont demandé un *POV* de ma caméra : comment ça rend *avec moi* et *sans moi*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    60.8,
+    65.6
+   ],
+   "vo": "/tmp/w/vo/a34.wav",
+   "vo_at": 0.1,
+   "vocap": "Chez MrBeast, Anyme raconte ce qu'on lui a demandé pour sa pièce de stream."
+  },
+  {
+   "clip": [
+    70.8,
+    77.4
+   ]
+  },
+  {
+   "clip": [
+    77.4,
+    84.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z34.wav",
+ "end_vocap": "Moralité : ils voulaient voir comment ça rend avec lui… et sans lui.",
+ "num": 31,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}

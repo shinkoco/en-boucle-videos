@@ -1,0 +1,73 @@
+{
+ "src": "/tmp/hq/icV7iDMhRi4_top3.mp4",
+ "hook": "Il n'avait jamais pêché.",
+ "title": "PREMIÈRE PÊCHE",
+ "speech": [
+  [
+   50.5,
+   52.7,
+   "Tiens comme ça, pour que ton fil *descende*."
+  ],
+  [
+   55.8,
+   56.6,
+   "Il s'est *tiré* ?"
+  ],
+  [
+   62.0,
+   63.2,
+   "Ça a *mordu* à un moment !"
+  ],
+  [
+   65.7,
+   66.9,
+   "Il a un *poisson*, les gars !"
+  ],
+  [
+   66.9,
+   67.9,
+   "J'ai un *poisson* !"
+  ],
+  [
+   82.9,
+   85.9,
+   "J'ai jamais *pêché*… mais il y a tellement de *poissons* ici !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    46.9,
+    49.9
+   ],
+   "vo": "/tmp/w/vo/a27.wav",
+   "vo_at": 0.1,
+   "vocap": "Sur une jetée, Anyme apprend à pêcher."
+  },
+  {
+   "clip": [
+    49.9,
+    56.0
+   ]
+  },
+  {
+   "clip": [
+    61.6,
+    68.4
+   ]
+  },
+  {
+   "clip": [
+    82.6,
+    86.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z27.wav",
+ "end_vocap": "Moralité : il n'avait jamais pêché… et il a quand même un poisson.",
+ "crop_x": 0.5,
+ "num": 27,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}

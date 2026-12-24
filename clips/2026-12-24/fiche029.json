@@ -1,0 +1,99 @@
+{
+ "src": "/tmp/hq/XJl3.mp4",
+ "hook": "Elle est trempée, l'attraction.",
+ "title": "NUIT AU PARC",
+ "speech": [
+  [
+   23.1,
+   24.5,
+   "Ah ouais, c'est *mouillé* un petit peu."
+  ],
+  [
+   24.5,
+   25.8,
+   "C'est un peu mouillé *quand même*."
+  ],
+  [
+   25.8,
+   26.9,
+   "Elle est mouillée de *malade*."
+  ],
+  [
+   26.9,
+   27.9,
+   "Mais c'est *trempé*, non ?"
+  ],
+  [
+   27.9,
+   29.2,
+   "Et moi je m'assois du côté *trempé*."
+  ],
+  [
+   43.0,
+   44.7,
+   "Ah, je vais *vomir*, les gars !"
+  ],
+  [
+   71.5,
+   74.5,
+   "Je pense que je peux *tomber*."
+  ],
+  [
+   74.6,
+   76.7,
+   "Tenez-vous, c'est hyper *dangereux* !"
+  ],
+  [
+   77.6,
+   79.0,
+   "Mais attends, *pourquoi* ?"
+  ],
+  [
+   80.0,
+   81.8,
+   "Qu'est-ce qu'on a fait pour arriver *là* ?"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    13.9,
+    18.7
+   ],
+   "vo": "/tmp/w/vo/a33.wav",
+   "vo_at": 0.1,
+   "vocap": "Dans un parc d'attractions, de nuit, Anyme monte sur une attraction trempée."
+  },
+  {
+   "clip": [
+    18.7,
+    29.4
+   ]
+  },
+  {
+   "clip": [
+    42.8,
+    44.9
+   ]
+  },
+  {
+   "clip": [
+    71.0,
+    77.0
+   ]
+  },
+  {
+   "clip": [
+    77.0,
+    82.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z33.wav",
+ "end_vocap": "Moralité : qu'est-ce qu'on a fait pour arriver là ?",
+ "num": 29,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.0
+}

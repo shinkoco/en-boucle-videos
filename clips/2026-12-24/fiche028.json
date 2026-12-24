@@ -1,0 +1,82 @@
+{
+ "src": "/tmp/hq/z5rOra3nM_0_top1.mp4",
+ "hook": "Il fait vraiment 1m80 ?",
+ "title": "LA TOISE DU CIRCUIT",
+ "speech": [
+  [
+   30.8,
+   32.3,
+   "Tu ne fais pas *1m80*, tu es un peu plus grand."
+  ],
+  [
+   32.3,
+   33.6,
+   "Non mais toi, tu ne fais pas *1m80*."
+  ],
+  [
+   35.1,
+   36.1,
+   "Ah si, je fais *1m80*."
+  ],
+  [
+   37.8,
+   40.6,
+   "Je fais *1m80*, frère ! Qu'est-ce qu'il se *passe* ?"
+  ],
+  [
+   40.6,
+   41.9,
+   "C'est quoi ce *procès* ?"
+  ],
+  [
+   41.9,
+   43.2,
+   "C'est sur ma *carte d'identité* !"
+  ],
+  [
+   43.8,
+   45.4,
+   "Frérot, il fait *1m80*."
+  ],
+  [
+   45.4,
+   46.4,
+   "Regarde le *sol*."
+  ],
+  [
+   47.4,
+   49.4,
+   "On est au même *endroit* !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    21.8,
+    27.0
+   ],
+   "vo": "/tmp/w/vo/a28.wav",
+   "vo_at": 0.1,
+   "vocap": "Sur un circuit, Anyme et son pote se chamaillent : qui fait vraiment un mètre quatre-vingts ?"
+  },
+  {
+   "clip": [
+    30.6,
+    36.3
+   ]
+  },
+  {
+   "clip": [
+    37.6,
+    51.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z28.wav",
+ "end_vocap": "Moralité : un jour, il faudra sortir la toise.",
+ "crop_x": 0.5,
+ "num": 28,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}

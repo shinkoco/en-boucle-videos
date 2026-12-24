@@ -1,0 +1,94 @@
+{
+ "src": "/tmp/hq/K2N_full.mp4",
+ "hook": "La dernière fois qu'il a pleuré ?",
+ "title": "LA JAUGE DE TRISTESSE",
+ "speech": [
+  [
+   47.2,
+   52.0,
+   "Ça a l'air d'être un délire d'être *triste* ici."
+  ],
+  [
+   52.0,
+   53.0,
+   "C'est quoi la dernière fois que t'as *pleuré* ?"
+  ],
+  [
+   57.0,
+   62.0,
+   "Frère, j'ai dû pleurer depuis… *une fois par mois*, en vrai, je pense."
+  ],
+  [
+   62.0,
+   65.0,
+   "Il y a des moments où t'es *triste* et il faut tout évacuer."
+  ],
+  [
+   65.0,
+   66.0,
+   "Et tu pleures *tout seul* ?"
+  ],
+  [
+   66.0,
+   67.0,
+   "Bah oui, tu pleures avec *qui* ?"
+  ],
+  [
+   67.0,
+   70.0,
+   "Souvent, c'est quand il est tard, je suis dans ma *chambre*…"
+  ],
+  [
+   70.0,
+   72.0,
+   "Il suffit que tu sois dans un *mood*."
+  ],
+  [
+   76.6,
+   81.8,
+   "Des fois je me dis : vas-y, ça fait du bien. Tu vides la *jauge de tristesse*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    43.0,
+    47.0
+   ],
+   "vo": "/tmp/w/vo/a30.wav",
+   "vo_at": 0.1,
+   "vocap": "Au Vietnam, Anyme et ses potes parlent de la dernière fois qu'ils ont pleuré."
+  },
+  {
+   "clip": [
+    47.0,
+    52.9
+   ]
+  },
+  {
+   "clip": [
+    57.0,
+    64.0
+   ]
+  },
+  {
+   "clip": [
+    64.0,
+    72.0
+   ]
+  },
+  {
+   "clip": [
+    76.6,
+    81.9
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/z30.wav",
+ "end_vocap": "Moralité : parfois, il faut vider la jauge de tristesse.",
+ "crop_x": 0.5,
+ "num": 30,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}
