@@ -167,3 +167,11 @@ Pour inonder les réseaux plus longtemps : dans sources/todo.txt, « top | 8 » 
 On ne CRÉE plus de miniature (jamais make_miniature.py), mais on donne à YouTube une CAPTURE nette du clip pendant l'accroche (gros texte vert + titre visibles, visage d'Anyme) :
 python3 tools/thumb_frame.py clips/AAAA-MM-JJ/enboucle_NNN.mp4 clips/AAAA-MM-JJ/enboucle_NNN.jpg
 Contrôle visuel (texte lisible, Anyme net), commit + push, attendre 200 sur l'URL raw, puis YouTube media_items = [{"type":"video","url":<mp4 raw>,"thumbnail":<jpg raw>}]. Si YouTube refuse la miniature, publier quand même sans, et le noter dans le récap.
+
+## ACCROCHES ET TITRES PLUS PUNCHY (Mathieu, 25/12 22:12 — FAIT FOI)
+Accroche à l'écran (hook, 3 premières secondes) : 2 à 6 mots, qui créent une TENSION ou une QUESTION, jamais une description plate. Elle donne envie de voir la chute sans la révéler, et ne ment jamais.
+- Leviers : contraste (« Il fait 1m60. Il jure 1m80. »), défi ou pari (« Il n'a jamais pêché. Pari tenu ? »), chiffre ou détail fou (« 3 heures pour un dessert »), réaction (« Il ne s'y attendait PAS »), question directe au spectateur (« Tu aurais osé ? »).
+- À bannir : les phrases d'état neutres (« On attend le nectar. », « Il est au resto. »), les accroches qui racontent tout, les mots creux (« incroyable », « dingue ») sans détail concret.
+- Exemples : « On attend le nectar. » → « 45 min pour UN verre » (si c'est ce qu'on voit) ; « Il n'avait jamais pêché. » → « 1re pêche. 1er poisson ? » ; « Elle est trempée, l'attraction. » → « Il savait. Il y est allé. ».
+Titre YouTube : 40 à 70 caractères, « Anyme » au début, puis le contraste ou l'enjeu, pas un résumé (« Anyme jure qu'il fait 1m80… la toise répond », pas « Anyme et son pote se chamaillent sur leur taille »). Majuscule sur UN mot fort maximum, pas de clickbait mensonger.
+Avant d'envoyer : relis chaque accroche et chaque titre et demande-toi « est-ce que je swipe ? ». Si oui, réécris.
