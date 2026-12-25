@@ -175,3 +175,11 @@ Accroche à l'écran (hook, 3 premières secondes) : 2 à 6 mots, qui créent un
 - Exemples : « On attend le nectar. » → « 45 min pour UN verre » (si c'est ce qu'on voit) ; « Il n'avait jamais pêché. » → « 1re pêche. 1er poisson ? » ; « Elle est trempée, l'attraction. » → « Il savait. Il y est allé. ».
 Titre YouTube : 40 à 70 caractères, « Anyme » au début, puis le contraste ou l'enjeu, pas un résumé (« Anyme jure qu'il fait 1m80… la toise répond », pas « Anyme et son pote se chamaillent sur leur taille »). Majuscule sur UN mot fort maximum, pas de clickbait mensonger.
 Avant d'envoyer : relis chaque accroche et chaque titre et demande-toi « est-ce que je swipe ? ». Si oui, réécris.
+
+## MORALITÉS DE FIN PLUS PUNCHY (Mathieu, 25/12 22:13 — FAIT FOI)
+La moralité (end_vocap / voix de fin) est la CHUTE : courte, drôle, qui claque et donne envie de revoir ou de commenter.
+- 4 à 10 mots après « Moralité : ». Un seul rythme : tournure, puis coup final. Le dernier mot est le plus fort.
+- Leviers : renversement (ce qu'il dit ≠ ce qu'on voit), exagération assumée, phrase proverbe détournée, pique tendre à Anyme, constat absurde.
+- À bannir : redire ce qu'on vient de voir (« dans ce vestiaire, il y a des chaussettes… et une pomme de terre »), les « … mais » mous, les phrases longues.
+- Exemples (25/12) : « au menu, il n'y avait rien… à part des bouteilles » → « Moralité : ici, le menu se boit. » ; « la plongée ne le stresse pas… à l'entendre » → « Moralité : zéro stress. Zéro. Promis. » ; « le setup est là… quelque part sous les boules » → « Moralité : son clavier a besoin d'un sauveteur. » ; « il chante mal… mais le refrain est en vietnamien » → « Moralité : faux en deux langues, c'est du talent. »
+- Toujours vrai par rapport à ce qu'on voit, jamais méchant ni vulgaire, jamais sur le physique d'une autre personne. Lis-la à voix haute : si elle ne fait pas sourire, réécris.
