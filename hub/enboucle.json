@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T06:45:00+01:00",
- "date_label": "Jeudi 24 décembre",
+ "updated": "2026-12-25T06:20:00+01:00",
+ "date_label": "Vendredi 25 décembre",
  "alerts": [],
  "channel": {
   "headline": [
    "EN BOUCLE :",
    "5 clips programmés"
   ],
-  "summary": "5 clips racontés programmés en public aux 5 créneaux, sur YouTube ET TikTok, mention IA cochée, sans lien ni miniature. Les clips 27 (24,9 s), 28 (28,8 s) et 31 (23,5 s) sont sous les 30 s ; le 29 (nuit, parc) a des plans sombres où Anyme est moins visible. Les extraits étant en AV1, ils ont été convertis avant montage.",
+  "summary": "5 clips racontés programmés en public aux 5 créneaux, sur YouTube ET TikTok, mention IA cochée, sans lien, miniature = capture du clip. Clips courts (15 à 30 s) : les extraits de la Release montrent souvent Anyme brièvement. Un 6e candidat (circuit avec Mamie) a été écarté car Anyme y est peu à l'image.",
   "kpis": [
    {
     "platform": "TikTok",
@@ -35,61 +35,61 @@
    {
     "time": "07:30",
     "platform": "YouTube",
-    "title": "Anyme apprend à pêcher sur une jetée… et attrape un poisson",
+    "title": "Anyme au resto : le nectar se fait attendre",
     "status": "programmé"
    },
    {
     "time": "07:30",
     "platform": "TikTok",
-    "title": "Anyme apprend à pêcher sur une jetée… et attrape un poisson",
+    "title": "Anyme au resto : le nectar se fait attendre",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "YouTube",
-    "title": "Anyme et son pote : qui fait vraiment 1m80 ?",
+    "title": "Anyme en Martinique : le stress avant sa première plongée",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "TikTok",
-    "title": "Anyme et son pote : qui fait vraiment 1m80 ?",
+    "title": "Anyme en Martinique : le stress avant sa première plongée",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme de nuit dans un parc : une attraction trempée",
+    "title": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme de nuit dans un parc : une attraction trempée",
+    "title": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "YouTube",
-    "title": "Anyme au Vietnam : c'est quoi la dernière fois que t'as pleuré ?",
+    "title": "Anyme : son bureau noyé sous les boules",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "TikTok",
-    "title": "Anyme au Vietnam : c'est quoi la dernière fois que t'as pleuré ?",
+    "title": "Anyme : son bureau noyé sous les boules",
     "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "YouTube",
-    "title": "Anyme chez MrBeast : les mesures de sa pièce de stream",
+    "title": "Anyme dans le vestiaire : ça parle chaussettes",
     "status": "programmé"
    },
    {
     "time": "18:45",
     "platform": "TikTok",
-    "title": "Anyme chez MrBeast : les mesures de sa pièce de stream",
+    "title": "Anyme dans le vestiaire : ça parle chaussettes",
     "status": "programmé"
    }
   ],
