@@ -1,0 +1,41 @@
+{
+ "src": "/tmp/hq/vyGfXk6LN4A_top2.mp4",
+ "hook": "Il se rassure comme il peut.",
+ "title": "AVANT LA PLONGÉE",
+ "speech": [
+  [
+   76.9,
+   79.6,
+   "Ça va. J'espère que tout va bien se *passer*."
+  ],
+  [
+   80.5,
+   82.2,
+   "La plongée, ça me *stresse* pas."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    63.5,
+    68.7
+   ],
+   "vo": "/tmp/w/vo/b1.wav",
+   "vo_at": 0.2,
+   "vocap": "En Martinique, Anyme essaie de se rassurer avant sa première plongée."
+  },
+  {
+   "clip": [
+    76.9,
+    82.4
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/b2.wav",
+ "end_vocap": "Moralité : la plongée ne le stresse pas… à l'entendre.",
+ "crop_x": 0.5,
+ "num": 33,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}

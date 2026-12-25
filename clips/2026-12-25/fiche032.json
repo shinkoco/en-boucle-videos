@@ -1,0 +1,82 @@
+{
+ "src": "/tmp/hq/MZgLdey5dZY_top2.mp4",
+ "hook": "On attend le nectar.",
+ "title": "LE NECTAR",
+ "speech": [
+  [
+   4.5,
+   5.6,
+   "On a *trompé*, hein."
+  ],
+  [
+   6.0,
+   6.4,
+   "J'ai *hâte*."
+  ],
+  [
+   6.5,
+   7.3,
+   "Ça *arrive*, ça arrive."
+  ],
+  [
+   7.4,
+   9.1,
+   "Ouais, mais il était prêt, vous m'aviez dit, le *nectar*, là."
+  ],
+  [
+   9.2,
+   10.1,
+   "Vous êtes en train de le *cou*…"
+  ],
+  [
+   10.5,
+   11.2,
+   "Attends, ça *vient*."
+  ],
+  [
+   81.8,
+   84.3,
+   "Je n'ai pas *30* ans. Non, j'ai 29, *bientôt*."
+  ],
+  [
+   86.7,
+   87.7,
+   "Bon *appétit*, du coup."
+  ],
+  [
+   88.2,
+   89.8,
+   "On n'a *rien*. Si, on a des *bouteilles*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    4.4,
+    9.0
+   ],
+   "vo": "/tmp/w/vo/f1.wav",
+   "vo_at": 0.2,
+   "vocap": "Au resto, Anyme et ses potes attendent le nectar."
+  },
+  {
+   "clip": [
+    9.0,
+    11.4
+   ]
+  },
+  {
+   "clip": [
+    81.5,
+    90.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/f2.wav",
+ "end_vocap": "Moralité : au menu, il n'y avait rien… à part des bouteilles.",
+ "crop_x": 0.5,
+ "num": 32,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}

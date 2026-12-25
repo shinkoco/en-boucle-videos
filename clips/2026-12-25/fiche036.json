@@ -1,0 +1,41 @@
+{
+ "src": "/tmp/hq/hF7X_U-_1W8_top2.mp4",
+ "hook": "Son bureau est noyé.",
+ "title": "LE BUREAU SOUS LES BOULES",
+ "speech": [
+  [
+   36.1,
+   37.8,
+   "Là vous êtes sur le *clavier*, les gars."
+  ],
+  [
+   37.9,
+   40.9,
+   "La cam est au niveau du clavier. Vous en écoutez ou pas, des *boules* ?"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    21.0,
+    24.6
+   ],
+   "vo": "/tmp/w/vo/e1.wav",
+   "vo_at": 0.2,
+   "vocap": "Son bureau est noyé sous les boules."
+  },
+  {
+   "clip": [
+    36.0,
+    41.6
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/e2.wav",
+ "end_vocap": "Moralité : le setup est là… quelque part sous les boules.",
+ "crop_x": 0.5,
+ "num": 36,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}

@@ -1,0 +1,66 @@
+{
+ "src": "/tmp/hq/K2NgsXz_8Hs_top2.mp4",
+ "hook": "Sous une chaleur de plomb.",
+ "title": "LE CLIP SOUS LA CHALEUR",
+ "speech": [
+  [
+   59.6,
+   61.9,
+   "Du coup vous allez voir en *stream* demain soir."
+  ],
+  [
+   62.4,
+   64.0,
+   "On va faire tout le clip, et il fait une *chaleur*."
+  ],
+  [
+   66.4,
+   68.4,
+   "Le son a fait un truc un peu hyper *pop*."
+  ],
+  [
+   68.7,
+   72.3,
+   "J'ai pas fait tout en *vietnamien*, ça allait sonner bizarre."
+  ],
+  [
+   72.6,
+   75.2,
+   "C'est une langue bien chantée. Moi, je chante *mal*."
+  ],
+  [
+   75.6,
+   79.3,
+   "Un couplet en français, et le *refrain* en vietnamien."
+  ],
+  [
+   79.6,
+   83.6,
+   "On n'a pas tout fait en vietnamien, ça allait pas *rendre* aussi bien."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    59.6,
+    64.6
+   ],
+   "vo": "/tmp/w/vo/c1.wav",
+   "vo_at": 0.2,
+   "vocap": "Au Vietnam, Anyme tourne un clip en pleine chaleur."
+  },
+  {
+   "clip": [
+    64.6,
+    84.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/c2.wav",
+ "end_vocap": "Moralité : il chante mal… mais le refrain est en vietnamien.",
+ "crop_x": 0.5,
+ "num": 34,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.0
+}

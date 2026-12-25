@@ -1,0 +1,51 @@
+{
+ "src": "/tmp/hq/-A1kjhoa2eQ_top2.mp4",
+ "hook": "Ça sent les chaussettes.",
+ "title": "LE VESTIAIRE",
+ "speech": [
+  [
+   14.9,
+   16.7,
+   "Ils sont *horribles*, ils sont horribles."
+  ],
+  [
+   17.8,
+   19.3,
+   "Elles sont vraiment *terrifiantes*."
+  ],
+  [
+   25.9,
+   27.6,
+   "Qu'est-ce que c'est que cette *pomme de terre* ?"
+  ],
+  [
+   27.9,
+   30.5,
+   "Salut Max, j'ai *faim*, je peux croquer derrière ou pas ?"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    14.4,
+    19.7
+   ],
+   "vo": "/tmp/w/vo/g1.wav",
+   "vo_at": 0.2,
+   "vocap": "Dans les vestiaires, ça parle chaussettes."
+  },
+  {
+   "clip": [
+    25.8,
+    30.7
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/g2.wav",
+ "end_vocap": "Moralité : dans ce vestiaire, il y a des chaussettes… et une pomme de terre.",
+ "crop_x": 0.5,
+ "num": 37,
+ "rubrique": "RÉCIT",
+ "track": true,
+ "cut_bottom": 0.12
+}

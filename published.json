@@ -1,5 +1,5 @@
 {
- "next_num": 32,
+ "next_num": 38,
  "clips": [
   {
    "num": 1,
@@ -1151,6 +1151,241 @@
     ]
    },
    "tiktok": {}
+  },
+  {
+   "num": 32,
+   "date": "2026-12-25",
+   "file": "clips/2026-12-25/enboucle_032.mp4",
+   "miniature": "clips/2026-12-25/enboucle_032.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "MZgLdey5dZY",
+   "extrait": "top2 (0:04-0:11 + 1:21-1:30, resto)",
+   "effet": "aucun",
+   "script": "Au resto, Anyme et ses potes attendent le nectar. / Moralité : au menu, il n'y avait rien… à part des bouteilles.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#youtubevideo",
+    "#humour"
+   ],
+   "creneau": "07:30",
+   "legende_tiktok": "Au resto, Anyme et ses potes attendent le nectar.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
+   "youtube": {
+    "titre": "Anyme au resto : le nectar se fait attendre",
+    "description": "Au resto, Anyme et ses potes attendent le nectar, jusqu'à une drôle de conclusion sur le menu.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #humour",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme resto",
+     "moment drôle anyme",
+     "anyme potes",
+     "anyme vlog"
+    ],
+    "firstComment": "Et toi, tu commanderais quoi dans ce resto ?",
+    "hashtags": [
+     "#anyme023",
+     "#youtubevideo",
+     "#humour"
+    ]
+   },
+   "tiktok": {},
+   "source_fichier": "MZgLdey5dZY_top2"
+  },
+  {
+   "num": 33,
+   "date": "2026-12-25",
+   "file": "clips/2026-12-25/enboucle_033.mp4",
+   "miniature": "clips/2026-12-25/enboucle_033.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "vyGfXk6LN4A",
+   "extrait": "top2 (voiture + ponton, Martinique)",
+   "effet": "aucun",
+   "script": "En Martinique, Anyme essaie de se rassurer avant sa première plongée. / Moralité : la plongée ne le stresse pas… à l'entendre.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymecore",
+    "#youtubevideos",
+    "#streams"
+   ],
+   "creneau": "10:00",
+   "legende_tiktok": "En Martinique, Anyme essaie de se rassurer avant sa première plongée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideos #streams",
+   "youtube": {
+    "titre": "Anyme en Martinique : le stress avant sa première plongée",
+    "description": "En Martinique, Anyme se rassure comme il peut avant sa première plongée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #streams",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme martinique",
+     "anyme plongée",
+     "anyme vlog",
+     "anyme voyage"
+    ],
+    "firstComment": "Toi, la plongée, ça te stresse ou pas ?",
+    "hashtags": [
+     "#anyme023",
+     "#youtubevideos",
+     "#streams"
+    ]
+   },
+   "tiktok": {},
+   "source_fichier": "vyGfXk6LN4A_top2"
+  },
+  {
+   "num": 34,
+   "date": "2026-12-25",
+   "file": "clips/2026-12-25/enboucle_034.mp4",
+   "miniature": "clips/2026-12-25/enboucle_034.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "K2NgsXz_8Hs",
+   "extrait": "top2 (rue, clip du son)",
+   "effet": "aucun",
+   "script": "Au Vietnam, Anyme tourne un clip en pleine chaleur. / Moralité : il chante mal… mais le refrain est en vietnamien.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymeedit",
+    "#youtubeclips",
+    "#fun"
+   ],
+   "creneau": "12:30",
+   "legende_tiktok": "Au Vietnam, Anyme tourne un clip en pleine chaleur.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
+   "youtube": {
+    "titre": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
+    "description": "Au Vietnam, Anyme explique le clip de son son : un couplet en français, un refrain en vietnamien.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #fun",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme vietnam",
+     "anyme clip",
+     "anyme musique",
+     "anyme vlog"
+    ],
+    "firstComment": "Tu l'aurais chanté en vietnamien, toi ?",
+    "hashtags": [
+     "#anyme023",
+     "#youtubeclips",
+     "#fun"
+    ]
+   },
+   "tiktok": {},
+   "source_fichier": "K2NgsXz_8Hs_top2"
+  },
+  {
+   "num": 36,
+   "date": "2026-12-25",
+   "file": "clips/2026-12-25/enboucle_036.mp4",
+   "miniature": "clips/2026-12-25/enboucle_036.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "hF7X_U-_1W8",
+   "extrait": "top2 (piscine à boules)",
+   "effet": "aucun",
+   "script": "Son bureau est noyé sous les boules. / Moralité : le setup est là… quelque part sous les boules.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#youtube",
+    "#streaming"
+   ],
+   "creneau": "16:30",
+   "legende_tiktok": "Son bureau est noyé sous les boules.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtube #streaming",
+   "youtube": {
+    "titre": "Anyme : son bureau noyé sous les boules",
+    "description": "Anyme filme son bureau depuis sa piscine à boules : le clavier est quelque part là-dessous.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #streaming",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme setup",
+     "anyme boules",
+     "anyme bureau",
+     "anyme vlog"
+    ],
+    "firstComment": "Tu t'en sortirais comment avec un bureau rempli de boules ?",
+    "hashtags": [
+     "#anyme023",
+     "#youtube",
+     "#streaming"
+    ]
+   },
+   "tiktok": {},
+   "source_fichier": "hF7X_U-_1W8_top2"
+  },
+  {
+   "num": 37,
+   "date": "2026-12-25",
+   "file": "clips/2026-12-25/enboucle_037.mp4",
+   "miniature": "clips/2026-12-25/enboucle_037.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "youtube_id": "-A1kjhoa2eQ",
+   "extrait": "top2 (vestiaire)",
+   "effet": "aucun",
+   "script": "Dans les vestiaires, ça parle chaussettes. / Moralité : dans ce vestiaire, il y a des chaussettes… et une pomme de terre.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymecore",
+    "#youtubeclips",
+    "#drole"
+   ],
+   "creneau": "18:45",
+   "legende_tiktok": "Dans les vestiaires, ça parle chaussettes.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubeclips #drole",
+   "youtube": {
+    "titre": "Anyme dans le vestiaire : ça parle chaussettes",
+    "description": "Dans les vestiaires, Anyme et ses potes parlent chaussettes, et une pomme de terre s'invite.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #drole",
+    "tags": [
+     "anyme",
+     "anyme023",
+     "anyme twitch",
+     "clip anyme",
+     "best of anyme",
+     "twitch français",
+     "streamer français",
+     "anyme vestiaire",
+     "anyme chaussettes",
+     "anyme circuit",
+     "anyme vlog"
+    ],
+    "firstComment": "Ça sent comment, chez toi, après le sport ?",
+    "hashtags": [
+     "#anyme023",
+     "#youtubeclips",
+     "#drole"
+    ]
+   },
+   "tiktok": {},
+   "source_fichier": "-A1kjhoa2eQ_top2"
   }
  ]
 }
