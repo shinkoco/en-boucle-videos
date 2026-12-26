@@ -1,107 +1,107 @@
 {
- "updated": "2026-12-25T06:20:00+01:00",
- "date_label": "Vendredi 25 décembre",
- "alerts": [],
- "channel": {
-  "headline": [
-   "EN BOUCLE :",
-   "5 clips programmés"
-  ],
-  "summary": "5 clips racontés programmés en public aux 5 créneaux, sur YouTube ET TikTok, mention IA cochée, sans lien, miniature = capture du clip. Clips courts (15 à 30 s) : les extraits de la Release montrent souvent Anyme brièvement. Un 6e candidat (circuit avec Mamie) a été écarté car Anyme y est peu à l'image.",
-  "kpis": [
-   {
-    "platform": "TikTok",
-    "label": "Vidéos programmées",
-    "detail": "5 publiques, créneaux auto",
-    "value": null,
-    "unit": "vues",
-    "bar": 0
-   },
-   {
-    "platform": "YouTube",
-    "label": "Shorts programmés",
-    "detail": "5 publics, créneaux auto",
-    "value": null,
-    "unit": "vues",
-    "bar": 0
-   }
-  ],
-  "followers": {
-   "label": "Abonnés",
-   "value": null,
-   "goal": null
-  },
-  "today": [
-   {
-    "time": "07:30",
-    "platform": "YouTube",
-    "title": "Anyme au resto : le nectar se fait attendre",
-    "status": "programmé"
-   },
-   {
-    "time": "07:30",
-    "platform": "TikTok",
-    "title": "Anyme au resto : le nectar se fait attendre",
-    "status": "programmé"
-   },
-   {
-    "time": "10:00",
-    "platform": "YouTube",
-    "title": "Anyme en Martinique : le stress avant sa première plongée",
-    "status": "programmé"
-   },
-   {
-    "time": "10:00",
-    "platform": "TikTok",
-    "title": "Anyme en Martinique : le stress avant sa première plongée",
-    "status": "programmé"
-   },
-   {
-    "time": "12:30",
-    "platform": "YouTube",
-    "title": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
-    "status": "programmé"
-   },
-   {
-    "time": "12:30",
-    "platform": "TikTok",
-    "title": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
-    "status": "programmé"
-   },
-   {
-    "time": "16:30",
-    "platform": "YouTube",
-    "title": "Anyme : son bureau noyé sous les boules",
-    "status": "programmé"
-   },
-   {
-    "time": "16:30",
-    "platform": "TikTok",
-    "title": "Anyme : son bureau noyé sous les boules",
-    "status": "programmé"
-   },
-   {
-    "time": "18:45",
-    "platform": "YouTube",
-    "title": "Anyme dans le vestiaire : ça parle chaussettes",
-    "status": "programmé"
-   },
-   {
-    "time": "18:45",
-    "platform": "TikTok",
-    "title": "Anyme dans le vestiaire : ça parle chaussettes",
-    "status": "programmé"
-   }
-  ],
-  "upcoming": [
-   {
-    "day": "Ce soir",
-    "text": "Mac : 1 nouvelle vidéo dans sources/todo.txt (WfUrDg6Gx3I, Les Ardentes)"
-   }
-  ],
-  "notes": [
-   "Format raconté : voix québécoise clonée, 5 clips sans effet (25/12).",
-   "Release : 29 extraits YouTube encore disponibles (kZIFyDGYD7U et 71egLhEpC2k attendent le Mac)."
-  ]
- }
+  "updated": "2026-12-26T06:30:00+01:00",
+  "date_label": "Samedi 26 décembre",
+  "alerts": [],
+  "channel": {
+    "headline": [
+      "EN BOUCLE : 5 clips programmés",
+      "YouTube + TikTok, 26/12"
+    ],
+    "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45).",
+    "kpis": [
+      {
+        "platform": "TikTok",
+        "label": "Vidéos programmées",
+        "detail": "5 publiques, créneaux auto",
+        "value": null,
+        "unit": "vues",
+        "bar": 0
+      },
+      {
+        "platform": "YouTube",
+        "label": "Shorts programmés",
+        "detail": "5 publics, créneaux auto",
+        "value": null,
+        "unit": "vues",
+        "bar": 0
+      }
+    ],
+    "followers": {
+      "label": "Abonnés",
+      "value": null,
+      "goal": null
+    },
+    "today": [
+      {
+        "time": "07:30",
+        "platform": "YouTube",
+        "title": "Anyme annonce 72°C sur circuit… avec SuperCarMamie",
+        "status": "programmé"
+      },
+      {
+        "time": "07:30",
+        "platform": "TikTok",
+        "title": "Anyme annonce 72°C sur circuit… avec SuperCarMamie",
+        "status": "programmé"
+      },
+      {
+        "time": "10:00",
+        "platform": "YouTube",
+        "title": "Anyme met une cravate de Noël, le chat sort le cerf-volant",
+        "status": "programmé"
+      },
+      {
+        "time": "10:00",
+        "platform": "TikTok",
+        "title": "Anyme met une cravate de Noël, le chat sort le cerf-volant",
+        "status": "programmé"
+      },
+      {
+        "time": "12:30",
+        "platform": "YouTube",
+        "title": "Anyme : 11 secondes pour se cacher dans la piscine à boules",
+        "status": "programmé"
+      },
+      {
+        "time": "12:30",
+        "platform": "TikTok",
+        "title": "Anyme : 11 secondes pour se cacher dans la piscine à boules",
+        "status": "programmé"
+      },
+      {
+        "time": "16:30",
+        "platform": "YouTube",
+        "title": "Anyme en bleu de travail : « Comment ça, Noël ? »",
+        "status": "programmé"
+      },
+      {
+        "time": "16:30",
+        "platform": "TikTok",
+        "title": "Anyme en bleu de travail : « Comment ça, Noël ? »",
+        "status": "programmé"
+      },
+      {
+        "time": "18:45",
+        "platform": "YouTube",
+        "title": "Anyme se trouve « charismatique de ouf »… avec sa barbe",
+        "status": "programmé"
+      },
+      {
+        "time": "18:45",
+        "platform": "TikTok",
+        "title": "Anyme se trouve « charismatique de ouf »… avec sa barbe",
+        "status": "programmé"
+      }
+    ],
+    "upcoming": [
+      {
+        "day": "Ce soir",
+        "text": "Mac : 4 nouvelles vidéos dans sources/todo.txt (PSh4fBfX0KM, zsobBeUMAV0, ZBehsL1OszU, GzTdJtHRub8)"
+      }
+    ],
+    "notes": [
+      "3 clips sur 5 viennent de Twitch : extraits de la Release peu exploitables (sponsors, sous-titres incrustés, visage absent).",
+      "Clips de 15 à 27 s. Release : environ 27 extraits restants, surtout inutilisables."
+    ]
+  }
 }
