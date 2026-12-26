@@ -193,3 +193,13 @@ Constat : clip « cache-cache » (040) = 14 s, coupé alors qu'Anyme parlait enc
 - JAMAIS couper pendant qu'Anyme parle : la dernière coupe tombe à la FIN d'une phrase (vérifie dans la transcription mot à mot : fin du dernier mot + 0,3 s), idéalement juste après sa réaction ou la chute de la scène.
 - Raconte la scène jusqu'au bout (mise en place → action → réaction/chute). On coupe seulement l'inutile (silences, passages incompréhensibles), pas la suite.
 - Contrôle avant envoi : ffprobe ≥ 30 s, et la transcription des 2 dernières secondes ne se termine pas au milieu d'une phrase.
+
+## MOITIÉ YOUTUBE / MOITIÉ TWITCH (Mathieu, 26/12 13:03 — FAIT FOI, remplace « Twitch en dernier recours »)
+Sur 5 clips par jour : alternance 3 YouTube + 2 Twitch un jour, 2 YouTube + 3 Twitch le lendemain (regarde la veille dans published.json).
+Twitch (aucun passage par le Mac) :
+1. Repérage : python3 tools/twitch_anyme.py clips LAST_WEEK (puis LAST_MONTH) → clips les plus vus, avec VOD et seconde (« vod_id@offset »). Un clip très vu = un moment que les viewers ont aimé.
+2. SCÈNE ENTIÈRE : ne pas monter le clip Twitch seul (10-30 s, souvent coupé). Télécharger le passage de la VOD autour : yt-dlp --download-sections "*<offset-45>-<offset+60>" -o /tmp/tw/<vod>_<offset>.mp4 https://www.twitch.tv/videos/<vod_id> (fonctionne depuis le cloud). Si la VOD n'existe plus, prendre le clip lui-même (yt-dlp https://clips.twitch.tv/<slug>) seulement s'il fait ≥ 25 s et contient la chute.
+3. RÈGLE N°1 inchangée : on voit Anyme (facecam plein cadre, IRL, discussion, réaction). Gameplay avec petite webcam : non, sauf si la webcam peut être recadrée en plein écran et reste nette.
+4. Mêmes règles de montage : 30-58 s, scène entière jusqu'à la chute, jamais de coupe en pleine phrase.
+5. published.json : "source": "twitch", "twitch_vod", "offset", "twitch_clip" (slug). Jamais deux fois le même moment (même VOD à ± 60 s).
+S'il n'y a pas assez de bons moments Twitch, compléter avec YouTube (et inversement) : 5 clips toujours.
