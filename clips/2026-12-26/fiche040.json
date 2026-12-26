@@ -1,0 +1,46 @@
+{
+ "src": "/tmp/hq/hF7X_U-_1W8_top3.mp4",
+ "hook": "11 secondes pour se cacher",
+ "title": "CACHE-CACHE DANS LES BOULES",
+ "num": 40,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.45,
+ "track": false,
+ "cut_bottom": 0.0,
+ "speech": [
+  [
+   22.3,
+   25.2,
+   "On aura environ *11 secondes* pour se cacher dans un endroit."
+  ],
+  [
+   25.4,
+   25.9,
+   "Chacun."
+  ],
+  [
+   26.1,
+   27.5,
+   "Vous allez devoir nous *trouver*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    17.95,
+    21.9
+   ],
+   "vo": "/tmp/w/vo/c1.wav",
+   "vo_at": 0.05,
+   "vocap": "Une pièce noyée sous les boules. Au programme : un cache-cache."
+  },
+  {
+   "clip": [
+    22.2,
+    27.6
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/c2.wav",
+ "end_vocap": "Moralité : en piscine à boules, tout le monde perd la boule."
+}

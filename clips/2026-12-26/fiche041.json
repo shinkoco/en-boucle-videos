@@ -1,0 +1,94 @@
+{
+ "src": "/tmp/tw/cravate.mp4",
+ "hook": "Une cravate. Le chat s'en mêle.",
+ "title": "LA CRAVATE DE NOËL",
+ "num": 41,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.12,
+ "speech": [
+  [
+   5.2,
+   5.9,
+   "Oh, la *dinguerie* !"
+  ],
+  [
+   5.9,
+   7.7,
+   "Tu nous as sorti un *foulard*, là."
+  ],
+  [
+   10.5,
+   12.3,
+   "Oh, c'est une pièce de *bœuf* !"
+  ],
+  [
+   13.2,
+   15.1,
+   "C'est un tablier *Pizza Hut*, c'est quoi ?"
+  ],
+  [
+   15.8,
+   16.9,
+   "Oh, la *dinguerie* !"
+  ],
+  [
+   19.9,
+   21.5,
+   "Ta cravate, c'est un *cerf-volant* !"
+  ],
+  [
+   25.2,
+   27.2,
+   "Ta cravate, c'est un *cerf-volant* !"
+  ],
+  [
+   27.6,
+   29.0,
+   "Et les dons, c'est *Belmondo*…"
+  ],
+  [
+   29.5,
+   29.9,
+   "Bon, allez !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    0.0,
+    5.0
+   ],
+   "vo": "/tmp/w/vo/d1.wav",
+   "vo_at": 0.2,
+   "vocap": "Cravate de Noël pour Anyme. Les messages de dons ont un avis."
+  },
+  {
+   "clip": [
+    5.0,
+    7.9
+   ]
+  },
+  {
+   "clip": [
+    10.2,
+    17.2
+   ]
+  },
+  {
+   "clip": [
+    19.7,
+    22.0
+   ]
+  },
+  {
+   "clip": [
+    24.9,
+    30.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/d2.wav",
+ "end_vocap": "Moralité : à Noël, même la cravate se fait vanner."
+}

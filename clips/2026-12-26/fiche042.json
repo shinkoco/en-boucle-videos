@@ -1,0 +1,63 @@
+{
+ "src": "/tmp/tw/chantier.mp4",
+ "hook": "Chantier de Noël ?",
+ "title": "ANYME EN BLEU DE TRAVAIL",
+ "num": 42,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.12,
+ "speech": [
+  [
+   16.4,
+   17.3,
+   "Ok. Tu me la mets *quand* ?"
+  ],
+  [
+   17.9,
+   18.8,
+   "Comment ça, *Noël* ?"
+  ],
+  [
+   19.5,
+   20.9,
+   "Merci pour le *sub*."
+  ],
+  [
+   24.4,
+   25.5,
+   "Allez, *let's go* !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    12.0,
+    16.0
+   ],
+   "vo": "/tmp/w/vo/e1.wav",
+   "vo_at": 0.2,
+   "vocap": "Casque de chantier, bleu de travail : Anyme est prêt."
+  },
+  {
+   "clip": [
+    16.1,
+    19.2
+   ]
+  },
+  {
+   "clip": [
+    19.4,
+    21.0
+   ]
+  },
+  {
+   "clip": [
+    23.3,
+    30.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/e2.wav",
+ "end_vocap": "Moralité : le casque protège la tête, pas la dignité."
+}

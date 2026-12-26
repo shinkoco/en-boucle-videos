@@ -1,0 +1,84 @@
+{
+ "src": "/tmp/tw/barbe.mp4",
+ "hook": "Il se trouve charismatique.",
+ "title": "LA BARBE D'ANYME",
+ "num": 39,
+ "rubrique": "RÉCIT",
+ "crop_x": 0.5,
+ "track": true,
+ "cut_bottom": 0.12,
+ "speech": [
+  [
+   26.3,
+   27.8,
+   "Donc cette *barbe* s'enlève directement !"
+  ],
+  [
+   34.3,
+   35.8,
+   "Est-ce que j'enlève ? C'est pas un *souci* !"
+  ],
+  [
+   36.1,
+   37.4,
+   "Tout s'*enlève* !"
+  ],
+  [
+   38.0,
+   41.0,
+   "Tout ceci n'est que *maquillage* !"
+  ],
+  [
+   42.6,
+   44.2,
+   "Tout n'est que *pétale* !"
+  ],
+  [
+   46.4,
+   47.9,
+   "Tout n'est que *paillette* !"
+  ],
+  [
+   49.2,
+   50.5,
+   "Tout n'est que *strass* et paillette !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    13.2,
+    17.4
+   ],
+   "vo": "/tmp/w/vo/f1.wav",
+   "vo_at": 0.2,
+   "vocap": "Anyme s'est fait une barbe. Il demande l'avis de tout le monde."
+  },
+  {
+   "clip": [
+    26.2,
+    28.0
+   ]
+  },
+  {
+   "clip": [
+    34.2,
+    37.6
+   ]
+  },
+  {
+   "clip": [
+    37.9,
+    44.4
+   ]
+  },
+  {
+   "clip": [
+    46.2,
+    50.6
+   ]
+  }
+ ],
+ "end_vo": "/tmp/w/vo/f2.wav",
+ "end_vocap": "Moralité : tout n'est que maquillage… même le charisme."
+}
