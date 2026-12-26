@@ -186,3 +186,10 @@ La moralité (end_vocap / voix de fin) est la CHUTE : courte, drôle, qui claque
 
 ## EXTRAITS ARCHIVÉS (26/12 — FAIT FOI)
 sources/archive.txt liste les extraits de la Release jugés inutilisables (un nom par ligne, sans .mp4). Ils restent dans la Release (la session n'a pas le droit de les supprimer) mais la tâche ne doit JAMAIS les télécharger ni les considérer : candidats = <id>_topN.mp4 de la Release, MOINS ceux de published.json, MOINS ceux de sources/archive.txt, MOINS ceux qui commencent par archive_. Tout nouvel extrait inutilisable : ajoute son nom à archive.txt.
+
+## DURÉE ET COUPE (Mathieu, 26/12 13:01 — FAIT FOI)
+Constat : clip « cache-cache » (040) = 14 s, coupé alors qu'Anyme parlait encore, alors que l'extrait source faisait 90 s.
+- DURÉE MINIMUM 30 s (cible 35-45 s, max 58 s). Un clip de moins de 30 s n'est PAS publié : on prolonge avec la suite de la scène dans l'extrait (90 s disponibles), ou on prend un autre candidat.
+- JAMAIS couper pendant qu'Anyme parle : la dernière coupe tombe à la FIN d'une phrase (vérifie dans la transcription mot à mot : fin du dernier mot + 0,3 s), idéalement juste après sa réaction ou la chute de la scène.
+- Raconte la scène jusqu'au bout (mise en place → action → réaction/chute). On coupe seulement l'inutile (silences, passages incompréhensibles), pas la suite.
+- Contrôle avant envoi : ffprobe ≥ 30 s, et la transcription des 2 dernières secondes ne se termine pas au milieu d'une phrase.
