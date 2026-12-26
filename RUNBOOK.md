@@ -183,3 +183,6 @@ La moralité (end_vocap / voix de fin) est la CHUTE : courte, drôle, qui claque
 - À bannir : redire ce qu'on vient de voir (« dans ce vestiaire, il y a des chaussettes… et une pomme de terre »), les « … mais » mous, les phrases longues.
 - Exemples (25/12) : « au menu, il n'y avait rien… à part des bouteilles » → « Moralité : ici, le menu se boit. » ; « la plongée ne le stresse pas… à l'entendre » → « Moralité : zéro stress. Zéro. Promis. » ; « le setup est là… quelque part sous les boules » → « Moralité : son clavier a besoin d'un sauveteur. » ; « il chante mal… mais le refrain est en vietnamien » → « Moralité : faux en deux langues, c'est du talent. »
 - Toujours vrai par rapport à ce qu'on voit, jamais méchant ni vulgaire, jamais sur le physique d'une autre personne. Lis-la à voix haute : si elle ne fait pas sourire, réécris.
+
+## EXTRAITS ARCHIVÉS (26/12 — FAIT FOI)
+sources/archive.txt liste les extraits de la Release jugés inutilisables (un nom par ligne, sans .mp4). Ils restent dans la Release (la session n'a pas le droit de les supprimer) mais la tâche ne doit JAMAIS les télécharger ni les considérer : candidats = <id>_topN.mp4 de la Release, MOINS ceux de published.json, MOINS ceux de sources/archive.txt, MOINS ceux qui commencent par archive_. Tout nouvel extrait inutilisable : ajoute son nom à archive.txt.
