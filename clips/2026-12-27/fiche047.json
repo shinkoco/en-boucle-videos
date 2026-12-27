@@ -1,0 +1,76 @@
+{
+ "src": "/tmp/src/kZIFyDGYD7U_top3.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 47,
+ "rubrique": "LE MOMENT",
+ "hook": "Sa dernière soirée ? Expulsé.",
+ "title": "ANYME : « J'AI ÉTÉ COMPLÈTEMENT EXPULSÉ »",
+ "speech": [
+  [
+   48.06,
+   51.2,
+   "Bon, je dois vous dire la vérité : j'ai été complètement *expulsé*."
+  ],
+  [
+   56.5,
+   58.2,
+   "Un peu tourné au *vinaigre*."
+  ],
+  [
+   58.3,
+   60.3,
+   "Voilà. Bon, écoutez, c'est les choses qui *arrivent*."
+  ],
+  [
+   60.5,
+   62.7,
+   "Des fois on est div 1, et on se relègue en div 2."
+  ],
+  [
+   63.0,
+   64.4,
+   "Voilà, j'ai été *platine*."
+  ],
+  [
+   64.4,
+   66.7,
+   "Je suis redescendu, c'est pas grave. Moi, ça me va très très *bien*."
+  ],
+  [
+   66.75,
+   69.2,
+   "Nan mais en vrai, pour le coup, pure *nostalgie*, les gars."
+  ],
+  [
+   69.9,
+   71.4,
+   "Franchement, je vous le dis, ça me fait du *bien* d'être là."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    40.4,
+    47.98
+   ],
+   "vo": "vo/k1.wav",
+   "vo_at": 0.2,
+   "vocap": "Un spectateur lui demande des nouvelles de sa dernière soirée."
+  },
+  {
+   "clip": [
+    47.95,
+    51.3
+   ]
+  },
+  {
+   "clip": [
+    56.35,
+    71.65
+   ]
+  }
+ ],
+ "end_vo": "vo/kF.wav",
+ "end_vocap": "Moralité : expulsé de la fête, mais très à l'aise."
+}

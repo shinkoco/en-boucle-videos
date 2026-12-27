@@ -1,0 +1,113 @@
+{
+ "src": "/tmp/src/71egLhEpC2k_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 45,
+ "rubrique": "RÉCIT",
+ "hook": "Extincteur au CO2. Plus d'oxygène ?",
+ "title": "ANYME ET L'EXTINCTEUR AU CO2",
+ "speech": [
+  [
+   9.5,
+   11.3,
+   "Et bah heureusement qu'il n'y a pas le *feu*. Bon bah voilà !"
+  ],
+  [
+   12.8,
+   14.9,
+   "Il y a un incendie, c'est *mort* là."
+  ],
+  [
+   15.2,
+   16.6,
+   "T'as vu, c'était *cardio* quand même."
+  ],
+  [
+   17.9,
+   20.9,
+   "C'était tellement cardio. Imagine, il y a vraiment le *feu*, j'en ai plein d'autres."
+  ],
+  [
+   21.5,
+   23.9,
+   "Il y en a un autre derrière. Ouais mais celui-là, il fait de la *mousse*."
+  ],
+  [
+   27.2,
+   28.0,
+   "Ah oui, c'est déjà *foutu*."
+  ],
+  [
+   28.0,
+   30.1,
+   "Fais gaffe, c'est au *CO2*. Donc là, il n'y a plus d'oxygène."
+  ],
+  [
+   30.3,
+   33.1,
+   "Ah on peut mourir ? Genre là il n'y a plus assez d'oxygène. Je vais *mourir*."
+  ],
+  [
+   41.1,
+   42.7,
+   "La blague du mec, en fait, c'est *étouffé*."
+  ],
+  [
+   43.1,
+   45.7,
+   "Ah mais j'avoue, on dirait qu'il n'y a plus d'*air* là. On va mettre la clim, non ?"
+  ],
+  [
+   46.1,
+   48.4,
+   "Attendez, c'est pas *marrant* si on meurt. Allez ?"
+  ],
+  [
+   75.6,
+   77.3,
+   "Peut-être on va mourir là. On va *vraiment* mourir."
+  ],
+  [
+   83.4,
+   85.0,
+   "Où est le *CO2* ? Dites-moi où il est."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    9.4,
+    24.0
+   ],
+   "vo": "vo/b1.wav",
+   "vo_at": 0.2,
+   "vocap": "Anyme essaie des extincteurs dans son studio. Sauf que celui-ci est au CO2."
+  },
+  {
+   "clip": [
+    27.15,
+    33.3
+   ]
+  },
+  {
+   "clip": [
+    41.0,
+    48.5
+   ]
+  },
+  {
+   "clip": [
+    75.5,
+    77.4
+   ]
+  },
+  {
+   "clip": [
+    83.3,
+    85.1
+   ]
+  }
+ ],
+ "end_vo": "vo/bF.wav",
+ "end_vocap": "Moralité : éteindre le feu, facile. Respirer, moins."
+}

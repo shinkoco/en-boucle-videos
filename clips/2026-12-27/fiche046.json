@@ -1,0 +1,98 @@
+{
+ "src": "/tmp/tw/2966140973_411.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 46,
+ "rubrique": "LE CHAOS",
+ "hook": "Il met l'ambiance. Trop.",
+ "title": "ANYME ET LA MACHINE À FUMÉE",
+ "speech": [
+  [
+   53.3,
+   56.2,
+   "Ok, on est en *doucement*, doucement, doucement."
+  ],
+  [
+   58.5,
+   60.5,
+   "Attendez, il y a un problème de *fumée* là."
+  ],
+  [
+   66.95,
+   67.9,
+   "Là, c'est la *merde*."
+  ],
+  [
+   68.6,
+   70.3,
+   "Là, on a *débordé*. Attendez."
+  ],
+  [
+   85.84,
+   87.5,
+   "Attendez, on va *ouvrir* la fenêtre là."
+  ],
+  [
+   88.1,
+   89.3,
+   "Je vais ouvrir une *fenêtre*."
+  ],
+  [
+   90.0,
+   90.8,
+   "Non, c'est *dur* là."
+  ],
+  [
+   95.9,
+   97.2,
+   "Là, on va ouvrir une *fenêtre*."
+  ],
+  [
+   99.7,
+   101.9,
+   "Là, on est quand même pas loin de la *mort*."
+  ],
+  [
+   102.3,
+   103.7,
+   "Non, on va gentiment ouvrir la *fenêtre*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    16.5,
+    24.0
+   ],
+   "vo": "vo/e1.wav",
+   "vo_at": 0.2,
+   "vocap": "Anyme met l'ambiance chez lui, avec une machine à fumée."
+  },
+  {
+   "clip": [
+    51.0,
+    60.7
+   ]
+  },
+  {
+   "clip": [
+    66.85,
+    70.4
+   ]
+  },
+  {
+   "clip": [
+    85.7,
+    91.0
+   ]
+  },
+  {
+   "clip": [
+    95.8,
+    103.9
+   ]
+  }
+ ],
+ "end_vo": "vo/eF.wav",
+ "end_vocap": "Moralité : trop d'ambiance, plus de visibilité."
+}

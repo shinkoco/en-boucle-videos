@@ -1,0 +1,71 @@
+{
+ "src": "/tmp/src/6_vLPrjErlw_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 43,
+ "rubrique": "RÉCIT",
+ "hook": "Voiture prêtée. Retour : rayée.",
+ "title": "LA VOITURE RAYÉE D'ANYME",
+ "speech": [
+  [
+   34.2,
+   38.7,
+   "On doit parler de la voiture *grave* abîmée et rayée, à cause du muret."
+  ],
+  [
+   68.4,
+   71.9,
+   "Et en gros, ce qui s'est passé, c'est que j'étais garé, et il y avait un *muret* à ma droite,"
+  ],
+  [
+   72.2,
+   76.7,
+   "mais quand t'es assis, tu le vois pas. Il faisait *nuit*, le parking pas éclairé, et la sortie était ici."
+  ],
+  [
+   77.5,
+   82.5,
+   "Donc j'avance tout doucement, je démarre, j'avance juste, et là j'entends un gros *BAAAH* !"
+  ],
+  [
+   83.0,
+   85.7,
+   "Je me dis wow, je regarde, mais il n'y a pas de *voiture*."
+  ],
+  [
+   85.8,
+   88.6,
+   "Je recule un peu, ça fait *ROUAAAH* !"
+  ],
+  [
+   88.6,
+   89.95,
+   "Voilà. *Bizarre*, c'est l'histoire."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    59.65,
+    68.25
+   ],
+   "vo": "vo/f1.wav",
+   "vo_at": 0.2,
+   "vocap": "On lui prête des voitures. Une est revenue rayée. Anyme s'explique."
+  },
+  {
+   "clip": [
+    34.1,
+    38.75
+   ]
+  },
+  {
+   "clip": [
+    68.3,
+    90.0
+   ]
+  }
+ ],
+ "end_vo": "vo/fF.wav",
+ "end_vocap": "Moralité : assis, le muret n'existe pas."
+}

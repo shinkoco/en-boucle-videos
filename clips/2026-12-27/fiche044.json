@@ -1,0 +1,106 @@
+{
+ "src": "/tmp/tw/2966140973_543.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 44,
+ "rubrique": "LE MOMENT",
+ "hook": "Une dinde géante. Il rentre dedans ?",
+ "title": "ANYME CONSTRUIT UNE DINDE DE NOËL",
+ "speech": [
+  [
+   13.4,
+   15.9,
+   "Ce soir, on construit une dinde de *Noël*."
+  ],
+  [
+   16.7,
+   17.9,
+   "*Géante*."
+  ],
+  [
+   18.0,
+   20.4,
+   "Quand je vous dis géante, c'est en termes de hauteur, c'est ma *taille*."
+  ],
+  [
+   20.6,
+   22.3,
+   "Donc je fais *1m95*."
+  ],
+  [
+   22.8,
+   24.6,
+   "De toute évidence, c'est très très *grand*."
+  ],
+  [
+   25.2,
+   26.9,
+   "Et il faut que je puisse *rentrer* dedans."
+  ],
+  [
+   28.0,
+   29.1,
+   "Et elle est où la *meuf* ?"
+  ],
+  [
+   29.3,
+   30.2,
+   "Ah non, mais la meuf n'a rien à voir."
+  ],
+  [
+   30.2,
+   33.8,
+   "Je n'ai aucune meuf, mais comme je sais que vous êtes des *assoiffés* de sang…"
+  ],
+  [
+   34.4,
+   36.4,
+   "Il est *21h47*."
+  ],
+  [
+   39.25,
+   40.2,
+   "Ça fait grand *marketing*."
+  ],
+  [
+   41.8,
+   42.7,
+   "Oh, les *cons*."
+  ],
+  [
+   42.85,
+   44.3,
+   "Ah, vous avez cliqué pour la *meuf* ?"
+  ],
+  [
+   44.35,
+   46.2,
+   "C'est pas grave, je suis *sexy* aussi."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    8.8,
+    13.3
+   ],
+   "vo": "vo/d1.wav",
+   "vo_at": 0.2,
+   "vocap": "Ce soir, Anyme a un plan. Un plan de Noël."
+  },
+  {
+   "clip": [
+    13.35,
+    36.45
+   ]
+  },
+  {
+   "clip": [
+    39.2,
+    46.3
+   ]
+  }
+ ],
+ "end_vo": "vo/dF.wav",
+ "end_vocap": "Moralité : venus pour une fille, repartis avec une dinde."
+}
