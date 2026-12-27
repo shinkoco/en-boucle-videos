@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T06:30:00+01:00",
-  "date_label": "Samedi 26 décembre",
+  "updated": "2026-12-27T07:00:00+01:00",
+  "date_label": "Dimanche 27 décembre",
   "alerts": [],
   "channel": {
     "headline": [
       "EN BOUCLE : 5 clips programmés",
-      "YouTube + TikTok, 26/12"
+      "YouTube + TikTok, 27/12 (3 YouTube + 2 Twitch)"
     ],
     "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45).",
     "kpis": [
@@ -35,61 +35,61 @@
       {
         "time": "07:30",
         "platform": "YouTube",
-        "title": "Anyme annonce 72°C sur circuit… avec SuperCarMamie",
+        "title": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
         "status": "programmé"
       },
       {
         "time": "07:30",
         "platform": "TikTok",
-        "title": "Anyme annonce 72°C sur circuit… avec SuperCarMamie",
+        "title": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
         "status": "programmé"
       },
       {
         "time": "10:00",
         "platform": "YouTube",
-        "title": "Anyme met une cravate de Noël, le chat sort le cerf-volant",
+        "title": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
         "status": "programmé"
       },
       {
         "time": "10:00",
         "platform": "TikTok",
-        "title": "Anyme met une cravate de Noël, le chat sort le cerf-volant",
+        "title": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
         "status": "programmé"
       },
       {
         "time": "12:30",
         "platform": "YouTube",
-        "title": "Anyme : 11 secondes pour se cacher dans la piscine à boules",
+        "title": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
         "status": "programmé"
       },
       {
         "time": "12:30",
         "platform": "TikTok",
-        "title": "Anyme : 11 secondes pour se cacher dans la piscine à boules",
+        "title": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
         "status": "programmé"
       },
       {
         "time": "16:30",
         "platform": "YouTube",
-        "title": "Anyme en bleu de travail : « Comment ça, Noël ? »",
+        "title": "Anyme et la machine à fumée : « On voit rien du tout »",
         "status": "programmé"
       },
       {
         "time": "16:30",
         "platform": "TikTok",
-        "title": "Anyme en bleu de travail : « Comment ça, Noël ? »",
+        "title": "Anyme et la machine à fumée : « On voit rien du tout »",
         "status": "programmé"
       },
       {
         "time": "18:45",
         "platform": "YouTube",
-        "title": "Anyme se trouve « charismatique de ouf »… avec sa barbe",
+        "title": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
         "status": "programmé"
       },
       {
         "time": "18:45",
         "platform": "TikTok",
-        "title": "Anyme se trouve « charismatique de ouf »… avec sa barbe",
+        "title": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
         "status": "programmé"
       }
     ],

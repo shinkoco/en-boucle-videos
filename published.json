@@ -1,5 +1,5 @@
 {
- "next_num": 43,
+ "next_num": 48,
  "clips": [
   {
    "num": 1,
@@ -1558,6 +1558,195 @@
    "twitch_clip": "ImpossibleRoundNewtJonCarnage-qz0___faLJxAzeaT",
    "extrait": "Barbe (22/12)",
    "hook": "Il se trouve charismatique."
+  },
+  {
+   "num": 43,
+   "date": "2026-12-27",
+   "file": "clips/2026-12-27/enboucle_043.mp4",
+   "miniature": "clips/2026-12-27/enboucle_043.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "On lui prête des voitures. Une est revenue rayée. Anyme s'explique. / Moralité : assis, le muret n'existe pas.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#youtubevideo",
+    "#humour"
+   ],
+   "creneau": "07:30",
+   "legende_tiktok": "Voiture rayée, muret invisible… et des bruitages pour tout expliquer.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
+   "youtube": {
+    "titre": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
+    "hashtags": [
+     "#anyme023",
+     "#youtubevideo",
+     "#humour"
+    ],
+    "firstComment": "Toi, tu aurais vu le muret en reculant ?",
+    "zernio_post": "6b309d3001c0174b67bb58b5"
+   },
+   "tiktok": {
+    "zernio_post": "6b309d4725f289c813b0efbe"
+   },
+   "extrait": "top1 (live Noël, voiture Cupra rayée)",
+   "hook": "Voiture prêtée. Retour : rayée.",
+   "youtube_id": "6_vLPrjErlw",
+   "duree": 39.0
+  },
+  {
+   "num": 44,
+   "date": "2026-12-27",
+   "file": "clips/2026-12-27/enboucle_044.mp4",
+   "miniature": "clips/2026-12-27/enboucle_044.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "twitch",
+   "effet": "aucun",
+   "script": "Ce soir, Anyme a un plan. Un plan de Noël. / Moralité : venus pour une fille, repartis avec une dinde.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymecore",
+    "#twitchstream",
+    "#fun"
+   ],
+   "creneau": "10:00",
+   "legende_tiktok": "Une dinde de Noël de 1m95… et un appât à clics assumé.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchstream #fun",
+   "youtube": {
+    "titre": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
+    "hashtags": [
+     "#anyme023",
+     "#twitchstream",
+     "#fun"
+    ],
+    "firstComment": "Tu serais venu pour la dinde ou pour le reste ?",
+    "zernio_post": "6b309d48ad96d8bada06c53a"
+   },
+   "tiktok": {
+    "zernio_post": "6b309d4bb7ff0e5f7f5f48d8"
+   },
+   "extrait": "Dinde de Noël géante (22/12)",
+   "hook": "Une dinde géante. Il rentre dedans ?",
+   "twitch_vod": 2966140973,
+   "offset": 543,
+   "twitch_clip": "(scène VOD 22/12 autour de 543 s, clip « MDRR » @543)",
+   "duree": 39.7
+  },
+  {
+   "num": 45,
+   "date": "2026-12-27",
+   "file": "clips/2026-12-27/enboucle_045.mp4",
+   "miniature": "clips/2026-12-27/enboucle_045.jpg",
+   "format": "raconte",
+   "rubrique": "RÉCIT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "Anyme essaie des extincteurs dans son studio. Sauf que celui-ci est au CO2. / Moralité : éteindre le feu, facile. Respirer, moins.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymeedit",
+    "#youtubeclips",
+    "#streamers"
+   ],
+   "creneau": "12:30",
+   "legende_tiktok": "Il teste des extincteurs. Un seul est au CO2, et l'ambiance change.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #streamers",
+   "youtube": {
+    "titre": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
+    "hashtags": [
+     "#anyme023",
+     "#youtubeclips",
+     "#streamers"
+    ],
+    "firstComment": "À sa place, tu aurais ouvert la fenêtre avant ou après ?",
+    "zernio_post": "6b309d4ccc16781d976554b2"
+   },
+   "tiktok": {
+    "zernio_post": "6b309d4e7e6c63a3727e4f71"
+   },
+   "extrait": "top1 (live, extincteur au CO2)",
+   "hook": "Extincteur au CO2. Plus d'oxygène ?",
+   "youtube_id": "71egLhEpC2k",
+   "duree": 37.8
+  },
+  {
+   "num": 46,
+   "date": "2026-12-27",
+   "file": "clips/2026-12-27/enboucle_046.mp4",
+   "miniature": "clips/2026-12-27/enboucle_046.jpg",
+   "format": "raconte",
+   "rubrique": "LE CHAOS",
+   "source": "twitch",
+   "effet": "aucun",
+   "script": "Anyme met l'ambiance chez lui, avec une machine à fumée. / Moralité : trop d'ambiance, plus de visibilité.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#twitchlive",
+    "#drole_videos"
+   ],
+   "creneau": "16:30",
+   "legende_tiktok": "Il met l'ambiance chez lui. La machine à fumée a pris le dessus.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #drole_videos",
+   "youtube": {
+    "titre": "Anyme et la machine à fumée : « On voit rien du tout »",
+    "hashtags": [
+     "#anyme023",
+     "#twitchlive",
+     "#drole_videos"
+    ],
+    "firstComment": "Tu aurais débranché la machine avant ou après avoir ouvert la fenêtre ?",
+    "zernio_post": "6b309d60b7ff0e5f7f5f493b"
+   },
+   "tiktok": {
+    "zernio_post": "6b309d62b7ff0e5f7f5f494a"
+   },
+   "extrait": "Machine à fumée (22/12)",
+   "hook": "Il met l'ambiance. Trop.",
+   "twitch_vod": 2966140973,
+   "offset": 411,
+   "twitch_clip": "DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
+   "duree": 39.1
+  },
+  {
+   "num": 47,
+   "date": "2026-12-27",
+   "file": "clips/2026-12-27/enboucle_047.mp4",
+   "miniature": "clips/2026-12-27/enboucle_047.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "Un spectateur lui demande des nouvelles de sa dernière soirée. / Moralité : expulsé de la fête, mais très à l'aise.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymecore",
+    "#youtubevideos",
+    "#humours"
+   ],
+   "creneau": "18:45",
+   "legende_tiktok": "Il raconte sa dernière soirée… et ça ne s'est pas passé comme prévu.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideos #humours",
+   "youtube": {
+    "titre": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
+    "hashtags": [
+     "#anyme023",
+     "#youtubevideos",
+     "#humours"
+    ],
+    "firstComment": "Div 1 ou div 2 : tu prends quoi ?",
+    "zernio_post": "6b309d6380add41a17f6ace4"
+   },
+   "tiktok": {
+    "zernio_post": "6b309d65b7ff0e5f7f5f4961"
+   },
+   "extrait": "top3 (live, dernière soirée / div 2)",
+   "hook": "Sa dernière soirée ? Expulsé.",
+   "youtube_id": "kZIFyDGYD7U",
+   "duree": 31.0
   }
  ]
 }
