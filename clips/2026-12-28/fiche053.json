@@ -1,0 +1,69 @@
+{
+ "src": "/tmp/tw/2951385947_839.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 53,
+ "rubrique": "LE MOMENT",
+ "hook": "1 litre de Sprite. Sans roter.",
+ "title": "ANYME ET LE DÉFI DU CHAT",
+ "speech": [
+  [
+   52.68,
+   56.17,
+   "Plusieurs choses à faire ce soir. On m'a proposé… j'ai acheté ça au *cas où*."
+  ],
+  [
+   56.22,
+   61.09,
+   "Je sais pas si on fait ça, bon, ça dure *5 minutes*. On m'a dit : défi."
+  ],
+  [
+   61.14,
+   66.33,
+   "Tu bois *1 litre de Sprite* sans roter. Vas-y frère, on est en *2016*,"
+  ],
+  [
+   66.38,
+   72.89,
+   "on est en mode *panda moqueur*. Il y en a qui m'ont dit : bois 1 litre de Sprite sans roter, comme…"
+  ],
+  [
+   73.66,
+   77.87,
+   "comme à l'époque *Justin Bieber*, t-shirt, moustache sous le nez, je sais pas…"
+  ],
+  [
+   78.34,
+   82.37,
+   "On fait ou pas ? Tu vas jamais y *arriver*. Bon, elle sait quoi, on essaye"
+  ],
+  [
+   82.42,
+   86.61,
+   "sans *roter*. En gros, tu dois tout boire sans roter, comme en *2015*."
+  ],
+  [
+   86.66,
+   89.69,
+   "Vas-y, on est en mode *panda moqueur*, vas-y,"
+  ],
+  [
+   89.74,
+   92.97,
+   "tranquille. Je me mets là-dedans *immédiatement*, t'inquiète pas."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    52.55,
+    97.5
+   ],
+   "vo": "vo/h1.wav",
+   "vo_at": 0.2,
+   "vocap": "Dans le chat, un défi : un litre de Sprite sans roter."
+  }
+ ],
+ "end_vo": "vo/hF.wav",
+ "end_vocap": "Moralité : défi accepté. Chaise abandonnée."
+}
