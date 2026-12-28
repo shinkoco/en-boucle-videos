@@ -1,0 +1,96 @@
+{
+ "src": "/tmp/yt/71egLhEpC2k_top5.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 51,
+ "rubrique": "LE MOMENT",
+ "hook": "Ses pores. Sa perruque. Son tuto.",
+ "title": "ANYME : « CE N'EST PAS MA PERRUQUE »",
+ "speech": [
+  [
+   24.56,
+   27.51,
+   "C'est quoi ta *routine* make-up pour avoir le teint brillant comme ça ?"
+  ],
+  [
+   28.48,
+   29.37,
+   "*Attends*, attends, attends."
+  ],
+  [
+   30.0,
+   30.59,
+   "Tu m'as dit *quoi* ?"
+  ],
+  [
+   30.64,
+   31.75,
+   "Attends, faut que je te l'*explique*."
+  ],
+  [
+   31.94,
+   33.95,
+   "Mais je te l'explique dans les *règles de l'art*."
+  ],
+  [
+   34.0,
+   36.97,
+   "C'est vrai que c'est un *dossier* qui a fait pas mal parler ces derniers temps."
+  ],
+  [
+   37.02,
+   40.05,
+   "Faut que je *désamorcer* ça avec vous les gars, c'est quand même le minimum."
+  ],
+  [
+   40.18,
+   44.55,
+   "Donc je vais mettre à plat le sujet : vous me parlez beaucoup de ma *peau*, de mes *pores*."
+  ],
+  [
+   44.64,
+   46.61,
+   "Il y a eu mes prises, ce n'est pas ma *perruque*,"
+  ],
+  [
+   46.76,
+   50.23,
+   "c'est les essais de ma *femme*, elle a oublié de balayer les poils."
+  ],
+  [
+   57.26,
+   59.39,
+   "On se retrouve pour un tout nouveau *tuto make-up*."
+  ],
+  [
+   59.44,
+   63.15,
+   "Donc je vais vous parler de *masking care*, mais aussi un peu de *moi*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    24.45,
+    27.5
+   ],
+   "vo": "vo/g1.wav",
+   "vo_at": 0.1,
+   "vocap": "On lui demande sa routine make-up."
+  },
+  {
+   "clip": [
+    28.3,
+    50.6
+   ]
+  },
+  {
+   "clip": [
+    57.2,
+    63.5
+   ]
+  }
+ ],
+ "end_vo": "vo/gF.wav",
+ "end_vocap": "Moralité : il nie la perruque. Pas le tuto."
+}
