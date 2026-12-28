@@ -1,5 +1,5 @@
 {
- "next_num": 48,
+ "next_num": 54,
  "clips": [
   {
    "num": 1,
@@ -1747,6 +1747,195 @@
    "hook": "Sa dernière soirée ? Expulsé.",
    "youtube_id": "kZIFyDGYD7U",
    "duree": 31.0
+  },
+  {
+   "num": 50,
+   "date": "2026-12-28",
+   "file": "clips/2026-12-28/enboucle_050.mp4",
+   "miniature": "clips/2026-12-28/enboucle_050.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "Un sketch façon Retour vers le futur… et soudain, Anyme est en live. / Moralité : le futur, c'est un live sans préavis.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#youtube",
+    "#streams"
+   ],
+   "creneau": "07:30",
+   "legende_tiktok": "Un sketch façon Retour vers le futur, puis Anyme jure qu'il est bel et bien en live.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtube #streams",
+   "youtube": {
+    "titre": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
+    "hashtags": [
+     "#anyme023",
+     "#youtube",
+     "#streams"
+    ],
+    "firstComment": "Tu aurais deviné qu'il était déjà en live ?",
+    "zernio_post": "6b31f0d8cd9c9cb5e5d80444"
+   },
+   "tiktok": {
+    "zernio_post": "6b31f0d6548ebad0b1ca2400"
+   },
+   "extrait": "top1 (live, sketch Retour vers le futur puis « je suis en live »)",
+   "hook": "Doc, Marty… et le live.",
+   "duree": 46.6,
+   "youtube_id": "kZIFyDGYD7U"
+  },
+  {
+   "num": 49,
+   "date": "2026-12-28",
+   "file": "clips/2026-12-28/enboucle_049.mp4",
+   "miniature": "clips/2026-12-28/enboucle_049.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "twitch",
+   "effet": "aucun",
+   "script": "Réveillon de Noël. Anyme sort sa chanson. / Moralité : même sans foie gras, il met l'ambiance.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymeedit",
+    "#twitchclips",
+    "#drolehumour"
+   ],
+   "creneau": "10:00",
+   "legende_tiktok": "Réveillon de Noël : Anyme sort sa chanson, et les paroles dérapent.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drolehumour",
+   "youtube": {
+    "titre": "Anyme et son chant de Noël : « Même pas de foie gras »",
+    "hashtags": [
+     "#anyme023",
+     "#twitchclips",
+     "#drolehumour"
+    ],
+    "firstComment": "Le meilleur couplet : le foie gras ou la piquette ?",
+    "zernio_post": "6b31f0ee47f71e274827e1ff"
+   },
+   "tiktok": {
+    "zernio_post": "6b31f0ea297c860759148f7f"
+   },
+   "extrait": "Chant de Noël parodique (24/12)",
+   "hook": "Chant de Noël. Paroles douteuses.",
+   "duree": 50.0,
+   "twitch_vod": 2967943559,
+   "offset": 9272,
+   "twitch_clip": "EnticingSlipperyAnteaterPupper-6JxPacOLy0wzGiJy"
+  },
+  {
+   "num": 52,
+   "date": "2026-12-28",
+   "file": "clips/2026-12-28/enboucle_052.mp4",
+   "miniature": "clips/2026-12-28/enboucle_052.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "Anyme essaie ses chaussures de ski. / Moralité : débutant au ski, expert en cris.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymecore",
+    "#youtubevideo",
+    "#drole"
+   ],
+   "creneau": "12:30",
+   "legende_tiktok": "Chaussures de ski en magasin : Anyme n'a skié qu'une fois, avec sa mamie.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideo #drole",
+   "youtube": {
+    "titre": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
+    "hashtags": [
+     "#anyme023",
+     "#youtubevideo",
+     "#drole"
+    ],
+    "firstComment": "Des chaussures de ski, ça t'a déjà serré autant que lui ?",
+    "zernio_post": "6b31f0f447f71e274827e22c"
+   },
+   "tiktok": {
+    "zernio_post": "6b31f0f247f71e274827e215"
+   },
+   "extrait": "top1 (vlog ski, chaussures de ski)",
+   "hook": "1 seule fois au ski. Avec mamie.",
+   "duree": 34.6,
+   "youtube_id": "0ez3Jxq6cCc"
+  },
+  {
+   "num": 51,
+   "date": "2026-12-28",
+   "file": "clips/2026-12-28/enboucle_051.mp4",
+   "miniature": "clips/2026-12-28/enboucle_051.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "On lui demande sa routine make-up. / Moralité : il nie la perruque. Pas le tuto.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymeedit",
+    "#youtubeclips",
+    "#fun"
+   ],
+   "creneau": "16:30",
+   "legende_tiktok": "Anyme répond à une question make-up… et nie en direct la perruque.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
+   "youtube": {
+    "titre": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
+    "hashtags": [
+     "#anyme023",
+     "#youtubeclips",
+     "#fun"
+    ],
+    "firstComment": "Perruque ou pas perruque : tu le crois ?",
+    "zernio_post": "6b31f233912d3045d0f404df"
+   },
+   "tiktok": {
+    "zernio_post": "6b31f230cd9c9cb5e5d80814"
+   },
+   "extrait": "top5 (live, tuto make-up / perruque)",
+   "hook": "Ses pores. Sa perruque. Son tuto.",
+   "duree": 36.8,
+   "youtube_id": "71egLhEpC2k"
+  },
+  {
+   "num": 53,
+   "date": "2026-12-28",
+   "file": "clips/2026-12-28/enboucle_053.mp4",
+   "miniature": "clips/2026-12-28/enboucle_053.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "twitch",
+   "effet": "aucun",
+   "script": "Dans le chat, un défi : un litre de Sprite sans roter. / Moralité : défi accepté. Chaise abandonnée.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymecore",
+    "#twitchstream",
+    "#streamers"
+   ],
+   "creneau": "18:45",
+   "legende_tiktok": "Un défi du chat : un litre de Sprite sans roter. Anyme se lance.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchstream #streamers",
+   "youtube": {
+    "titre": "Anyme et le défi du chat : un litre de Sprite sans roter",
+    "hashtags": [
+     "#anyme023",
+     "#twitchstream",
+     "#streamers"
+    ],
+    "firstComment": "Un litre de Sprite sans roter : tu tiendrais combien de temps ?",
+    "zernio_post": "6b31f4a17528c48453058017"
+   },
+   "tiktok": {
+    "zernio_post": "6b31f49f7528c4845305800c"
+   },
+   "extrait": "Défi Sprite sans roter (06/12)",
+   "hook": "1 litre de Sprite. Sans roter.",
+   "duree": 50.2,
+   "twitch_vod": 2951385947,
+   "offset": 839,
+   "twitch_clip": "LongPowerfulLatteChefFrank-zWF8K9aRUjrfCKui"
   }
  ]
 }

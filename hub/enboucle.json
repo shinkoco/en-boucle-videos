@@ -1,107 +1,107 @@
 {
-  "updated": "2026-12-27T07:00:00+01:00",
-  "date_label": "Dimanche 27 décembre",
-  "alerts": [],
-  "channel": {
-    "headline": [
-      "EN BOUCLE : 5 clips programmés",
-      "YouTube + TikTok, 27/12 (3 YouTube + 2 Twitch)"
-    ],
-    "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45).",
-    "kpis": [
-      {
-        "platform": "TikTok",
-        "label": "Vidéos programmées",
-        "detail": "5 publiques, créneaux auto",
-        "value": null,
-        "unit": "vues",
-        "bar": 0
-      },
-      {
-        "platform": "YouTube",
-        "label": "Shorts programmés",
-        "detail": "5 publics, créneaux auto",
-        "value": null,
-        "unit": "vues",
-        "bar": 0
-      }
-    ],
-    "followers": {
-      "label": "Abonnés",
-      "value": null,
-      "goal": null
-    },
-    "today": [
-      {
-        "time": "07:30",
-        "platform": "YouTube",
-        "title": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
-        "status": "programmé"
-      },
-      {
-        "time": "07:30",
-        "platform": "TikTok",
-        "title": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
-        "status": "programmé"
-      },
-      {
-        "time": "10:00",
-        "platform": "YouTube",
-        "title": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
-        "status": "programmé"
-      },
-      {
-        "time": "10:00",
-        "platform": "TikTok",
-        "title": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
-        "status": "programmé"
-      },
-      {
-        "time": "12:30",
-        "platform": "YouTube",
-        "title": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
-        "status": "programmé"
-      },
-      {
-        "time": "12:30",
-        "platform": "TikTok",
-        "title": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
-        "status": "programmé"
-      },
-      {
-        "time": "16:30",
-        "platform": "YouTube",
-        "title": "Anyme et la machine à fumée : « On voit rien du tout »",
-        "status": "programmé"
-      },
-      {
-        "time": "16:30",
-        "platform": "TikTok",
-        "title": "Anyme et la machine à fumée : « On voit rien du tout »",
-        "status": "programmé"
-      },
-      {
-        "time": "18:45",
-        "platform": "YouTube",
-        "title": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
-        "status": "programmé"
-      },
-      {
-        "time": "18:45",
-        "platform": "TikTok",
-        "title": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
-        "status": "programmé"
-      }
-    ],
-    "upcoming": [
-      {
-        "day": "Ce soir",
-        "text": "Mac : 4 nouvelles vidéos dans sources/todo.txt (PSh4fBfX0KM, zsobBeUMAV0, ZBehsL1OszU, GzTdJtHRub8)"
-      }
-    ],
-    "notes": [
-      "3 clips sur 5 viennent de Twitch : extraits de la Release peu exploitables (sponsors, sous-titres incrustés, visage absent).",
-      "Clips de 15 à 27 s. Release : environ 27 extraits restants, surtout inutilisables."
-    ]
-  }
+ "updated": "2026-12-28T07:00:00+01:00",
+ "date_label": "Lundi 28 décembre",
+ "alerts": [],
+ "channel": {
+  "headline": [
+   "EN BOUCLE : 5 clips programmés",
+   "YouTube + TikTok, 28/12 (3 YouTube + 2 Twitch)"
+  ],
+  "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45).",
+  "kpis": [
+   {
+    "platform": "TikTok",
+    "label": "Vidéos programmées",
+    "detail": "5 publiques, créneaux auto",
+    "value": null,
+    "unit": "vues",
+    "bar": 0
+   },
+   {
+    "platform": "YouTube",
+    "label": "Shorts programmés",
+    "detail": "5 publics, créneaux auto",
+    "value": null,
+    "unit": "vues",
+    "bar": 0
+   }
+  ],
+  "followers": {
+   "label": "Abonnés",
+   "value": null,
+   "goal": null
+  },
+  "today": [
+   {
+    "time": "07:30",
+    "platform": "YouTube",
+    "title": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
+    "status": "programmé"
+   },
+   {
+    "time": "07:30",
+    "platform": "TikTok",
+    "title": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
+    "status": "programmé"
+   },
+   {
+    "time": "10:00",
+    "platform": "YouTube",
+    "title": "Anyme et son chant de Noël : « Même pas de foie gras »",
+    "status": "programmé"
+   },
+   {
+    "time": "10:00",
+    "platform": "TikTok",
+    "title": "Anyme et son chant de Noël : « Même pas de foie gras »",
+    "status": "programmé"
+   },
+   {
+    "time": "12:30",
+    "platform": "YouTube",
+    "title": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
+    "status": "programmé"
+   },
+   {
+    "time": "12:30",
+    "platform": "TikTok",
+    "title": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
+    "status": "programmé"
+   },
+   {
+    "time": "16:30",
+    "platform": "YouTube",
+    "title": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
+    "status": "programmé"
+   },
+   {
+    "time": "16:30",
+    "platform": "TikTok",
+    "title": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
+    "status": "programmé"
+   },
+   {
+    "time": "18:45",
+    "platform": "YouTube",
+    "title": "Anyme et le défi du chat : un litre de Sprite sans roter",
+    "status": "programmé"
+   },
+   {
+    "time": "18:45",
+    "platform": "TikTok",
+    "title": "Anyme et le défi du chat : un litre de Sprite sans roter",
+    "status": "programmé"
+   }
+  ],
+  "upcoming": [
+   {
+    "day": "Ce soir",
+    "text": "Mac : 2 nouvelles vidéos dans sources/todo.txt (lhNyQWKHeps, 5Xw3sGfjUUs)"
+   }
+  ],
+  "notes": [
+   "Beaucoup d'extraits de la Release écartés : Anyme trop petit à l'image, sponsor ou QR code, contenu vulgaire ou doublon d'une scène déjà publiée.",
+   "Clips de 35 à 50 s. 3 YouTube + 2 Twitch (aucun moment Twitch assez net pour faire 2 + 3)."
+  ]
+ }
 }
