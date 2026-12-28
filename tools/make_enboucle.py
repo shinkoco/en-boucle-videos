@@ -262,6 +262,9 @@ def track(src, t0, t1, cx, step=0.25):
 
 def xexpr(keys):
     """Expression ffmpeg (interpolation linéaire) du centre x au temps t."""
+    if len(keys) > 40:  # ffmpeg limite l'imbrication des expressions : on allège les points
+        step = -(-len(keys) // 40)
+        keys = keys[::step] + ([keys[-1]] if (len(keys) - 1) % step else [])
     e = f"{keys[-1][1]:.4f}"
     for (ta, a), (tb, b) in reversed(list(zip(keys, keys[1:]))):
         e = f"if(lt(t\\,{tb:.2f})\\,{a:.4f}+({b - a:.4f})*(t-{ta:.2f})/{tb - ta:.2f}\\,{e})"

@@ -1,0 +1,100 @@
+{
+ "src": "/tmp/tw/2967943559_9272.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 49,
+ "rubrique": "LE MOMENT",
+ "hook": "Chant de Noël. Paroles douteuses.",
+ "title": "ANYME ET SON CHANT DE NOËL",
+ "speech": [
+  [
+   0.0,
+   2.27,
+   "On mange à l'*aile*."
+  ],
+  [
+   2.9,
+   5.55,
+   "Elle m'a répondu : *Noël Moubarak*, papa."
+  ],
+  [
+   6.94,
+   8.91,
+   "À ton âge, on savait *danser*."
+  ],
+  [
+   9.04,
+   10.77,
+   "Dans les années *80*."
+  ],
+  [
+   12.3,
+   13.61,
+   "Pas comme *toi*."
+  ],
+  [
+   14.7,
+   16.69,
+   "Dans les années moins que *rien*."
+  ],
+  [
+   20.16,
+   22.81,
+   "On a troqué la *baguette*"
+  ],
+  [
+   24.62,
+   26.29,
+   "pour de la *quetta*."
+  ],
+  [
+   26.5,
+   29.61,
+   "À table, y'a pas de bouteilles de *piquette*."
+  ],
+  [
+   31.22,
+   33.19,
+   "Même pas de *foie gras*."
+  ],
+  [
+   33.32,
+   34.19,
+   "Alors, *Isabelle*"
+  ],
+  [
+   36.04,
+   38.25,
+   "On mange à l'*aile*"
+  ],
+  [
+   39.64,
+   41.17,
+   "Le soir de *Noël*"
+  ],
+  [
+   42.34,
+   44.61,
+   "T'as même pas de *Hélène*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    0.0,
+    6.0
+   ],
+   "vo": "vo/d1.wav",
+   "vo_at": 0.3,
+   "vocap": "Réveillon de Noël. Anyme sort sa chanson."
+  },
+  {
+   "clip": [
+    6.0,
+    45.0
+   ]
+  }
+ ],
+ "end_vo": "vo/dF.wav",
+ "end_vocap": "Moralité : même sans foie gras, il met l'ambiance."
+}

@@ -1,0 +1,190 @@
+{
+ "src": "/tmp/yt/kZIFyDGYD7U_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 50,
+ "rubrique": "LE MOMENT",
+ "hook": "Doc, Marty… et le live.",
+ "title": "ANYME : « JE SUIS BEL ET BIEN EN LIVE »",
+ "speech": [
+  [
+   4.22,
+   5.75,
+   "Putain de bordel, *Marty* !"
+  ],
+  [
+   5.88,
+   7.65,
+   "J'en ai même perdu mon *froc* avec tes conneries !"
+  ],
+  [
+   7.7,
+   9.35,
+   "Je vais faire apparaître le *portail* spatial dimensionnel."
+  ],
+  [
+   9.96,
+   11.05,
+   "Faut que tu répètes la *formule*."
+  ],
+  [
+   11.24,
+   12.29,
+   "À *trois*, Marty !"
+  ],
+  [
+   12.5,
+   13.11,
+   "*Trois* !"
+  ],
+  [
+   13.16,
+   14.05,
+   "*Deux* !"
+  ],
+  [
+   14.3,
+   15.09,
+   "*Un* !"
+  ],
+  [
+   15.24,
+   16.03,
+   "À *toi* !"
+  ],
+  [
+   54.96,
+   55.69,
+   "*Yo* !"
+  ],
+  [
+   55.84,
+   57.37,
+   "Ha ha *ha* !"
+  ],
+  [
+   57.46,
+   58.21,
+   "Les *gars* !"
+  ],
+  [
+   58.26,
+   59.35,
+   "Je vous jure, c'est *vrai* !"
+  ],
+  [
+   59.4,
+   60.47,
+   "La tête de *Womb* !"
+  ],
+  [
+   60.52,
+   61.59,
+   "C'est même pas des *blagues* !"
+  ],
+  [
+   61.64,
+   62.97,
+   "Je vous jure, c'est pas des *blagues* !"
+  ],
+  [
+   63.02,
+   64.31,
+   "Je suis bel et bien en *live* !"
+  ],
+  [
+   64.36,
+   65.09,
+   "Les *gars* !"
+  ],
+  [
+   65.14,
+   66.13,
+   "Ha ha *ha* !"
+  ],
+  [
+   66.42,
+   68.67,
+   "J'avais envie de faire un *choc mental*, ok ?"
+  ],
+  [
+   68.72,
+   69.49,
+   "Je me suis dit :"
+  ],
+  [
+   69.54,
+   70.49,
+   "Ah, y'a plus d'*oxygène* !"
+  ],
+  [
+   70.54,
+   71.39,
+   "Y'a plus d'*oxygène* !"
+  ],
+  [
+   71.44,
+   72.75,
+   "J'ai oublié le problème du *CO2* !"
+  ],
+  [
+   72.8,
+   73.39,
+   "Les *gars* !"
+  ],
+  [
+   73.44,
+   75.35,
+   "J'étais là pour faire un choc mental *ce soir* !"
+  ],
+  [
+   75.4,
+   77.47,
+   "Je vous explique, ça faisait très *longtemps* qu'on s'était pas vus !"
+  ],
+  [
+   77.52,
+   78.65,
+   "J'ai eu pas mal de *tournages* !"
+  ],
+  [
+   78.7,
+   79.53,
+   "Non mais je vous jure, je suis *là* !"
+  ],
+  [
+   79.58,
+   80.65,
+   "C'est pas *vrai*, je suis là !"
+  ],
+  [
+   81.16,
+   82.05,
+   "Non les gars, c'est *vrai* !"
+  ],
+  [
+   82.1,
+   83.55,
+   "Attendez, bon, j'enlève les *images* !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    4.1,
+    16.3
+   ],
+   "vo": "vo/b1.wav",
+   "vo_at": 0.3,
+   "vocap": "Un sketch façon Retour vers le futur… et soudain, Anyme est en live."
+  },
+  {
+   "clip": [
+    54.5,
+    83.85
+   ]
+  }
+ ],
+ "end_vo": "vo/bF.wav",
+ "end_vocap": "Moralité : le futur, c'est un live sans préavis."
+}

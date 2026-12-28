@@ -1,0 +1,91 @@
+{
+ "src": "/tmp/yt/0ez3Jxq6cCc_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 52,
+ "rubrique": "LE MOMENT",
+ "hook": "1 seule fois au ski. Avec mamie.",
+ "title": "ANYME AU SKI : « PARDON, JE CRIE »",
+ "end_secs": 3.5,
+ "speech": [
+  [
+   37.34,
+   39.45,
+   "C'est trop dur, les *bottes* de ski, les mecs."
+  ],
+  [
+   39.5,
+   42.29,
+   "Moi, je suis allé qu'*une fois* au ski. C'était avec ma *mamie*, quand j'étais petit."
+  ],
+  [
+   44.92,
+   48.35,
+   "Tu me stresses, c'est tôt… tu vois pas que c'est *dur* ?"
+  ],
+  [
+   50.98,
+   53.33,
+   "Pardon, je *crie*, je m'en rends pas compte."
+  ],
+  [
+   53.52,
+   55.63,
+   "Tu as vraiment pris ta taille, il faut que ce soit un petit peu plus *grand*."
+  ],
+  [
+   55.68,
+   57.01,
+   "Tu dois juste être *bien* dedans, quoi."
+  ],
+  [
+   57.06,
+   58.29,
+   "On n'est jamais bien dans des *bottes*."
+  ],
+  [
+   58.9,
+   59.57,
+   "C'est *vrai*."
+  ],
+  [
+   59.62,
+   61.03,
+   "Bon, non, je pense que c'est ma *taille*."
+  ],
+  [
+   61.08,
+   62.29,
+   "T'es bien dans *quoi* ?"
+  ],
+  [
+   63.92,
+   65.15,
+   "Je suis bien dans tes *bras*."
+  ],
+  [
+   67.16,
+   69.09,
+   "Il y a un côté *serré*, là."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    37.0,
+    42.6
+   ],
+   "vo": "vo/c1.wav",
+   "vo_at": 0.2,
+   "vocap": "Anyme essaie ses chaussures de ski."
+  },
+  {
+   "clip": [
+    44.6,
+    69.1
+   ]
+  }
+ ],
+ "end_vo": "vo/cF.wav",
+ "end_vocap": "Moralité : débutant au ski, expert en cris."
+}
