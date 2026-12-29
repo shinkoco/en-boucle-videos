@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T07:00:00+01:00",
- "date_label": "Lundi 28 décembre",
+ "updated": "2026-12-29T07:00:00+01:00",
+ "date_label": "Mardi 29 décembre",
  "alerts": [],
  "channel": {
   "headline": [
-   "EN BOUCLE : 5 clips programmés",
-   "YouTube + TikTok, 28/12 (3 YouTube + 2 Twitch)"
+   "EN BOUCLE : 4 clips programmés",
+   "YouTube + TikTok, 29/12 (2 YouTube + 2 Twitch)"
   ],
-  "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45).",
+  "summary": "4 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30). Le 5e manque : pas assez de moments où Anyme est bien visible.",
   "kpis": [
    {
     "platform": "TikTok",
     "label": "Vidéos programmées",
-    "detail": "5 publiques, créneaux auto",
+    "detail": "4 publiques, créneaux auto",
     "value": null,
     "unit": "vues",
     "bar": 0
@@ -20,7 +20,7 @@
    {
     "platform": "YouTube",
     "label": "Shorts programmés",
-    "detail": "5 publics, créneaux auto",
+    "detail": "4 publiques, créneaux auto",
     "value": null,
     "unit": "vues",
     "bar": 0
@@ -35,61 +35,49 @@
    {
     "time": "07:30",
     "platform": "YouTube",
-    "title": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
+    "title": "Anyme se fait couper les cheveux la veille de son départ",
     "status": "programmé"
    },
    {
     "time": "07:30",
     "platform": "TikTok",
-    "title": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
+    "title": "Anyme se fait couper les cheveux la veille de son départ",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "YouTube",
-    "title": "Anyme et son chant de Noël : « Même pas de foie gras »",
+    "title": "Anyme exige des excuses : son live est parti sans lui",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "TikTok",
-    "title": "Anyme et son chant de Noël : « Même pas de foie gras »",
+    "title": "Anyme exige des excuses : son live est parti sans lui",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
+    "title": "Anyme a peur des chevaux… direction le centre équestre",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
+    "title": "Anyme a peur des chevaux… direction le centre équestre",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "YouTube",
-    "title": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
+    "title": "Anyme goûte le hachis en boîte : « un truc de chat »",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "TikTok",
-    "title": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
-    "status": "programmé"
-   },
-   {
-    "time": "18:45",
-    "platform": "YouTube",
-    "title": "Anyme et le défi du chat : un litre de Sprite sans roter",
-    "status": "programmé"
-   },
-   {
-    "time": "18:45",
-    "platform": "TikTok",
-    "title": "Anyme et le défi du chat : un litre de Sprite sans roter",
+    "title": "Anyme goûte le hachis en boîte : « un truc de chat »",
     "status": "programmé"
    }
   ],
