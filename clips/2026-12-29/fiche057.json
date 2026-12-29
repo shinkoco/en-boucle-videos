@@ -1,0 +1,78 @@
+{
+ "src": "/tmp/src/PSh4fBfX0KM_top5.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 57,
+ "rubrique": "LE MOMENT",
+ "hook": "Coupe de cheveux. Il part demain.",
+ "title": "ANYME CHEZ LE COIFFEUR AU VIETNAM",
+ "speech": [
+  [
+   16.4,
+   16.95,
+   "En vrai, ça a l'air *bien*."
+  ],
+  [
+   18.62,
+   24.3,
+   "Les mecs sont super sympas : on a le droit de *filmer*, on demande toujours. On n'est pas des chiens."
+  ],
+  [
+   56.24,
+   56.7,
+   "Pitié, *pitié*."
+  ],
+  [
+   57.7,
+   58.95,
+   "Je pars déjà *demain*, putain."
+  ],
+  [
+   70.36,
+   71.7,
+   "Je te jure, ils sont *bons* ici, ça se voit."
+  ],
+  [
+   73.66,
+   75.1,
+   "Mais ça se trouve, c'est le gars qui a *demandé*."
+  ],
+  [
+   75.52,
+   76.25,
+   "Bon, les mecs, on va bien *voir*."
+  ],
+  [
+   78.1,
+   78.8,
+   "En vrai, moi j'ai *confiance*."
+  ],
+  [
+   79.28,
+   84.0,
+   "La première chose sur laquelle repose tout commerce, ce n'est pas la bonne idée, ni le marketing : c'est la *confiance*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    16.2,
+    24.65
+   ]
+  },
+  {
+   "clip": [
+    55.9,
+    59.25
+   ]
+  },
+  {
+   "clip": [
+    70.2,
+    84.35
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f57.wav",
+ "end_vocap": "Moralité : la confiance, c'est beau. Jusqu'au miroir."
+}

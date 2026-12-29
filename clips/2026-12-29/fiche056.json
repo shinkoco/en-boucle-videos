@@ -1,0 +1,150 @@
+{
+ "src": "/tmp/src/TlmYP8BspZs_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 56,
+ "rubrique": "LE MOMENT",
+ "hook": "Peur des chevaux. Ils y vont.",
+ "title": "ANYME ET PIDI FACE AUX CHEVAUX",
+ "speech": [
+  [
+   38.42,
+   40.1,
+   "Tu n'es jamais monté à *cheval*."
+  ],
+  [
+   40.2,
+   42.4,
+   "On va découvrir un peu le centre équestre. Comment ça se passe ?"
+  ],
+  [
+   42.54,
+   44.4,
+   "On va monter à cheval, et je suis *effrayé*."
+  ],
+  [
+   44.42,
+   45.3,
+   "Mais on n'est pas tout *seul*."
+  ],
+  [
+   53.64,
+   54.5,
+   "On va monter à *cheval*, Pidi."
+  ],
+  [
+   54.8,
+   56.0,
+   "Bah ouais, c'est bien."
+  ],
+  [
+   56.02,
+   57.0,
+   "Ils sont *hauts*, ils sont grands."
+  ],
+  [
+   60.66,
+   61.5,
+   "T'es déjà monté, toi ?"
+  ],
+  [
+   61.56,
+   64.7,
+   "Non, alors j'en ai côtoyé, mais je suis *jamais* monté."
+  ],
+  [
+   64.76,
+   65.1,
+   "Ah ouais ?"
+  ],
+  [
+   65.18,
+   66.2,
+   "C'est la *première* pour nous deux."
+  ],
+  [
+   66.3,
+   66.7,
+   "Bah ouais."
+  ],
+  [
+   69.0,
+   69.8,
+   "Ah, ils ont des *noms*."
+  ],
+  [
+   69.84,
+   70.4,
+   "Bah oui."
+  ],
+  [
+   70.56,
+   71.1,
+   "Olivier."
+  ],
+  [
+   71.2,
+   72.8,
+   "Tu crois qu'ils se *reconnaissent* ?"
+  ],
+  [
+   73.78,
+   74.3,
+   "Olivier."
+  ],
+  [
+   75.56,
+   76.9,
+   "Je vais le *caresser* un petit peu, moi."
+  ],
+  [
+   77.12,
+   77.55,
+   "Ah ouais ?"
+  ],
+  [
+   78.6,
+   79.4,
+   "Moi, je ne mets pas ma *main*."
+  ],
+  [
+   79.48,
+   81.7,
+   "Je peux leur faire des petites *coupes de cheveux*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    38.35,
+    45.5
+   ]
+  },
+  {
+   "clip": [
+    53.5,
+    57.3
+   ]
+  },
+  {
+   "clip": [
+    60.5,
+    66.9
+   ]
+  },
+  {
+   "clip": [
+    68.9,
+    77.65
+   ]
+  },
+  {
+   "clip": [
+    78.5,
+    82.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f56.wav",
+ "end_vocap": "Moralité : les chevaux ont des prénoms. Eux, la frousse."
+}

@@ -1,0 +1,108 @@
+{
+ "src": "/tmp/tw/2951385947_7271.mp4",
+ "crop_x": 0.4,
+ "track": true,
+ "num": 55,
+ "rubrique": "LE MOMENT",
+ "hook": "Hachis parmentier… ou Whiskas ?",
+ "title": "ANYME ET LE HACHIS EN BOÎTE",
+ "speech": [
+  [
+   29.9,
+   34.3,
+   "C'est pas du parmentier, frère, c'est du *thon*. C'est un truc de *chat*."
+  ],
+  [
+   41.98,
+   42.9,
+   "Mais c'est un goût de *chat*."
+  ],
+  [
+   44.06,
+   45.2,
+   "C'est le goût de chat, frère."
+  ],
+  [
+   45.88,
+   47.5,
+   "C'est quoi cette histoire ? Parmentier de *canard* ?"
+  ],
+  [
+   48.46,
+   49.4,
+   "Mais où est le *canard* ?"
+  ],
+  [
+   49.9,
+   52.7,
+   "C'est le goût de... de *Whiskas*. Je vous jure."
+  ],
+  [
+   87.3,
+   88.4,
+   "Franchement, les gars, c'est *infect*."
+  ],
+  [
+   89.08,
+   89.95,
+   "Lis les *ingrédients*."
+  ],
+  [
+   91.14,
+   92.0,
+   "Purée de pommes de terre."
+  ],
+  [
+   93.5,
+   94.8,
+   "Crème fraîche, beurre."
+  ],
+  [
+   96.1,
+   96.5,
+   "Grana Padano."
+  ],
+  [
+   96.56,
+   99.95,
+   "Eau, *œuf*, sel et... *pisse*."
+  ],
+  [
+   101.1,
+   101.6,
+   "*Infect*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    8.0,
+    14.6
+   ],
+   "vo": "/tmp/vo/a55.wav",
+   "vo_at": 0.2,
+   "duck": 0.15,
+   "vocap": "Une boîte de hachis parmentier, une cuillère, et un blocage de longue date."
+  },
+  {
+   "clip": [
+    29.3,
+    34.6
+   ]
+  },
+  {
+   "clip": [
+    41.5,
+    53.0
+   ]
+  },
+  {
+   "clip": [
+    86.8,
+    101.9
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f55.wav",
+ "end_vocap": "Moralité : ingrédients, sel, œuf… et regrets."
+}

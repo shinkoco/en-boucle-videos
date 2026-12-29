@@ -1,5 +1,5 @@
 {
- "next_num": 54,
+ "next_num": 58,
  "clips": [
   {
    "num": 1,
@@ -1936,6 +1936,154 @@
    "twitch_vod": 2951385947,
    "offset": 839,
    "twitch_clip": "LongPowerfulLatteChefFrank-zWF8K9aRUjrfCKui"
+  },
+  {
+   "num": 57,
+   "date": "2026-12-29",
+   "file": "clips/2026-12-29/enboucle_057.mp4",
+   "miniature": "clips/2026-12-29/enboucle_057.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "Un coiffeur au Vietnam, la veille du départ. / Moralité : la confiance, c'est beau. Jusqu'au miroir.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#youtubevideo",
+    "#humour"
+   ],
+   "creneau": "07:30",
+   "legende_tiktok": "Anyme chez le coiffeur au Vietnam, la veille de son départ. Confiance totale ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
+   "youtube": {
+    "titre": "Anyme se fait couper les cheveux la veille de son départ",
+    "hashtags": [
+     "#anyme023",
+     "#youtubevideo",
+     "#humour"
+    ],
+    "description": "Anyme chez le coiffeur au Vietnam, la veille de son départ. Confiance totale ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #humour",
+    "firstComment": "Tu ferais confiance à un coiffeur la veille d'un départ ?"
+   },
+   "tiktok": {},
+   "extrait": "top5 (vlog Vietnam, coiffeur la veille du départ)",
+   "hook": "Coupe de cheveux. Il part demain.",
+   "duree": 32.0,
+   "voix_off": "f57",
+   "youtube_id": "PSh4fBfX0KM"
+  },
+  {
+   "num": 54,
+   "date": "2026-12-29",
+   "file": "clips/2026-12-29/enboucle_054.mp4",
+   "miniature": "clips/2026-12-29/enboucle_054.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "twitch",
+   "effet": "aucun",
+   "script": "Un raccourci, et son live démarre tout seul. / Moralité : on ne s'excuse qu'auprès du chat.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymeedit",
+    "#twitchclips",
+    "#drole"
+   ],
+   "creneau": "10:00",
+   "legende_tiktok": "Un faux geste, et le live d'Anyme démarre tout seul. Qui doit des excuses à qui ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
+   "youtube": {
+    "titre": "Anyme exige des excuses : son live est parti sans lui",
+    "hashtags": [
+     "#anyme023",
+     "#twitchclips",
+     "#drole"
+    ],
+    "description": "Un faux geste, et le live d'Anyme démarre tout seul. Qui doit des excuses à qui ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchclips #drole",
+    "firstComment": "Tu t'excuserais auprès du chat, toi aussi ?"
+   },
+   "tiktok": {},
+   "extrait": "Live lancé par accident (VOD du 15/12)",
+   "hook": "Son live démarre. Sans lui.",
+   "duree": 49.0,
+   "voix_off": "a54,f54",
+   "twitch_vod": 2959722856,
+   "offset": 120,
+   "twitch_clip": "LovelyMildConsolePeanutButterJellyTime-TWblTeDhsTsnc417"
+  },
+  {
+   "num": 56,
+   "date": "2026-12-29",
+   "file": "clips/2026-12-29/enboucle_056.mp4",
+   "miniature": "clips/2026-12-29/enboucle_056.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "youtube",
+   "effet": "aucun",
+   "script": "Moralité : les chevaux ont des prénoms. Eux, la frousse.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymeedit",
+    "#youtubeclips",
+    "#fun"
+   ],
+   "creneau": "12:30",
+   "legende_tiktok": "Anyme et Pidi ont peur des chevaux. Direction le centre équestre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
+   "youtube": {
+    "titre": "Anyme a peur des chevaux… direction le centre équestre",
+    "hashtags": [
+     "#anyme023",
+     "#youtubeclips",
+     "#fun"
+    ],
+    "description": "Anyme et Pidi ont peur des chevaux. Direction le centre équestre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #fun",
+    "firstComment": "Tu serais monté à cheval à sa place ?"
+   },
+   "tiktok": {},
+   "extrait": "top1 (vlog centre équestre, Anyme et Pidi)",
+   "hook": "Peur des chevaux. Ils y vont.",
+   "duree": 34.4,
+   "voix_off": "f56",
+   "youtube_id": "TlmYP8BspZs"
+  },
+  {
+   "num": 55,
+   "date": "2026-12-29",
+   "file": "clips/2026-12-29/enboucle_055.mp4",
+   "miniature": "clips/2026-12-29/enboucle_055.jpg",
+   "format": "raconte",
+   "rubrique": "LE MOMENT",
+   "source": "twitch",
+   "effet": "aucun",
+   "script": "Une boîte de hachis parmentier, une cuillère, et un blocage de longue date. / Moralité : ingrédients, sel, œuf… et regrets.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#twitchlive",
+    "#humour"
+   ],
+   "creneau": "16:30",
+   "legende_tiktok": "Anyme goûte un hachis parmentier en boîte. Le verdict ne tarde pas.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #humour",
+   "youtube": {
+    "titre": "Anyme goûte le hachis en boîte : « un truc de chat »",
+    "hashtags": [
+     "#anyme023",
+     "#twitchlive",
+     "#humour"
+    ],
+    "description": "Anyme goûte un hachis parmentier en boîte. Le verdict ne tarde pas.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchlive #humour",
+    "firstComment": "Hachis en boîte : tu goûterais, toi ?"
+   },
+   "tiktok": {},
+   "extrait": "Hachis parmentier en boîte (VOD du 06/12)",
+   "hook": "Hachis parmentier… ou Whiskas ?",
+   "duree": 44.0,
+   "voix_off": "a55,f55",
+   "twitch_vod": 2951385947,
+   "offset": 7271,
+   "twitch_clip": "DependableCoweringMosquitoMau5-B3xDto_xS_Mlfh3a"
   }
  ]
 }

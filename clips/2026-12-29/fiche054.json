@@ -1,0 +1,158 @@
+{
+ "src": "/tmp/tw/2959722856_0.mp4",
+ "crop_x": 0.4,
+ "track": true,
+ "num": 54,
+ "rubrique": "LE MOMENT",
+ "hook": "Son live démarre. Sans lui.",
+ "title": "ANYME ET LE LIVE FANTÔME",
+ "speech": [
+  [
+   42.76,
+   44.3,
+   "Voilà, t'as lancé un *live*, il y a des gens dans le chat."
+  ],
+  [
+   44.58,
+   44.95,
+   "Ouais !"
+  ],
+  [
+   45.5,
+   48.2,
+   "Mais non, tu vas t'*excuser* aux gens !"
+  ],
+  [
+   48.3,
+   49.2,
+   "C'est pas de ma *faute* !"
+  ],
+  [
+   56.4,
+   58.5,
+   "Excuse-toi à mon *chat*, tout de suite."
+  ],
+  [
+   58.8,
+   60.5,
+   "Il n'y a pas de *live* ce soir, les gars, je suis désolé."
+  ],
+  [
+   61.2,
+   62.3,
+   "Je suis pas là, j'ai un *tournage*."
+  ],
+  [
+   63.3,
+   64.2,
+   "Excuse-toi !"
+  ],
+  [
+   64.4,
+   65.1,
+   "Pardon, pardon."
+  ],
+  [
+   65.3,
+   65.95,
+   "Pardon qui ?"
+  ],
+  [
+   66.4,
+   67.0,
+   "Pardon *Anyme*."
+  ],
+  [
+   67.5,
+   68.0,
+   "Non, pas moi."
+  ],
+  [
+   69.3,
+   69.9,
+   "Pardon Tati."
+  ],
+  [
+   70.6,
+   72.3,
+   "Mais pas ma mère, pardon qui ?"
+  ],
+  [
+   72.4,
+   72.95,
+   "Ton, ton ?"
+  ],
+  [
+   73.1,
+   75.0,
+   "Mais non, le *chat*, bordel !"
+  ],
+  [
+   75.05,
+   75.9,
+   "Pardon, le *chat*."
+  ],
+  [
+   76.3,
+   79.0,
+   "Les gars, il est désolé, il n'y a pas de *live* ce soir."
+  ],
+  [
+   79.9,
+   81.2,
+   "Il m'a dit : il y a des *boutons* dangereux."
+  ],
+  [
+   81.3,
+   83.2,
+   "J'avais un raccourci sur l'ordi."
+  ],
+  [
+   83.6,
+   87.2,
+   "Il appuie dessus et, par *malheur*, ça l'a vraiment lancé."
+  ],
+  [
+   87.7,
+   89.3,
+   "Je suis *désolé*, les gars, je suis désolé."
+  ],
+  [
+   90.0,
+   91.0,
+   "Fausse alerte et tout, je suis *désolé*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    42.6,
+    49.3
+   ]
+  },
+  {
+   "clip": [
+    49.3,
+    52.8
+   ],
+   "vo": "/tmp/vo/a54.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Un raccourci, et son live démarre tout seul."
+  },
+  {
+   "clip": [
+    56.3,
+    79.2
+   ]
+  },
+  {
+   "clip": [
+    79.8,
+    91.3
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f54.wav",
+ "end_vocap": "Moralité : on ne s'excuse qu'auprès du chat."
+}
