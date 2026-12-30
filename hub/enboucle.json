@@ -1,95 +1,107 @@
 {
- "updated": "2026-12-29T07:00:00+01:00",
- "date_label": "Mardi 29 décembre",
- "alerts": [],
- "channel": {
-  "headline": [
-   "EN BOUCLE : 4 clips programmés",
-   "YouTube + TikTok, 29/12 (2 YouTube + 2 Twitch)"
-  ],
-  "summary": "4 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30). Le 5e manque : pas assez de moments où Anyme est bien visible.",
-  "kpis": [
-   {
-    "platform": "TikTok",
-    "label": "Vidéos programmées",
-    "detail": "4 publiques, créneaux auto",
-    "value": null,
-    "unit": "vues",
-    "bar": 0
-   },
-   {
-    "platform": "YouTube",
-    "label": "Shorts programmés",
-    "detail": "4 publiques, créneaux auto",
-    "value": null,
-    "unit": "vues",
-    "bar": 0
-   }
-  ],
-  "followers": {
-   "label": "Abonnés",
-   "value": null,
-   "goal": null
-  },
-  "today": [
-   {
-    "time": "07:30",
-    "platform": "YouTube",
-    "title": "Anyme se fait couper les cheveux la veille de son départ",
-    "status": "programmé"
-   },
-   {
-    "time": "07:30",
-    "platform": "TikTok",
-    "title": "Anyme se fait couper les cheveux la veille de son départ",
-    "status": "programmé"
-   },
-   {
-    "time": "10:00",
-    "platform": "YouTube",
-    "title": "Anyme exige des excuses : son live est parti sans lui",
-    "status": "programmé"
-   },
-   {
-    "time": "10:00",
-    "platform": "TikTok",
-    "title": "Anyme exige des excuses : son live est parti sans lui",
-    "status": "programmé"
-   },
-   {
-    "time": "12:30",
-    "platform": "YouTube",
-    "title": "Anyme a peur des chevaux… direction le centre équestre",
-    "status": "programmé"
-   },
-   {
-    "time": "12:30",
-    "platform": "TikTok",
-    "title": "Anyme a peur des chevaux… direction le centre équestre",
-    "status": "programmé"
-   },
-   {
-    "time": "16:30",
-    "platform": "YouTube",
-    "title": "Anyme goûte le hachis en boîte : « un truc de chat »",
-    "status": "programmé"
-   },
-   {
-    "time": "16:30",
-    "platform": "TikTok",
-    "title": "Anyme goûte le hachis en boîte : « un truc de chat »",
-    "status": "programmé"
-   }
-  ],
-  "upcoming": [
-   {
-    "day": "Ce soir",
-    "text": "Mac : 2 nouvelles vidéos dans sources/todo.txt (lhNyQWKHeps, 5Xw3sGfjUUs)"
-   }
-  ],
-  "notes": [
-   "Beaucoup d'extraits de la Release écartés : Anyme trop petit à l'image, sponsor ou QR code, contenu vulgaire ou doublon d'une scène déjà publiée.",
-   "Clips de 35 à 50 s. 3 YouTube + 2 Twitch (aucun moment Twitch assez net pour faire 2 + 3)."
-  ]
- }
+  "updated": "2026-12-30T06:10:00+01:00",
+  "date_label": "Mercredi 30 décembre",
+  "alerts": [],
+  "channel": {
+    "headline": [
+      "EN BOUCLE : 5 clips programmés",
+      "YouTube + TikTok, 30/12 (3 YouTube + 2 Twitch)"
+    ],
+    "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45), tous publics, mention IA cochée. Le clip des chevaux montre Anyme sur environ 5 images sur 8 (Léa répond à l'écran).",
+    "kpis": [
+      {
+        "platform": "TikTok",
+        "label": "Vidéos programmées",
+        "detail": "5 publiques, créneaux auto",
+        "value": null,
+        "unit": "vues",
+        "bar": 0
+      },
+      {
+        "platform": "YouTube",
+        "label": "Shorts programmés",
+        "detail": "5 publiques, créneaux auto",
+        "value": null,
+        "unit": "vues",
+        "bar": 0
+      }
+    ],
+    "followers": {
+      "label": "Abonnés",
+      "value": null,
+      "goal": null
+    },
+    "today": [
+      {
+        "time": "07:30",
+        "platform": "YouTube",
+        "title": "Anyme veut un tatouage… mais n'a AUCUNE idée",
+        "status": "programmé"
+      },
+      {
+        "time": "07:30",
+        "platform": "TikTok",
+        "title": "Anyme veut un tatouage… mais n'a AUCUNE idée",
+        "status": "programmé"
+      },
+      {
+        "time": "10:00",
+        "platform": "YouTube",
+        "title": "Anyme fait le réveillon en live : « ce soir, radio raclette »",
+        "status": "programmé"
+      },
+      {
+        "time": "10:00",
+        "platform": "TikTok",
+        "title": "Anyme fait le réveillon en live : « ce soir, radio raclette »",
+        "status": "programmé"
+      },
+      {
+        "time": "12:30",
+        "platform": "YouTube",
+        "title": "Anyme dans la piscine de polystyrène : « j'ai envie d'avoir mal »",
+        "status": "programmé"
+      },
+      {
+        "time": "12:30",
+        "platform": "TikTok",
+        "title": "Anyme dans la piscine de polystyrène : « j'ai envie d'avoir mal »",
+        "status": "programmé"
+      },
+      {
+        "time": "16:30",
+        "platform": "YouTube",
+        "title": "Anyme, agent immobilier : 9 m² à Paris pour 2 000 €",
+        "status": "programmé"
+      },
+      {
+        "time": "16:30",
+        "platform": "TikTok",
+        "title": "Anyme, agent immobilier : 9 m² à Paris pour 2 000 €",
+        "status": "programmé"
+      },
+      {
+        "time": "18:45",
+        "platform": "YouTube",
+        "title": "Anyme découvre le business des chevaux… 4 000 € l'animal",
+        "status": "programmé"
+      },
+      {
+        "time": "18:45",
+        "platform": "TikTok",
+        "title": "Anyme découvre le business des chevaux… 4 000 € l'animal",
+        "status": "programmé"
+      }
+    ],
+    "upcoming": [
+      {
+        "day": "Ce soir",
+        "text": "Mac : 2 nouvelles vidéos dans sources/todo.txt (lhNyQWKHeps, 5Xw3sGfjUUs)"
+      }
+    ],
+    "notes": [
+      "Beaucoup d'extraits de la Release écartés : Anyme trop petit à l'image, sponsor ou QR code, contenu vulgaire ou doublon d'une scène déjà publiée.",
+      "Clips de 35 à 50 s. 3 YouTube + 2 Twitch (aucun moment Twitch assez net pour faire 2 + 3)."
+    ]
+  }
 }
