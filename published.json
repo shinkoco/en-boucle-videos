@@ -1,5 +1,5 @@
 {
-  "next_num": 58,
+  "next_num": 63,
   "clips": [
     {
       "num": 1,
@@ -2096,6 +2096,265 @@
       "twitch_vod": 2951385947,
       "offset": 7271,
       "twitch_clip": "DependableCoweringMosquitoMau5-B3xDto_xS_Mlfh3a"
+    },
+    {
+      "num": 58,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_058.mp4",
+      "miniature": "clips/2026-12-30/enboucle_058.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Au Vietnam, Anyme veut se faire tatouer. Problème : il ne sait pas quoi. / Moralité : un QR code vers rien, c'est déjà un projet.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtube",
+        "#drole"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Au Vietnam, Anyme veut un tatouage. Reste à savoir lequel.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #drole",
+      "youtube": {
+        "titre": "Anyme veut un tatouage… mais n'a AUCUNE idée",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#drole"
+        ],
+        "description": "Au Vietnam, Anyme veut un tatouage. Reste à savoir lequel.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #drole",
+        "firstComment": "Toi, tu te ferais tatouer quoi ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vietnam",
+          "anyme tatouage",
+          "tatouage vietnam",
+          "anyme vlog",
+          "best of anyme"
+        ]
+      },
+      "tiktok": {},
+      "extrait": "top1 (vlog Vietnam, salon de tatouage)",
+      "hook": "Un tatouage ? Zéro idée.",
+      "duree": 31.6,
+      "voix_off": "a58,f58",
+      "youtube_id": "PSh4fBfX0KM"
+    },
+    {
+      "num": 59,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_059.mp4",
+      "miniature": "clips/2026-12-30/enboucle_059.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Anyme a noyé sa pièce sous des sacs de billes de polystyrène. / Moralité : les chats sont en sécurité. Lui, moins.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideos",
+        "#drolehumour"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Anyme, des sacs de polystyrène et une envie très étrange d'avoir mal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideos #drolehumour",
+      "youtube": {
+        "titre": "Anyme dans la piscine de polystyrène : « j'ai envie d'avoir mal »",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideos",
+          "#drolehumour"
+        ],
+        "description": "Anyme, des sacs de polystyrène et une envie très étrange d'avoir mal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #drolehumour",
+        "firstComment": "Tu te serais jeté dedans, toi ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "twitch français",
+          "streamer français",
+          "anyme polystyrène",
+          "piscine de polystyrène",
+          "anyme défi",
+          "moment drôle anyme",
+          "best of anyme"
+        ]
+      },
+      "tiktok": {},
+      "extrait": "top1 (live, salle remplie de billes de polystyrène)",
+      "hook": "Il a mal. Il adore ça.",
+      "duree": 50.0,
+      "voix_off": "a59,f59",
+      "youtube_id": "QG5yHauQPkU"
+    },
+    {
+      "num": 60,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_060.mp4",
+      "miniature": "clips/2026-12-30/enboucle_060.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Au centre équestre, Anyme découvre le business des chevaux. / Moralité : adopter coûte moins cher que le pedigree.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubeclips",
+        "#streams"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Au centre équestre, Anyme parle business des chevaux et du prix d'un animal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubeclips #streams",
+      "youtube": {
+        "titre": "Anyme découvre le business des chevaux… 4 000 € l'animal",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#streams"
+        ],
+        "description": "Au centre équestre, Anyme parle business des chevaux et du prix d'un animal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #streams",
+        "firstComment": "4 000 € pour un animal, tu paierais ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "twitch français",
+          "streamer français",
+          "anyme chevaux",
+          "centre équestre",
+          "business des chevaux",
+          "anyme vlog",
+          "best of anyme"
+        ]
+      },
+      "tiktok": {},
+      "extrait": "top2 (vlog centre équestre, business des chevaux)",
+      "hook": "4 000 € l'animal. Normal ?",
+      "duree": 39.1,
+      "voix_off": "a60,f60",
+      "youtube_id": "TlmYP8BspZs"
+    },
+    {
+      "num": 61,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_061.mp4",
+      "miniature": "clips/2026-12-30/enboucle_061.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Le soir du réveillon, Anyme fait la raclette en live, avec sa deuxième famille : son chat. / Moralité : la raclette, c'est lourd. Surtout pour l'estomac.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#twitchstream",
+        "#humours"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Le soir du réveillon, Anyme annonce sa soirée : radio raclette, en live avec son chat.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchstream #humours",
+      "youtube": {
+        "titre": "Anyme fait le réveillon en live : « ce soir, radio raclette »",
+        "hashtags": [
+          "#anyme023",
+          "#twitchstream",
+          "#humours"
+        ],
+        "description": "Le soir du réveillon, Anyme annonce sa soirée : radio raclette, en live avec son chat.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchstream #humours",
+        "firstComment": "Ton réveillon, c'était raclette aussi ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "live anyme",
+          "twitch français",
+          "streamer français",
+          "clips twitch",
+          "anyme réveillon",
+          "radio raclette",
+          "raclette en live"
+        ]
+      },
+      "tiktok": {},
+      "extrait": "Réveillon, radio raclette (VOD du 24/12)",
+      "hook": "Son réveillon, c'est vous.",
+      "duree": 39.9,
+      "voix_off": "a61,f61",
+      "twitch_vod": 2967943559,
+      "offset": 408,
+      "twitch_clip": "DependableReliableCocoaShadyLulu-A4wxy_NLSkghI3ML"
+    },
+    {
+      "num": 62,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_062.mp4",
+      "miniature": "clips/2026-12-30/enboucle_062.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Sur Twitch, Anyme joue l'agent immobilier et fait visiter un logement étudiant. / Moralité : à Paris, neuf mètres carrés valent un château.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#twitchclips",
+        "#fun"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Sur son live, Anyme joue l'agent immobilier et fait visiter un logement de 9 m².\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchclips #fun",
+      "youtube": {
+        "titre": "Anyme, agent immobilier : 9 m² à Paris pour 2 000 €",
+        "hashtags": [
+          "#anyme023",
+          "#twitchclips",
+          "#fun"
+        ],
+        "description": "Sur son live, Anyme joue l'agent immobilier et fait visiter un logement de 9 m².\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchclips #fun",
+        "firstComment": "Tu le prendrais, ce 9 m² ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "live anyme",
+          "twitch français",
+          "streamer français",
+          "clips twitch",
+          "anyme agent immobilier",
+          "logement étudiant",
+          "9 m2 Paris"
+        ]
+      },
+      "tiktok": {},
+      "extrait": "Agent immobilier 9 m² (VOD du 28/12)",
+      "hook": "9 m² à Paris. 2000 €.",
+      "duree": 42.9,
+      "voix_off": "a62,f62",
+      "twitch_vod": 2966140973,
+      "offset": 10283,
+      "twitch_clip": "AmazingChillyPeppermintBigBrother-BjBq-CQT18dLzt1e"
     }
   ]
 }

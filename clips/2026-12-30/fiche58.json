@@ -1,0 +1,93 @@
+{
+ "src": "/tmp/src2/PSh4fBfX0KM_top1.mp4",
+ "crop_x": 0.5,
+ "cut_bottom": 0.1,
+ "track": true,
+ "num": 58,
+ "rubrique": "LE MOMENT",
+ "hook": "Un tatouage ? Zéro idée.",
+ "title": "ANYME ET LE TATOUAGE SANS IDÉE",
+ "speech": [
+  [
+   23.3,
+   24.0,
+   "Faire un *QR code*."
+  ],
+  [
+   25.1,
+   28.7,
+   "Mais il met des QR codes qui amènent vers *rien* du tout."
+  ],
+  [
+   29.0,
+   30.8,
+   "Plus ça, je vais devoir expliquer ce que je veux."
+  ],
+  [
+   43.7,
+   44.0,
+   "Euh…"
+  ],
+  [
+   44.1,
+   46.6,
+   "Je ne sais *pas*."
+  ],
+  [
+   48.3,
+   49.4,
+   "Peut-être, euh…"
+  ],
+  [
+   50.1,
+   51.6,
+   "Vous savez, ici…"
+  ],
+  [
+   52.0,
+   53.4,
+   "Vous voulez faire le *tatouage* ?"
+  ],
+  [
+   53.6,
+   54.1,
+   "Oui."
+  ],
+  [
+   54.5,
+   55.5,
+   "Tu penses quoi, toi ?"
+  ],
+  [
+   55.9,
+   56.9,
+   "Bonjour, *monsieur*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    17.9,
+    23.2
+   ],
+   "vo": "/tmp/vo/a58.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Au Vietnam, Anyme veut se faire tatouer. Problème : il ne sait pas quoi."
+  },
+  {
+   "clip": [
+    23.2,
+    31.0
+   ]
+  },
+  {
+   "clip": [
+    43.5,
+    57.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f58.wav",
+ "end_vocap": "Moralité : un QR code vers rien, c'est déjà un projet."
+}

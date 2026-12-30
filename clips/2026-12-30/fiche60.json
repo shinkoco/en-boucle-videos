@@ -1,0 +1,99 @@
+{
+ "src": "/tmp/src2/TlmYP8BspZs_top2.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 60,
+ "rubrique": "LE MOMENT",
+ "hook": "4 000 € l'animal. Normal ?",
+ "title": "ANYME ET LE BUSINESS DES CHEVAUX",
+ "speech": [
+  [
+   10.0,
+   12.0,
+   "Apparemment, il y a un *business* sur les chevaux."
+  ],
+  [
+   12.2,
+   16.2,
+   "Des chevaux qui se revendent aux enchères, pour des centaines de milliers."
+  ],
+  [
+   16.8,
+   18.3,
+   "Ils les font s'accoupler et tout…"
+  ],
+  [
+   20.2,
+   21.2,
+   "Pur-sang arabe, là."
+  ],
+  [
+   21.3,
+   25.0,
+   "Ils les font s'accoupler avec d'autres et ils le revendent hyper *cher*."
+  ],
+  [
+   25.3,
+   26.5,
+   "C'est un business de *fou*, apparemment."
+  ],
+  [
+   39.0,
+   40.9,
+   "Ah mais c'est marrant de payer hyper *cher* un animal."
+  ],
+  [
+   41.4,
+   42.4,
+   "Genre en mode 4 000 euros."
+  ],
+  [
+   42.9,
+   45.9,
+   "N'hésitez pas à aller vous renseigner auprès de la *SPA*."
+  ],
+  [
+   46.6,
+   47.6,
+   "Adopter là-bas, c'est très bien."
+  ],
+  [
+   48.0,
+   48.4,
+   "Adoptez-les !"
+  ],
+  [
+   48.6,
+   51.4,
+   "Vous les adoptez, on a hâte de payer… et de les faire s'accoupler."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    5.0,
+    10.2
+   ],
+   "vo": "/tmp/vo/a60.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Au centre équestre, Anyme découvre le business des chevaux."
+  },
+  {
+   "clip": [
+    10.2,
+    26.8
+   ],
+   "crop_x": 0.42,
+   "track": false
+  },
+  {
+   "clip": [
+    38.9,
+    51.7
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f60.wav",
+ "end_vocap": "Moralité : adopter coûte moins cher que le pedigree."
+}

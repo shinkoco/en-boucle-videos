@@ -1,0 +1,66 @@
+{
+ "src": "/tmp/tw/2967943559_408.mp4",
+ "crop_x": 0.4,
+ "track": true,
+ "num": 61,
+ "rubrique": "LE MOMENT",
+ "hook": "Son réveillon, c'est vous.",
+ "title": "ANYME FAIT LE RÉVEILLON EN LIVE",
+ "speech": [
+  [
+   47.8,
+   50.4,
+   "Les gars, ce soir on *raclette* tous ensemble, ça va être lourd !"
+  ],
+  [
+   50.5,
+   54.9,
+   "On va être en mode *radio raclette*, je vous explique le bail."
+  ],
+  [
+   55.6,
+   60.3,
+   "Ce soir, radio raclette. Attendez, je vais enlever ça… c'est *casse-gueule*."
+  ],
+  [
+   60.4,
+   63.8,
+   "Ah, il s'écroule ! C'est casse-gueule, un peu."
+  ],
+  [
+   64.4,
+   67.6,
+   "Ce soir, radio raclette, ça va être *énorme* !"
+  ],
+  [
+   68.1,
+   73.4,
+   "Il y a des gens que je vais prendre, et si vous avez des anecdotes, des trucs cool, des trucs marrants…"
+  ],
+  [
+   73.8,
+   75.9,
+   "Mais des vrais trucs intéressants, marrants, voilà."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    41.3,
+    47.5
+   ],
+   "vo": "/tmp/vo/a61.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Le soir du réveillon, Anyme fait la raclette en live, avec sa deuxième famille : son chat."
+  },
+  {
+   "clip": [
+    47.6,
+    76.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f61.wav",
+ "end_vocap": "Moralité : la raclette, c'est lourd. Surtout pour l'estomac."
+}

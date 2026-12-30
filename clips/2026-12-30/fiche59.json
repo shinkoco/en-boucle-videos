@@ -1,0 +1,116 @@
+{
+ "src": "/tmp/src/QG5yHauQPkU_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 59,
+ "rubrique": "LE MOMENT",
+ "hook": "Il a mal. Il adore ça.",
+ "title": "ANYME ET LA PISCINE DE POLYSTYRÈNE",
+ "speech": [
+  [
+   15.0,
+   17.2,
+   "Donne-moi du *sucre* !"
+  ],
+  [
+   17.3,
+   18.0,
+   "Merde !"
+  ],
+  [
+   18.0,
+   19.3,
+   "Je veux du sucre !"
+  ],
+  [
+   19.3,
+   20.9,
+   "Je ne veux pas que ça me fasse du bien !"
+  ],
+  [
+   21.0,
+   21.5,
+   "J'ai mal !"
+  ],
+  [
+   21.6,
+   23.6,
+   "J'ai envie d'avoir *mal*, j'aime ça !"
+  ],
+  [
+   27.4,
+   31.1,
+   "Eh les gars, il y en a de ouf, je vous jure, mais c'est trop bien."
+  ],
+  [
+   31.2,
+   33.3,
+   "Et j'ai envie de mettre un de ses coups de pieds dedans."
+  ],
+  [
+   33.4,
+   35.9,
+   "Attends, ça fait 3 sacs là ?"
+  ],
+  [
+   36.9,
+   38.0,
+   "Mais imagine les sacs."
+  ],
+  [
+   39.2,
+   41.1,
+   "Imaginez, il y en a que 3 là."
+  ],
+  [
+   41.7,
+   44.7,
+   "Je ne vais pas mettre les sacs, les gars, on va *mourir*."
+  ],
+  [
+   44.8,
+   46.3,
+   "C'est du *polystyrène*…"
+  ],
+  [
+   47.9,
+   49.8,
+   "Et recyclé d'ailleurs, un truc naturel."
+  ],
+  [
+   50.3,
+   53.0,
+   "Je l'ai pris exprès, évidemment, je ne suis pas *fou*."
+  ],
+  [
+   53.2,
+   55.0,
+   "Et mes *chats* ne sont pas là, évidemment."
+  ],
+  [
+   55.1,
+   57.2,
+   "Waouh… ouais, elle est *dingue* !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    9.3,
+    23.8
+   ],
+   "vo": "/tmp/vo/a59.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Anyme a noyé sa pièce sous des sacs de billes de polystyrène."
+  },
+  {
+   "clip": [
+    27.3,
+    57.35
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f59.wav",
+ "end_vocap": "Moralité : les chats sont en sécurité. Lui, moins."
+}
