@@ -203,3 +203,12 @@ Twitch (aucun passage par le Mac) :
 4. Mêmes règles de montage : 30-58 s, scène entière jusqu'à la chute, jamais de coupe en pleine phrase.
 5. published.json : "source": "twitch", "twitch_vod", "offset", "twitch_clip" (slug). Jamais deux fois le même moment (même VOD à ± 60 s).
 S'il n'y a pas assez de bons moments Twitch, compléter avec YouTube (et inversement) : 5 clips toujours.
+
+## PLUS DE MATIÈRE : LES LIVES TWITCH EN PRIORITÉ (Mathieu, 31/12 10:27 — FAIT FOI)
+Constat : les grosses chaînes de clips postent des dizaines de vidéos par jour parce qu'elles puisent dans les LIVES (Anyme : ~10 lives de 5 à 8 h en décembre = 50+ h de matière). Nous ne regardions que ses vidéos YouTube (rares) et les 5 clips Twitch les plus vus.
+1. REPÉRAGE VIRAL : python3 tools/twitch_anyme.py clips LAST_WEEK ET clips LAST_MONTH (jusqu'à 50 clips chacun) + python3 tools/twitch_anyme.py vods 10. Regroupe les clips par VOD et par moment (offsets à ± 90 s) : un moment clippé par PLUSIEURS viewers = moment viral, priorité n°1 ; puis les clips aux vues les plus hautes. Examine au moins 15 moments Twitch différents avant de conclure qu'il n'y en a pas.
+2. SCÈNE ENTIÈRE : passage de VOD autour du moment (règle MOITIÉ YOUTUBE / MOITIÉ TWITCH).
+3. RÈGLE N°1 ASSOUPLIE POUR TWITCH (Mathieu, 31/12) : un passage de jeu est accepté SI la webcam d'Anyme peut être recadrée en plein écran 9:16 et reste nette (source ≥ 1080p, webcam ≥ environ 1/4 de la largeur de l'image), avec sa vraie réaction ; on montre sa tête, le jeu peut apparaître en petit ou pas du tout. Webcam minuscule ou floue après zoom : toujours non. Écran de chat, sponsor, nudité, vulgarité lourde : toujours non.
+4. Twitch peut fournir PLUS de la moitié des clips si YouTube manque (et inversement) : 5 clips visés.
+5. 4 CLIPS ACCEPTÉS les jours de vraie pénurie (Mathieu, 31/12) : mieux vaut 4 bons clips qu'un 5e moyen, à condition d'avoir réellement examiné au moins 15 moments Twitch + toute la Release. Le récap dit combien de moments ont été examinés et pourquoi le 5e manque.
+6. Sources YouTube du Mac : la tâche ajoute jusqu'à 8 lignes par jour dans sources/todo.txt (au lieu de 4).
