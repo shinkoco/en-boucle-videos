@@ -2399,7 +2399,16 @@
         "#youtubevideo",
         "#fun"
       ],
-      "creneau": "10:00"
+      "creneau": "10:00",
+      "tiktok": {
+        "zernio_post": "6b35e4cfc6d6b140f640d65a",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4d1c6d6b140f640d65f",
+        "statut": "scheduled"
+      }
     },
     {
       "num": 65,
@@ -2429,7 +2438,16 @@
         "#youtubeclips",
         "#streams"
       ],
-      "creneau": "12:30"
+      "creneau": "12:30",
+      "tiktok": {
+        "zernio_post": "6b35e4d1f2a9b4eb37ccc0d2",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4d39d1a19a2924ba7ea",
+        "statut": "scheduled"
+      }
     },
     {
       "num": 67,
@@ -2459,7 +2477,16 @@
         "#youtubevideos",
         "#drolehumour"
       ],
-      "creneau": "16:30"
+      "creneau": "16:30",
+      "tiktok": {
+        "zernio_post": "6b35e4d39d1a19a2924ba7f6",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4d5c6d6b140f640d679",
+        "statut": "scheduled"
+      }
     },
     {
       "num": 68,
@@ -2490,7 +2517,16 @@
         "#twitchstream",
         "#drolehumour"
       ],
-      "creneau": "07:30"
+      "creneau": "07:30",
+      "tiktok": {
+        "zernio_post": "6b35e4ccaf238bbe3a30b707",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4ceaf238bbe3a30b70e",
+        "statut": "scheduled"
+      }
     }
   ]
 }
