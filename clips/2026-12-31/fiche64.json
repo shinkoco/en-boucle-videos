@@ -1,0 +1,98 @@
+{
+ "src": "/tmp/yt/5X_top5.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 64,
+ "rubrique": "LE MOMENT",
+ "hook": "Faux muscles. Vrai ring.",
+ "title": "ANYME DÉCOUVRE LE CATCH",
+ "speech": [
+  [
+   8.8,
+   9.8,
+   "On lève le *masque*."
+  ],
+  [
+   10.0,
+   12.0,
+   "Il y a trop le démon, frère."
+  ],
+  [
+   12.2,
+   13.1,
+   "Arrête !"
+  ],
+  [
+   15.4,
+   16.5,
+   "On a le *droit*."
+  ],
+  [
+   18.3,
+   19.8,
+   "C'est le *sport*. C'est le sport."
+  ],
+  [
+   21.6,
+   22.7,
+   "C'est bien *fake*."
+  ],
+  [
+   23.0,
+   24.0,
+   "Tiens-moi bien."
+  ],
+  [
+   25.2,
+   26.8,
+   "Avant qu'on meurt. C'est *fake*."
+  ],
+  [
+   28.8,
+   29.4,
+   "Vas-y."
+  ],
+  [
+   29.8,
+   31.9,
+   "C'est si moi… les fesses ?"
+  ],
+  [
+   33.0,
+   34.4,
+   "Vas-y. C'est ça."
+  ],
+  [
+   34.6,
+   36.1,
+   "C'est l'*énergie* !"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    8.8,
+    13.1
+   ]
+  },
+  {
+   "clip": [
+    13.1,
+    15.4
+   ],
+   "speed": 0.5,
+   "vo": "/tmp/vo/a3.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Anyme découvre le catch, avec un faux torse et des cheveux roses."
+  },
+  {
+   "clip": [
+    15.4,
+    36.5
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f3.wav",
+ "end_vocap": "Moralité : torse en mousse, énergie de champion."
+}

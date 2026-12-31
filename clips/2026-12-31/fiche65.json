@@ -1,0 +1,96 @@
+{
+ "src": "/tmp/yt/71_4.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 65,
+ "rubrique": "LE MOMENT",
+ "hook": "Il n'a jamais eu de clim.",
+ "title": "ANYME ET SA PREMIÈRE CLIM : « C'EST KAIZEN ICI »",
+ "speech": [
+  [
+   14.3,
+   14.6,
+   "Bon, *bah*."
+  ],
+  [
+   17.5,
+   19.3,
+   "J'ai chaud parce que j'ai mis la *clim*, je viens de réaliser."
+  ],
+  [
+   21.2,
+   23.4,
+   "Faut mettre à combien ? Ah, mais vous me voyez pas ?"
+  ],
+  [
+   24.3,
+   25.4,
+   "Non mais faut mettre à combien ?"
+  ],
+  [
+   25.7,
+   26.7,
+   "J'ai jamais eu de *clim* de ma vie."
+  ],
+  [
+   26.8,
+   28.1,
+   "17… bah oui, d'accord."
+  ],
+  [
+   28.2,
+   29.9,
+   "On est célébrés, c'est tout quoi."
+  ],
+  [
+   31.0,
+   31.8,
+   "17, d'accord."
+  ],
+  [
+   32.0,
+   32.7,
+   "C'est *kaizen* ici."
+  ],
+  [
+   33.0,
+   35.0,
+   "Si on peut être un minimum intelligent…"
+  ],
+  [
+   35.4,
+   36.6,
+   "S'il vous plaît, on fait tous un *effort*."
+  ],
+  [
+   37.1,
+   39.3,
+   "Ça fait chaud. Moi, je trouve ça cool. Juste les *lettres* derrière."
+  ],
+  [
+   39.5,
+   41.5,
+   "Faut que j'achète la *télécommande*, j'ai pas acheté, je suis con."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    8.0,
+    14.3
+   ],
+   "vo": "/tmp/vo/a6.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Nouvel appartement pour Anyme. Et première découverte : la clim."
+  },
+  {
+   "clip": [
+    14.3,
+    41.7
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f6.wav",
+ "end_vocap": "Moralité : kaizen d'abord, télécommande ensuite."
+}

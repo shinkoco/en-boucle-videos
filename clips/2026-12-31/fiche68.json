@@ -1,0 +1,154 @@
+{
+ "src": "/tmp/tw/2956942245_1808.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 68,
+ "rubrique": "LE MOMENT",
+ "hook": "Il a promis un poker face.",
+ "title": "ANYME ET LE PREMIER MANÈGE",
+ "speech": [
+  [
+   10.7,
+   11.2,
+   "Bon les gars, c'est *parti*."
+  ],
+  [
+   11.6,
+   11.9,
+   "First *attraction*."
+  ],
+  [
+   12.7,
+   13.2,
+   "Oh my *god*."
+  ],
+  [
+   16.0,
+   17.1,
+   "Je pense que ça va *aller*."
+  ],
+  [
+   17.3,
+   18.2,
+   "Ouais, ça va aller, ça va aller."
+  ],
+  [
+   18.7,
+   19.9,
+   "Si c'est que ça, ça va."
+  ],
+  [
+   20.1,
+   20.5,
+   "*Tranquille*."
+  ],
+  [
+   41.1,
+   42.2,
+   "Je pense que c'est pour les *petits*."
+  ],
+  [
+   44.1,
+   45.2,
+   "Non, ça va, je pense que c'est *chill*."
+  ],
+  [
+   45.6,
+   46.0,
+   "Ça va aller."
+  ],
+  [
+   46.4,
+   48.6,
+   "En fait, on dirait que c'est chill… et c'est pas *chill*."
+  ],
+  [
+   49.2,
+   49.9,
+   "Non, c'est pas mal."
+  ],
+  [
+   56.2,
+   58.4,
+   "Mais t'es trop *stressé*, je te jure, ça va aller."
+  ],
+  [
+   58.5,
+   58.7,
+   "Je suis pas stressé."
+  ],
+  [
+   59.7,
+   60.0,
+   "C'est pas mal."
+  ],
+  [
+   60.0,
+   60.8,
+   "Mais en fait, ça *démarre*."
+  ],
+  [
+   62.9,
+   63.5,
+   "Genre, là, on sait pas."
+  ],
+  [
+   64.6,
+   67.8,
+   "Attends, j'étais pas *prête*."
+  ],
+  [
+   68.0,
+   68.5,
+   "Ah mais ça va *vite*."
+  ],
+  [
+   69.0,
+   69.6,
+   "Attends, j'étais pas prête."
+  ],
+  [
+   72.0,
+   72.6,
+   "Ça va vite, *frère*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    10.6,
+    20.5
+   ]
+  },
+  {
+   "clip": [
+    20.5,
+    26.0
+   ],
+   "vo": "/tmp/vo/a7.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Il avait promis un poker face sur chaque manège. Première attraction."
+  },
+  {
+   "clip": [
+    41.0,
+    50.2
+   ]
+  },
+  {
+   "clip": [
+    56.0,
+    61.0
+   ]
+  },
+  {
+   "clip": [
+    62.8,
+    72.9
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f7.wav",
+ "end_vocap": "Moralité : poker face, c'est jusqu'au démarrage."
+}

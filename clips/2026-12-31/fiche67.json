@@ -1,0 +1,67 @@
+{
+ "src": "/tmp/yt/QG2.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 67,
+ "rubrique": "LE MOMENT",
+ "hook": "10 sacs. Puis le souffleur.",
+ "title": "ANYME : LE SALON REMPLI DE POLYSTYRÈNE",
+ "speech": [
+  [
+   12.2,
+   13.8,
+   "Non, c'est énorme, c'est une idée de malade."
+  ],
+  [
+   14.0,
+   15.6,
+   "On vide quelques sacs, on envoie le *souffleur* direct."
+  ],
+  [
+   15.8,
+   17.0,
+   "On ouvre quelques sacs encore."
+  ],
+  [
+   17.0,
+   19.0,
+   "On a combien de sacs, les gars ? Y'en a qui ont compté ?"
+  ],
+  [
+   19.1,
+   20.1,
+   "Je sais pas combien de sacs ça fait là."
+  ],
+  [
+   21.8,
+   24.1,
+   "Ça fait *dix* sacs là. Incroyable… dix sacs."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    7.0,
+    12.2
+   ],
+   "vo": "/tmp/vo/a5.wav",
+   "vo_at": 0.1,
+   "duck": 0.15,
+   "vocap": "Dix sacs de polystyrène dans le salon. Et Anyme veut sortir le souffleur."
+  },
+  {
+   "clip": [
+    12.2,
+    24.7
+   ]
+  },
+  {
+   "clip": [
+    46.0,
+    62.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f5.wav",
+ "end_vocap": "Moralité : chez lui, il neige en intérieur."
+}

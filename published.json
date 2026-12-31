@@ -1,5 +1,5 @@
 {
-  "next_num": 63,
+  "next_num": 69,
   "clips": [
     {
       "num": 1,
@@ -2370,6 +2370,127 @@
       "twitch_vod": 2966140973,
       "offset": 10283,
       "twitch_clip": "AmazingChillyPeppermintBigBrother-BjBq-CQT18dLzt1e"
+    },
+    {
+      "num": 64,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_064.mp4",
+      "miniature": "clips/2026-12-31/enboucle_064.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "5Xw3sGfjUUs",
+      "extrait": "top5 (catch, Anyme aux cheveux roses)",
+      "duree": 34.92,
+      "effet": "aucun",
+      "hook": "Faux muscles. Vrai ring.",
+      "titre": "Anyme au catch : faux muscles, vrai ring",
+      "voix_off": "Anyme découvre le catch, avec un faux torse et des cheveux roses.",
+      "moralite": "Moralité : torse en mousse, énergie de champion.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideo",
+        "#fun"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubevideo",
+        "#fun"
+      ],
+      "creneau": "10:00"
+    },
+    {
+      "num": 65,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_065.mp4",
+      "miniature": "clips/2026-12-31/enboucle_065.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "71egLhEpC2k",
+      "extrait": "top4 (live, première clim, kaizen)",
+      "duree": 38.57,
+      "effet": "aucun",
+      "hook": "Il n'a jamais eu de clim.",
+      "titre": "Anyme et sa première clim : « c'est kaizen ici »",
+      "voix_off": "Nouvel appartement pour Anyme. Et première découverte : la clim.",
+      "moralite": "Moralité : kaizen d'abord, télécommande ensuite.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubeclips",
+        "#streams"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubeclips",
+        "#streams"
+      ],
+      "creneau": "12:30"
+    },
+    {
+      "num": 67,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_067.mp4",
+      "miniature": "clips/2026-12-31/enboucle_067.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "QG5yHauQPkU",
+      "extrait": "top2 (live, polystyrène, le souffleur)",
+      "duree": 37.74,
+      "effet": "aucun",
+      "hook": "10 sacs. Puis le souffleur.",
+      "titre": "Anyme : dix sacs de polystyrène… puis le souffleur",
+      "voix_off": "Dix sacs de polystyrène dans le salon. Et Anyme veut sortir le souffleur.",
+      "moralite": "Moralité : chez lui, il neige en intérieur.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideos",
+        "#drolehumour"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubevideos",
+        "#drolehumour"
+      ],
+      "creneau": "16:30"
+    },
+    {
+      "num": 68,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_068.mp4",
+      "miniature": "clips/2026-12-31/enboucle_068.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "twitch",
+      "twitch_vod": "2956942245",
+      "offset": 1808,
+      "twitch_clip": "TameCrispyPepperTheTarFu-tFUwZfO5pimTr5Go",
+      "duree": 44.84,
+      "effet": "aucun",
+      "hook": "Il a promis un poker face.",
+      "titre": "Anyme jure un poker face… sur son premier manège",
+      "voix_off": "Il avait promis un poker face sur chaque manège. Première attraction.",
+      "moralite": "Moralité : poker face, c'est jusqu'au démarrage.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#twitchstream",
+        "#drolehumour"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#twitchstream",
+        "#drolehumour"
+      ],
+      "creneau": "07:30"
     }
   ]
 }
