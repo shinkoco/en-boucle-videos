@@ -1,0 +1,135 @@
+{
+ "src": "/tmp/yt/TlmYP8BspZs_top5.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 73,
+ "rubrique": "LE MOMENT",
+ "hook": "Jamais monté. Déjà étalon.",
+ "title": "ANYME ET LE CHEVAL",
+ "speech": [
+  [
+   28.56,
+   30.1,
+   "Bon les gars, j'étais déjà allé à la *ferme* et tout,"
+  ],
+  [
+   30.18,
+   32.6,
+   "mais j'ai jamais monté sur un *cheval*, tout ça."
+  ],
+  [
+   32.74,
+   34.4,
+   "Parce que moi, je suis déjà un *étalon*."
+  ],
+  [
+   35.06,
+   37.0,
+   "Tu crois que tu as aussi bien monté que… Ah bah non, c'est une *meuf*."
+  ],
+  [
+   39.5,
+   40.6,
+   "Des chevaux un peu *ghetto*, tu penses ?"
+  ],
+  [
+   40.64,
+   44.9,
+   "Ouais, genre en mode des chevaux un peu ongles, *manucures*, tout ça, qui vont à la chicha et tout."
+  ],
+  [
+   45.66,
+   46.4,
+   "Je ne sais pas."
+  ],
+  [
+   47.3,
+   50.6,
+   "Ça, dans Ark Survival, quand les dinosaures font ça, en général, tu te fais *taper* il n'y a pas longtemps après."
+  ],
+  [
+   55.26,
+   56.1,
+   "Je crois que je ne te *kiffe* pas trop."
+  ],
+  [
+   56.18,
+   58.0,
+   "Imagine, on se fait taper par un *cheval*."
+  ],
+  [
+   58.56,
+   59.3,
+   "J'ai *peur*."
+  ],
+  [
+   59.38,
+   60.05,
+   "T'as peur, toi ?"
+  ],
+  [
+   60.18,
+   60.8,
+   "Un peu, *ouais*."
+  ],
+  [
+   76.58,
+   77.3,
+   "Bah, c'est *qui* ?"
+  ],
+  [
+   77.38,
+   79.0,
+   "Elle te fait déjà la *gueule*."
+  ],
+  [
+   79.18,
+   80.5,
+   "Ah, je pensais qu'elle me faisait la *tête*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    28.4,
+    34.26
+   ],
+   "vo": "/tmp/vo/a7.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Centre équestre. Anyme n'a jamais monté à cheval. Ça ne l'empêche pas de se vanter."
+  },
+  {
+   "clip": [
+    34.26,
+    37.05
+   ]
+  },
+  {
+   "clip": [
+    39.45,
+    45.0
+   ]
+  },
+  {
+   "clip": [
+    45.6,
+    50.9
+   ]
+  },
+  {
+   "clip": [
+    55.1,
+    60.8
+   ]
+  },
+  {
+   "clip": [
+    76.4,
+    80.5
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f7.wav",
+ "end_vocap": "Moralité : grand étalon, jusqu'à ce que le cheval bouge."
+}

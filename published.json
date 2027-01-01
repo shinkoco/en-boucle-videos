@@ -1,5 +1,5 @@
 {
- "next_num": 73,
+ "next_num": 74,
  "clips": [
   {
    "num": 1,
@@ -2685,6 +2685,36 @@
     "zernio_post": "6b3731a3cdefdbf55d54612b",
     "statut": "scheduled"
    }
+  },
+  {
+   "num": 73,
+   "date": "2027-01-01",
+   "file": "clips/2027-01-01/enboucle_073.mp4",
+   "miniature": "clips/2027-01-01/enboucle_073.jpg",
+   "rubrique": "LE MOMENT",
+   "format": "raconte",
+   "source": "youtube",
+   "youtube_id": "TlmYP8BspZs",
+   "extrait": "top5 (centre équestre, Anyme et le cheval)",
+   "duree": 34.84,
+   "effet": "aucun",
+   "hook": "Jamais monté. Déjà étalon.",
+   "titre": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
+   "voix_off": "Centre équestre. Anyme n'a jamais monté à cheval. Ça ne l'empêche pas de se vanter.",
+   "moralite": "Moralité : grand étalon, jusqu'à ce que le cheval bouge.",
+   "hashtags": [
+    "#anyme023",
+    "#anyme",
+    "#anymesvideos",
+    "#youtubevideo",
+    "#drolehumour"
+   ],
+   "hashtags_youtube": [
+    "#anyme023",
+    "#youtubevideo",
+    "#drolehumour"
+   ],
+   "creneau": "18:45"
   }
  ]
 }
