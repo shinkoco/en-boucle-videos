@@ -1,0 +1,133 @@
+{
+ "src": "/tmp/yt/0ez3Jxq6cCc_top4.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 72,
+ "rubrique": "LE MOMENT",
+ "hook": "Bloqué 1 h. À cause de lui.",
+ "title": "ANYME, LA POUDREUSE ET LA PIZZA",
+ "speech": [
+  [
+   5.3,
+   6.5,
+   "Bon les mecs, on vient de *rentrer*"
+  ],
+  [
+   6.55,
+   8.8,
+   "d'une matinée, voire même un peu plus, de *ski*."
+  ],
+  [
+   8.88,
+   9.75,
+   "On est *chaos*."
+  ],
+  [
+   9.8,
+   11.9,
+   "On a fini dans la *poudreuse*, des trucs de fou."
+  ],
+  [
+   12.02,
+   14.25,
+   "Donc là, on va manger une pizza parce que sinon on va *mourir*."
+  ],
+  [
+   16.58,
+   18.6,
+   "Ça c'est pour être resté *bloqué*"
+  ],
+  [
+   18.6,
+   20.5,
+   "au moins une heure dans la *poudreuse*."
+  ],
+  [
+   20.64,
+   21.5,
+   "À cause de *lui* !"
+  ],
+  [
+   21.54,
+   23.4,
+   "Hein ? C'est pas *moi*, ouais."
+  ],
+  [
+   23.66,
+   24.55,
+   "C'est ton *bébé*."
+  ],
+  [
+   24.6,
+   26.6,
+   "C'est lui, il s'*enfonce* tout seul."
+  ],
+  [
+   26.68,
+   27.9,
+   "Une heure on l'*attend*,"
+  ],
+  [
+   78.38,
+   80.4,
+   "Bah moi les gars, je trouve que j'ai bien *géré* le ski, ça."
+  ],
+  [
+   80.62,
+   82.3,
+   "Je pense que, *honnêtement*, premier degré, je pense que…"
+  ],
+  [
+   82.36,
+   84.7,
+   "Moi juste, je pense que je suis *meilleur* qu'Anyme."
+  ],
+  [
+   84.78,
+   85.6,
+   "C'est *tout*."
+  ],
+  [
+   85.96,
+   88.0,
+   "Non, j'étais en place, j'étais en place, *tranquille*."
+  ],
+  [
+   88.22,
+   90.0,
+   "Sauf comme tu m'as fait du *hors-piste*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    5.2,
+    9.62
+   ],
+   "vo": "/tmp/vo/a4.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Retour du ski, pause pizza. Et déjà, le procès de la poudreuse."
+  },
+  {
+   "clip": [
+    9.62,
+    14.3
+   ]
+  },
+  {
+   "clip": [
+    16.5,
+    27.95
+   ]
+  },
+  {
+   "clip": [
+    78.3,
+    90.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f4.wav",
+ "end_vocap": "Moralité : en montagne, tout le monde skie mieux que les autres."
+}

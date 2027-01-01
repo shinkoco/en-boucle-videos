@@ -1,0 +1,134 @@
+{
+ "src": "/tmp/tw/2967943559_21883.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 69,
+ "rubrique": "LE MOMENT",
+ "hook": "Année magnifique. Pas encore fier.",
+ "title": "ANYME DIT ADIEU À 2026",
+ "speech": [
+  [
+   0.46,
+   3.4,
+   "C'était *Anyme* 2026,"
+  ],
+  [
+   4.1,
+   6.0,
+   "je fais des gros *bisous*,"
+  ],
+  [
+   6.64,
+   9.3,
+   "merci pour tout, merci pour cette *année*,"
+  ],
+  [
+   9.46,
+   11.4,
+   "merci *Twitch*, merci TikTok,"
+  ],
+  [
+   11.44,
+   13.2,
+   "merci Insta, merci *YouTube*,"
+  ],
+  [
+   13.28,
+   15.8,
+   "et on se *retrouve* en 2027"
+  ],
+  [
+   16.98,
+   20.0,
+   "pour l'année de mes *24 ans*,"
+  ],
+  [
+   20.42,
+   22.8,
+   "l'année du *renouveau*, les mecs."
+  ],
+  [
+   23.02,
+   25.3,
+   "*Bisous* tout le monde, tchao tchao,"
+  ],
+  [
+   25.58,
+   27.4,
+   "je vous *aime*, je vous aime,"
+  ],
+  [
+   27.46,
+   29.0,
+   "vous êtes ma *deuxième famille*,"
+  ],
+  [
+   29.08,
+   30.5,
+   "je vous aime, *bisous* les mecs,"
+  ],
+  [
+   30.56,
+   33.4,
+   "cœur sur vous, à *bientôt*."
+  ],
+  [
+   41.78,
+   46.0,
+   "C'est une *magnifique* année, je suis très content,"
+  ],
+  [
+   47.62,
+   50.7,
+   "mais je suis pas encore *fier*, donc on a tout à faire."
+  ],
+  [
+   53.68,
+   56.0,
+   "2027, it's the *next step*."
+  ],
+  [
+   61.18,
+   63.9,
+   "Merci les mecs, je vous *aime*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    0.3,
+    5.36
+   ],
+   "vo": "/tmp/vo/a1.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Dernier live de l'année. Anyme dit merci à tout le monde."
+  },
+  {
+   "clip": [
+    5.36,
+    33.4
+   ]
+  },
+  {
+   "clip": [
+    41.5,
+    50.7
+   ]
+  },
+  {
+   "clip": [
+    53.4,
+    56.0
+   ]
+  },
+  {
+   "clip": [
+    61.0,
+    64.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f1.wav",
+ "end_vocap": "Moralité : content de 2026. Pas encore fier."
+}

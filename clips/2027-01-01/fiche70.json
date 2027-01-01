@@ -1,0 +1,131 @@
+{
+ "src": "/tmp/yt/71egLhEpC2k_top6.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 70,
+ "rubrique": "LE MOMENT",
+ "hook": "Un million d'heures de live ?",
+ "title": "ANYME FAIT LE CALCUL",
+ "speech": [
+  [
+   35.32,
+   36.5,
+   "Ah non, non, pas un million de *gigas*,"
+  ],
+  [
+   36.6,
+   38.7,
+   "le maximum, c'est *100 heures*,"
+  ],
+  [
+   38.84,
+   40.0,
+   "la capacité de *stockage*,"
+  ],
+  [
+   40.04,
+   41.6,
+   "et non, on est à un million d'*heures*."
+  ],
+  [
+   41.62,
+   43.0,
+   "Mais du coup, ça baisse *tout*,"
+  ],
+  [
+   43.08,
+   45.4,
+   "Twitch petit à petit supprime les plus *vieilles*,"
+  ],
+  [
+   45.5,
+   46.5,
+   "tu vois, il commence par les plus vieilles,"
+  ],
+  [
+   46.54,
+   48.0,
+   "mais *100 heures*, c'est pas beaucoup,"
+  ],
+  [
+   48.06,
+   49.7,
+   "enfin, c'est pour des mecs qui stream pas de *ouf*."
+  ],
+  [
+   49.8,
+   51.1,
+   "Un million d'heures, ouais, dans un million d'*heures*,"
+  ],
+  [
+   51.12,
+   52.75,
+   "ça me paraît *beaucoup*, mais si, mais si, un million d'heures"
+  ],
+  [
+   52.78,
+   54.3,
+   "bah non, je suis un *ouf*, un million d'heures,"
+  ],
+  [
+   54.38,
+   55.8,
+   "j'ai pas streamé un million, c'est pas *possible*,"
+  ],
+  [
+   55.86,
+   58.9,
+   "je fais du 300 heures par mois, ça fait *114 ans* !"
+  ],
+  [
+   58.95,
+   60.05,
+   "Ou alors ça compte par les *spectateurs*,"
+  ],
+  [
+   60.1,
+   61.5,
+   "mais même 100 000 heures, c'est beaucoup *trop*,"
+  ],
+  [
+   61.58,
+   62.8,
+   "j'ai jamais streamé 100 000 *heures*."
+  ],
+  [
+   62.84,
+   64.6,
+   "Bah pourquoi ils me disent *1M* sur 100 heures ?"
+  ],
+  [
+   64.66,
+   66.1,
+   "Ou c'est peut-être les vues *visionnées*,"
+  ],
+  [
+   66.14,
+   67.7,
+   "et dans ce cas-là, si c'est vous, *oui*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    35.2,
+    40.02
+   ],
+   "vo": "/tmp/vo/a6.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Twitch efface les vieux lives. Anyme fait le calcul, et ça ne colle pas."
+  },
+  {
+   "clip": [
+    40.02,
+    67.7
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f6.wav",
+ "end_vocap": "Moralité : un million d'heures. Même lui n'y croit pas."
+}

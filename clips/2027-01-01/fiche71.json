@@ -1,0 +1,127 @@
+{
+ "src": "/tmp/tw/2963380811_2413.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 71,
+ "rubrique": "LE MOMENT",
+ "hook": "Dans 3 mois, une machine.",
+ "title": "ANYME SE MET AU SPORT",
+ "speech": [
+  [
+   46.96,
+   48.97,
+   "Je disais donc, j'ai *commencé* le sport,"
+  ],
+  [
+   49.02,
+   50.25,
+   "je suis hyper *fort*."
+  ],
+  [
+   50.38,
+   51.7,
+   "Commencez le *sport*, les mecs."
+  ],
+  [
+   51.72,
+   55.5,
+   "C'était séance *triceps*,"
+  ],
+  [
+   55.95,
+   57.0,
+   "pec,"
+  ],
+  [
+   57.18,
+   58.95,
+   "épaule, *machine*."
+  ],
+  [
+   64.14,
+   67.6,
+   "Non mais, séance de *dingue*, je suis mort."
+  ],
+  [
+   68.2,
+   70.6,
+   "Je vous le dis, le *cardio*, ça dit quoi ?"
+  ],
+  [
+   70.66,
+   72.6,
+   "Le cardio est une option qu'on va *abandonner*."
+  ],
+  [
+   73.0,
+   76.05,
+   "Le cardio ne sera pas *exploité*, c'est terrible."
+  ],
+  [
+   76.1,
+   77.3,
+   "Non mais les gars, j'ai *commencé*."
+  ],
+  [
+   77.58,
+   79.4,
+   "Normalement je vous dis *pronostic* :"
+  ],
+  [
+   79.5,
+   81.3,
+   "dans trois mois, je suis une *machine*."
+  ],
+  [
+   81.34,
+   83.1,
+   "Dans trois mois, je suis une *machine*."
+  ],
+  [
+   83.2,
+   85.8,
+   "Dans trois mois, les gars, je suis une *machine*."
+  ],
+  [
+   85.96,
+   89.0,
+   "Parce qu'attention… si moi je deviens *musclé*,"
+  ],
+  [
+   89.4,
+   90.3,
+   "cachez vos *meufs*."
+  ],
+  [
+   90.32,
+   92.3,
+   "Si moi je deviens musclé, cachez vos *meufs*."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    46.7,
+    51.12
+   ],
+   "vo": "/tmp/vo/a3.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Anyme vient de se mettre au sport. Et il a déjà un pronostic."
+  },
+  {
+   "clip": [
+    51.12,
+    59.0
+   ]
+  },
+  {
+   "clip": [
+    64.0,
+    92.4
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f3.wav",
+ "end_vocap": "Moralité : le cardio est une option. Le pronostic, non."
+}
