@@ -1,97 +1,107 @@
 {
- "updated": "2027-01-01T07:00:00+01:00",
- "date_label": "Vendredi 1er janvier",
- "alerts": [
-  "Seulement 4 clips sur 5 : le 5e (18:45) reste libre faute de moment où Anyme est bien visible."
- ],
- "channel": {
-  "headline": [
-   "EN BOUCLE : 4 clips programmés sur 5",
-   "YouTube + TikTok, 01/01 (2 YouTube + 2 Twitch)"
-  ],
-  "summary": "4 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30), tous publics, mention IA cochée. Le 5e manque : un clip de manoir hanté a été écarté (visage d'Anyme pas assez visible), environ 25 moments Twitch examinés.",
-  "kpis": [
-   {
-    "platform": "TikTok",
-    "label": "Vidéos programmées",
-    "detail": "4 publiques, créneaux auto",
-    "value": null,
-    "unit": "vues",
-    "bar": 0
-   },
-   {
-    "platform": "YouTube",
-    "label": "Shorts programmés",
-    "detail": "4 publiques, créneaux auto",
-    "value": null,
-    "unit": "vues",
-    "bar": 0
-   }
-  ],
-  "followers": {
-   "label": "Abonnés",
-   "value": null,
-   "goal": null
-  },
-  "today": [
-   {
-    "time": "07:30",
-    "platform": "YouTube",
-    "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
-    "status": "programmé"
-   },
-   {
-    "time": "07:30",
-    "platform": "TikTok",
-    "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
-    "status": "programmé"
-   },
-   {
-    "time": "10:00",
-    "platform": "YouTube",
-    "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
-    "status": "programmé"
-   },
-   {
-    "time": "10:00",
-    "platform": "TikTok",
-    "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
-    "status": "programmé"
-   },
-   {
-    "time": "12:30",
-    "platform": "YouTube",
-    "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
-    "status": "programmé"
-   },
-   {
-    "time": "12:30",
-    "platform": "TikTok",
-    "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
-    "status": "programmé"
-   },
-   {
-    "time": "16:30",
-    "platform": "YouTube",
-    "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
-    "status": "programmé"
-   },
-   {
-    "time": "16:30",
-    "platform": "TikTok",
-    "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
-    "status": "programmé"
-   }
-  ],
-  "upcoming": [
-   {
-    "day": "Ce soir",
-    "text": "Mac : aucune nouvelle ligne (pas de nouveauté hors jeux et musique)"
-   }
-  ],
-  "notes": [
-   "Clips de 37 à 53 s. 2 YouTube + 2 Twitch : peu de moments Twitch où la webcam ou le visage est net.",
-   "Les clips de jeu à petite webcam, les plans IRL où Anyme est de dos ou trop loin, et les scènes vulgaires ont été écartés."
-  ]
- }
+  "updated": "2027-01-01T07:00:00+01:00",
+  "date_label": "Vendredi 1er janvier",
+  "alerts": [],
+  "channel": {
+    "headline": [
+      "EN BOUCLE : 5 clips programmés sur 5",
+      "YouTube + TikTok, 01/01 (3 YouTube + 2 Twitch)"
+    ],
+    "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45), tous publics, mention IA cochée. Environ 25 moments Twitch examinés : peu exploitables (webcam petite, Anyme de dos ou scènes vulgaires).",
+    "kpis": [
+      {
+        "platform": "TikTok",
+        "label": "Vidéos programmées",
+        "detail": "5 publiques, créneaux auto",
+        "value": null,
+        "unit": "vues",
+        "bar": 0
+      },
+      {
+        "platform": "YouTube",
+        "label": "Shorts programmés",
+        "detail": "5 publiques, créneaux auto",
+        "value": null,
+        "unit": "vues",
+        "bar": 0
+      }
+    ],
+    "followers": {
+      "label": "Abonnés",
+      "value": null,
+      "goal": null
+    },
+    "today": [
+      {
+        "time": "07:30",
+        "platform": "YouTube",
+        "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
+        "status": "programmé"
+      },
+      {
+        "time": "07:30",
+        "platform": "TikTok",
+        "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
+        "status": "programmé"
+      },
+      {
+        "time": "10:00",
+        "platform": "YouTube",
+        "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
+        "status": "programmé"
+      },
+      {
+        "time": "10:00",
+        "platform": "TikTok",
+        "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
+        "status": "programmé"
+      },
+      {
+        "time": "12:30",
+        "platform": "YouTube",
+        "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
+        "status": "programmé"
+      },
+      {
+        "time": "12:30",
+        "platform": "TikTok",
+        "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
+        "status": "programmé"
+      },
+      {
+        "time": "16:30",
+        "platform": "YouTube",
+        "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
+        "status": "programmé"
+      },
+      {
+        "time": "16:30",
+        "platform": "TikTok",
+        "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
+        "status": "programmé"
+      },
+      {
+        "time": "18:45",
+        "platform": "YouTube",
+        "title": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
+        "status": "programmé"
+      },
+      {
+        "time": "18:45",
+        "platform": "TikTok",
+        "title": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
+        "status": "programmé"
+      }
+    ],
+    "upcoming": [
+      {
+        "day": "Ce soir",
+        "text": "Mac : aucune nouvelle ligne (pas de nouveauté hors jeux et musique)"
+      }
+    ],
+    "notes": [
+      "Clips de 35 à 53 s. 3 YouTube + 2 Twitch : peu de moments Twitch où la webcam ou le visage est net.",
+      "Les clips de jeu à petite webcam, les plans IRL où Anyme est de dos ou trop loin, et les scènes vulgaires ont été écartés."
+    ]
+  }
 }

@@ -1,2720 +1,2729 @@
 {
- "next_num": 74,
- "clips": [
-  {
-   "num": 1,
-   "date": "2026-12-18",
-   "file": "clips/2026-12-18/enboucle_001.mp4",
-   "rubrique": "LE MOMENT",
-   "twitch_clip": "DiligentScaryTruffleSSSsss-jcj_qQseObqdgXIr",
-   "effet": "sticker:choque",
-   "format": "devine",
-   "tiktok": {
-    "erreur_publication_directe": "6b255adb87084dfc78527dcd",
-    "brouillon": "6b2566bc75278eaee4866dae"
-   },
-   "youtube": {
-    "zernio_post": "6b255adfbd279bb89f8607f9",
-    "publie": "2026-12-18T17:35"
-   },
-   "test_bout_en_bout": true
-  },
-  {
-   "num": 2,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_002.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "twitch_clip": "TallPolishedRutabagaPupper-QYSxy0kbKMmzfvhB",
-   "effet": "aucun",
-   "script": "Dans GTA 6, des agents tiennent un furry en joue. Anyme regarde la scène. / Moralité : dans GTA 6, il a choisi son camp. Celui du furry.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#gtarp",
-    "#twitchfr",
-    "#humourtwitch"
-   ],
-   "creneau": "12:30",
-   "tiktok": {
-    "brouillon": "6b2642a29b849cb855e658f9",
-    "creneau_conseille": "12:30"
-   },
-   "youtube": {
-    "zernio_post": "6b2642db29daefbdf8297e39",
-    "programme": "2026-12-19T12:30+01:00",
-    "titre": "Anyme sauve un furry dans GTA 6"
-   },
-   "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
-  },
-  {
-   "num": 3,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_003.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "twitch_clip": "AlertTastyAlligatorKreygasm-zqWW5O8qfwrWwaQk",
-   "effet": "sticker:mort_de_rire",
-   "script": "Anyme fait défiler les sapins de Noël envoyés par sa communauté. Puis il tombe sur cette vidéo. / Il cherchait le plus beau sapin. Il a trouvé le plus drôle.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#fourire",
-    "#momentdrole"
-   ],
-   "creneau": "15:30",
-   "tiktok": {
-    "brouillon": "6b2642b3150e48749af6b8b0",
-    "creneau_conseille": "15:30"
-   },
-   "youtube": {
-    "zernio_post": "6b2642dc3b38898d7bbf664a",
-    "programme": "2026-12-19T15:30+01:00",
-    "titre": "Anyme craque devant le sapin d'un viewer"
-   },
-   "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
-  },
-  {
-   "num": 4,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_004.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "twitch_clip": "RepleteEmpathicClipsmomCoolStoryBob-3KT6Y2O20BUpTqCR",
-   "effet": "aucun",
-   "script": "Son live s'est lancé alors qu'il n'avait rien prévu. Anyme désigne le coupable : son caméraman. / Moralité : il n'y a pas de live ce soir. Enfin… presque.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#twitchfr",
-    "#humourtwitch",
-    "#momentdrole"
-   ],
-   "creneau": "18:30",
-   "tiktok": {
-    "brouillon": "6b2642b62274c15748c0c794",
-    "creneau_conseille": "18:30"
-   },
-   "youtube": {
-    "zernio_post": "6b2642dc2274c15748c0c841",
-    "programme": "2026-12-19T18:30+01:00",
-    "titre": "Anyme exige des excuses de son caméraman"
-   },
-   "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
-  },
-  {
-   "num": 5,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_005.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "twitch_clip": "GlamorousViscousLatteCoolCat-QOTalf4vdUS-2vxd",
-   "effet": "sticker:suspect",
-   "script": "Anyme roule tranquillement dans GTA 6. Puis une passante croise sa portière. / Il s'excuse en anglais, puis en français… puis plus du tout. / Pour lui, c'était de l'autodéfense.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#gtarp",
-    "#clipsdetwitch",
-    "#wtf"
-   ],
-   "creneau": "20:30",
-   "tiktok": {
-    "brouillon": "6b2642bb29daefbdf8297dbd",
-    "creneau_conseille": "20:30"
-   },
-   "youtube": {
-    "zernio_post": "6b2642dc2274c15748c0c847",
-    "programme": "2026-12-19T20:30+01:00",
-    "titre": "Anyme et le coup de portière dans GTA 6"
-   },
-   "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
-  },
-  {
-   "num": 6,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_006.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "twitch_clip": "WrongYawningGnatResidentSleeper-iF5fNXYFDBAXD6mc",
-   "effet": "aucun",
-   "script": "Dans GTA 6, Anyme fuit la police. Avec le furry qu'il vient de sauver. / Il voulait sauver un furry. Il a trouvé toute la famille.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#gtarp",
-    "#insolite",
-    "#momentinsolite"
-   ],
-   "creneau": "22:30",
-   "tiktok": {
-    "brouillon": "6b2642bfb8c590105b526ea9",
-    "creneau_conseille": "22:30"
-   },
-   "youtube": {
-    "zernio_post": "6b2642dd2274c15748c0c850",
-    "programme": "2026-12-19T22:30+01:00",
-    "titre": "Anyme découvre un groupe de furries dans GTA 6"
-   },
-   "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
-  },
-  {
-   "num": 7,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_007.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "vyGfXk6LN4A",
-   "extrait": "top3 (24,8 s → 66,6 s)",
-   "titre_source": "MEETING MY NEW GIRLFRIEND (MARTINIQUE VLOG)",
-   "effet": "aucun",
-   "voix_off": [
-    "En Martinique, Anyme croise des gars du coin… et une voix lui dit quelque chose.",
-    "Le gars dont il écoute les sons… était juste devant lui.",
-    "Moralité : en Martinique, la star… c'était pas lui."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#vlog",
-    "#martinique",
-    "#fourire"
-   ],
-   "creneau": "2026-12-19 16:30",
-   "valide_par": "Mathieu (19/12, 11:03)",
-   "tiktok": {
-    "mode": "publié à la main par Mathieu (limite de brouillons TikTok)"
-   },
-   "youtube": {
-    "zernio_post": "6b265e2b1535b61adb67f5f3",
-    "programme": "2026-12-19 16:30",
-    "miniature": "clips/2026-12-19/miniature_007.jpg"
-   }
-  },
-  {
-   "num": 8,
-   "date": "2026-12-19",
-   "file": "clips/2026-12-19/enboucle_008.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "XJlNGwZiX8E",
-   "extrait": "top2 (34,6 s → 77,2 s)",
-   "titre_source": "ANYME ASTERIX PARK (Anyme TV)",
-   "effet": "aucun",
-   "voix_off": [
-    "Parc Astérix, première attraction. Anyme a l'air très confiant.",
-    "Spoiler : c'était pas pour les petits.",
-    "Moralité : à Astérix… c'est le manège qui a gagné."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#parcasterix",
-    "#leaelui",
-    "#fourire"
-   ],
-   "creneau": "2026-12-19 18:45",
-   "valide_par": "Mathieu (19/12, 11:29)",
-   "tiktok": {
-    "mode": "publié à la main par Mathieu (limite de brouillons TikTok)"
-   },
-   "youtube": {
-    "zernio_post": "6b265e2c9bf2a6d238beec4d",
-    "programme": "2026-12-19 18:45",
-    "miniature": "clips/2026-12-19/miniature_008.jpg"
-   }
-  },
-  {
-   "num": 9,
-   "date": "2026-12-20",
-   "file": "clips/2026-12-20/enboucle_009.mp4",
-   "format": "raconte",
-   "source": "twitch",
-   "twitch_clip": "AffluentHilariousBaguetteCharlieBitMe-KsnFxJxHaEF3ufov",
-   "extrait": "0 → 28,4 s (live du 13/12)",
-   "effet": "aucun",
-   "voix_off": [
-    "Anyme en costard, version présentateur télé. Et ce soir, il est sans pitié.",
-    "Puis arrive un don. Un abonné qui fait des clips… sur Anyme.",
-    "Moralité : nous aussi, on fait des clips sur Anyme… mais on n'a rien demandé."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#twitchfr",
-    "#humourtwitch",
-    "#momentdrole"
-   ],
-   "creneau_conseille": "2026-12-20 12:30",
-   "miniature": "clips/2026-12-20/miniature_009.jpg",
-   "tiktok": {
-    "zernio_post": "6b2759fba1f39ef3250b59cd",
-    "statut": "refusé (Spam_risk_too_many_pending_share), import manuel"
-   },
-   "youtube": {
-    "zernio_post": "6b275a0969d908793934f18f",
-    "video_id": "kCaka0tfCq0",
-    "visibilite": "privée",
-    "titre": "Anyme refuse de reposter les clips d'un abonné en plein live"
-   }
-  },
-  {
-   "num": 10,
-   "date": "2026-12-20",
-   "file": "clips/2026-12-20/enboucle_010.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "icV7iDMhRi4",
-   "extrait": "top1 (17,6 s → 70,4 s)",
-   "titre_source": "JE DÉCOUVRE UNE ILE INCROYABLE ! (VLOG A LA RÉUNION)",
-   "effet": "aucun",
-   "voix_off": [
-    "À La Réunion, on lui sert un plat créole… à manger avec les mains.",
-    "Moralité : meilleur plat de sa vie… c'est aussi le seul qu'il a goûté."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#vlog",
-    "#lareunion",
-    "#cuisinecreole"
-   ],
-   "creneau_conseille": "2026-12-20 16:30",
-   "miniature": "clips/2026-12-20/miniature_010.jpg",
-   "fait_par": "session manuelle (rattrapage 20/12)",
-   "tiktok": {
-    "zernio_post": "6b27ade689e49b8c9d6e7d91",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b27adcc7be644376f1d596f",
-    "video_id": "MXw0JrA1dLU",
-    "visibilite": "privée"
-   }
-  },
-  {
-   "num": 11,
-   "date": "2026-12-20",
-   "file": "clips/2026-12-20/enboucle_011.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "icV7iDMhRi4",
-   "extrait": "top3 (44,6 s → 84,3 s)",
-   "titre_source": "JE DÉCOUVRE UNE ILE INCROYABLE ! (VLOG A LA RÉUNION)",
-   "effet": "aucun",
-   "voix_off": [
-    "À La Réunion, on lui met une canne à pêche dans les mains. Petit problème : il n'a jamais pêché.",
-    "Moralité : premier poisson de sa vie… et il en est dégoûté."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#vlog",
-    "#lareunion",
-    "#peche"
-   ],
-   "creneau_conseille": "2026-12-20 18:45",
-   "miniature": "clips/2026-12-20/miniature_011.jpg",
-   "fait_par": "session manuelle (rattrapage 20/12)",
-   "tiktok": {
-    "zernio_post": "6b27adeeb13cec2bb7b6b169",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b27add829a26486a1494ca8",
-    "video_id": "ym5H3jGizZE",
-    "visibilite": "privée"
-   }
-  },
-  {
-   "num": 12,
-   "date": "2026-12-21",
-   "file": "clips/2026-12-21/enboucle_012.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "sW8dPpSoexg",
-   "extrait": "top1 (parc aquatique, toboggans)",
-   "titre_source": "Vlog parc aquatique d'Anyme",
-   "effet": "aucun",
-   "voix_off": [
-    "Dans un parc aquatique, Anyme se prépare à tester les toboggans.",
-    "Moralité : la pente était plus grande que lui."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#vlog",
-    "#toboggan"
-   ],
-   "creneau_conseille": "2026-12-21 10:00",
-   "miniature": "clips/2026-12-21/miniature_012.jpg",
-   "legende_tiktok": "Premier toboggan, première pente… et Anyme n'était pas prêt 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #vlog #toboggan",
-   "fait_par": "tâche planifiée 21/12",
-   "tiktok": {
-    "zernio_post": "6b28af2359958d59edbada9b",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b28af0aeb5060cde8faaee9",
-    "visibilite": "publique programmée",
-    "programme": "2026-12-21 10:00"
-   }
-  },
-  {
-   "num": 13,
-   "date": "2026-12-21",
-   "file": "clips/2026-12-21/enboucle_013.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "sW8dPpSoexg",
-   "extrait": "top3 (en haut du toboggan)",
-   "titre_source": "Vlog parc aquatique d'Anyme",
-   "effet": "aucun",
-   "voix_off": [
-    "En haut d'un toboggan, Anyme n'a pas l'air rassuré.",
-    "Moralité : à quatorze mètres de haut, personne n'est rassuré."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#vlog",
-    "#toboggan"
-   ],
-   "creneau_conseille": "2026-12-21 16:30",
-   "miniature": "clips/2026-12-21/miniature_013.jpg",
-   "legende_tiktok": "À quatorze mètres de haut, Anyme n'est pas du tout rassuré 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #vlog #toboggan",
-   "fait_par": "tâche planifiée 21/12",
-   "tiktok": {
-    "zernio_post": "6b28af2c725bafb0386cc6f6",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b28af0da2d8d651e2249fb7",
-    "visibilite": "publique programmée",
-    "programme": "2026-12-21 16:30"
-   }
-  },
-  {
-   "num": 14,
-   "date": "2026-12-21",
-   "file": "clips/2026-12-21/enboucle_014.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "XJlNGwZiX8E",
-   "extrait": "top3 (attraction de nuit)",
-   "titre_source": "Anyme TV au Parc Astérix",
-   "effet": "aucun",
-   "voix_off": [
-    "Parc Astérix, de nuit. Anyme monte dans une attraction, et il a déjà peur.",
-    "Moralité : il avait raison d'avoir peur… de tout."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#parcasterix",
-    "#reaction"
-   ],
-   "creneau_conseille": "2026-12-21 18:45",
-   "miniature": "clips/2026-12-21/miniature_014.jpg",
-   "legende_tiktok": "Siège trempé, attraction qui bouge : Anyme a peur de tout 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #parcasterix #reaction",
-   "fait_par": "tâche planifiée 21/12",
-   "tiktok": {
-    "zernio_post": "6b28af30eb5060cde8faafa9",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b28af0eeb5060cde8faaefe",
-    "visibilite": "publique programmée",
-    "programme": "2026-12-21 18:45"
-   }
-  },
-  {
-   "num": 15,
-   "date": "2026-12-21",
-   "file": "clips/2026-12-21/enboucle_015.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "fTJ90DUgtSU",
-   "extrait": "top4 (Live Explosif, bras de fer + fin)",
-   "titre_source": "Le Live Explosif d'Anyme (collaboration)",
-   "effet": "aucun",
-   "voix_off": [
-    "Au Live Explosif, Anyme se lance dans un bras de fer.",
-    "Moralité : il connaît très bien le produit… enfin, il le dit."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#liveexplosif",
-    "#humourtwitch"
-   ],
-   "creneau_conseille": "2026-12-21 07:30",
-   "miniature": "clips/2026-12-21/miniature_015.jpg",
-   "legende_tiktok": "Un bras de fer, de la peinture partout et un Anyme qui connaît « très bien le produit » 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #liveexplosif #humourtwitch",
-   "fait_par": "tâche planifiée 21/12",
-   "tiktok": {
-    "zernio_post": "6b28af1e339bb63dc9ff93e2",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b28aef0eb5060cde8faae16",
-    "visibilite": "publique programmée",
-    "programme": "2026-12-21 07:30"
-   }
-  },
-  {
-   "num": 16,
-   "date": "2026-12-21",
-   "file": "clips/2026-12-21/enboucle_016.mp4",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "XJlNGwZiX8E",
-   "extrait": "top1 (Parc Astérix de nuit, déguisement)",
-   "titre_source": "Anyme TV au Parc Astérix",
-   "effet": "aucun",
-   "voix_off": [
-    "Parc Astérix, la nuit. Anyme part chercher son invitée, déguisé façon Astérix.",
-    "Moralité : il a une moustache… et aucune idée d'où il va."
-   ],
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#parcasterix",
-    "#insolite"
-   ],
-   "creneau_conseille": "2026-12-21 12:30",
-   "miniature": "clips/2026-12-21/miniature_016.jpg",
-   "legende_tiktok": "Déguisé façon Astérix, Anyme traverse le parc de nuit… sans savoir où il va 💀\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #parcasterix #insolite",
-   "fait_par": "tâche planifiée 21/12",
-   "tiktok": {
-    "zernio_post": "6b28af28725bafb0386cc6e8",
-    "statut": "brouillon envoyé"
-   },
-   "youtube": {
-    "zernio_post": "6b28af0ba2d8d651e2249fad",
-    "visibilite": "publique programmée",
-    "programme": "2026-12-21 12:30"
-   }
-  },
-  {
-   "num": 17,
-   "date": "2026-12-22",
-   "file": "clips/2026-12-22/enboucle_017.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "c6W0FHkRujQ",
-   "extrait": "top1",
-   "effet": "aucun",
-   "script": "Anyme a failli rater son avion. / Moralité : dans un avion, personne ne sait ce qu'est un streamer.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#insolite",
-    "#momentdrole",
-    "#twitchfr"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Course contre la montre à l'aéroport, puis la question qui tue dans l'avion.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #insolite #momentdrole #twitchfr",
-   "youtube": {
-    "titre": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
-    "description": "Course à l'aéroport, puis la question qui fâche dans l'avion : « Vous êtes un groupe de musique ? »\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "aéroport",
-     "avion",
-     "vlog",
-     "streamers",
-     "youtubeur"
-    ],
-    "first_comment": "Dans l'avion, quelqu'un lui demande s'il est dans un groupe de musique. À ton avis, c'est quoi la meilleure réponse ?"
-   }
-  },
-  {
-   "num": 18,
-   "date": "2026-12-22",
-   "file": "clips/2026-12-22/enboucle_018.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "U9uXPtl_A7I",
-   "extrait": "top4",
-   "effet": "aucun",
-   "script": "Le défi : perdre le moins d'affaires possible sur la piste. Avec Mamie. / Moralité : en voiture avec Mamie, on s'accroche.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#humourtwitch",
-    "#foudire",
-    "#twitchfr"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Défi circuit avec Mamie : le fou rire d'Anyme vaut le détour.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #humourtwitch #foudire #twitchfr",
-   "youtube": {
-    "titre": "Anyme et Mamie en voiture sur circuit : on s'accroche",
-    "description": "Défi circuit avec SuperCarMamie : Anyme au volant, fou rire et portière.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "supercarmamie",
-     "circuit",
-     "défi voiture",
-     "fou rire"
-    ],
-    "first_comment": "Tu aurais osé monter en voiture avec Mamie ?"
-   }
-  },
-  {
-   "num": 19,
-   "date": "2026-12-22",
-   "file": "clips/2026-12-22/enboucle_019.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "c6W0FHkRujQ",
-   "extrait": "top5",
-   "effet": "aucun",
-   "script": "Chez MrBeast, Anyme sort son plus beau tour de cartes. / Moralité : il a dit je suis un magicien… et l'autre n'a rien compris.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#mrbeast",
-    "#tourdemagie",
-    "#momentdrole"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Anyme se prend pour un magicien chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #tourdemagie #momentdrole",
-   "youtube": {
-    "titre": "Anyme sort un tour de cartes chez MrBeast",
-    "description": "Anyme se prend pour un magicien en plein tournage chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "mrbeast",
-     "tour de magie",
-     "tour de cartes",
-     "vlog"
-    ],
-    "first_comment": "Tu as trouvé le tour de magie ?"
-   }
-  },
-  {
-   "num": 20,
-   "date": "2026-12-22",
-   "file": "clips/2026-12-22/enboucle_020.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "U9uXPtl_A7I",
-   "extrait": "top5",
-   "effet": "aucun",
-   "script": "Anyme prend le volant, Mamie à côté. / Moralité : Mamie était prête. Anyme, moins sûr.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#humourtwitch",
-    "#supercarmamie",
-    "#twitchfr"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "« T'es prête pour ma vie ? » Mamie a dit oui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #humourtwitch #supercarmamie #twitchfr",
-   "youtube": {
-    "titre": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
-    "description": "Mamie monte à côté d'Anyme dans une cabriolet sur circuit. Elle a dit oui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "supercarmamie",
-     "circuit",
-     "cabriolet",
-     "drift"
-    ],
-    "first_comment": "À sa place, tu aurais dit oui ?"
-   }
-  },
-  {
-   "num": 21,
-   "date": "2026-12-22",
-   "file": "clips/2026-12-22/enboucle_021.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "sW8dPpSoexg",
-   "extrait": "top2",
-   "effet": "aucun",
-   "script": "Au Gliss Park, Anyme fait la tournée des toboggans. / Moralité : au Gliss Park, mieux vaut passer aux toilettes avant.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#glisspark",
-    "#momentdrole",
-    "#twitchfr"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Au Gliss Park, certaines envies ne peuvent pas attendre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #glisspark #momentdrole #twitchfr",
-   "youtube": {
-    "titre": "Anyme au Gliss Park : l'envie pressante",
-    "description": "Au Gliss Park, entre deux toboggans, une envie qui ne peut pas attendre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "gliss park",
-     "toboggans",
-     "parc aquatique",
-     "vlog"
-    ],
-    "first_comment": "Ça t'est déjà arrivé en pleine file d'attente ?"
-   }
-  },
-  {
-   "num": 22,
-   "date": "2026-12-23",
-   "file": "clips/2026-12-23/enboucle_022.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "K2NgsXz_8Hs",
-   "extrait": "top1",
-   "effet": "aucun",
-   "script": "Au Vietnam, un chauffeur de moto lui fait visiter la ville. / Moralité : au Vietnam, la plus belle visite… c'est la poste.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#insolite",
-    "#vietnam",
-    "#momentdrole"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Un chauffeur de moto, une visite guidée du Vietnam… qui finit à la poste.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #insolite #vietnam #momentdrole",
-   "youtube": {
-    "titre": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
-    "description": "Un chauffeur de moto fait visiter la ville à Anyme au Vietnam, et la visite se termine à la poste.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme vietnam",
-     "chauffeur de moto",
-     "visite guidée",
-     "bureau de poste",
-     "vlog anyme"
-    ],
-    "firstComment": "Toi, tu aurais fini la visite à la poste ?",
-    "hashtags": [
-     "#Anyme023",
-     "#Anyme",
-     "#Insolite"
-    ]
-   }
-  },
-  {
-   "num": 23,
-   "date": "2026-12-23",
-   "file": "clips/2026-12-23/enboucle_023.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "K2NgsXz_8Hs",
-   "extrait": "top5",
-   "effet": "aucun",
-   "script": "Au Vietnam, Anyme cherche un cadeau pour un ami. / Moralité : l'ami en question, c'était lui.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#momentdrole",
-    "#humourtwitch",
-    "#mickey"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Il cherche un cadeau pour un pote… et c'est pour lui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #momentdrole #humourtwitch #mickey",
-   "youtube": {
-    "titre": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
-    "description": "Anyme fait ses courses au Vietnam et cherche un cadeau pour un ami. L'ami, c'est lui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme vietnam",
-     "mickey",
-     "collection",
-     "blind box",
-     "vlog anyme"
-    ],
-    "firstComment": "Tu t'offres des cadeaux à toi-même aussi ?",
-    "hashtags": [
-     "#Anyme023",
-     "#Anyme",
-     "#HumourTwitch"
-    ]
-   }
-  },
-  {
-   "num": 24,
-   "date": "2026-12-23",
-   "file": "clips/2026-12-23/enboucle_024.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "vyGfXk6LN4A",
-   "extrait": "top1",
-   "effet": "aucun",
-   "script": "Anyme goûte le petit déjeuner local : un chocolat épicé. / Moralité : pas d'heure pour l'apéro… ni pour la coupe de cheveux.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#momentdrole",
-    "#humourtwitch",
-    "#vlog"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Un chocolat épicé, de l'apéro au petit déj, et une coupe de cheveux annoncée moche.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #momentdrole #humourtwitch #vlog",
-   "youtube": {
-    "titre": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
-    "description": "Petit déjeuner local pour Anyme : un chocolat épicé, de l'apéro après manger, et une coupe de cheveux qui s'annonce très moche.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme petit déjeuner",
-     "chocolat épicé",
-     "coupe de cheveux",
-     "vlog anyme",
-     "moment drôle anyme"
-    ],
-    "firstComment": "Apéro après le repas : tu valides ou pas ?",
-    "hashtags": [
-     "#Anyme023",
-     "#Anyme",
-     "#HumourTwitch"
-    ]
-   }
-  },
-  {
-   "num": 25,
-   "date": "2026-12-23",
-   "file": "clips/2026-12-23/enboucle_025.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "c6W0FHkRujQ",
-   "extrait": "top2",
-   "effet": "aucun",
-   "script": "Anyme débarque dans le hangar de MrBeast, à vingt-deux heures. / Moralité : arrivé en rose, reparti en violet.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#mrbeast",
-    "#insolite",
-    "#momentdrole"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Anyme débarque dans le hangar de MrBeast. Arrivé en rose, reparti en violet.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #insolite #momentdrole",
-   "youtube": {
-    "titre": "Anyme débarque dans le hangar de MrBeast",
-    "description": "Anyme arrive dans le hangar de MrBeast à 22h, essaie les tenues, et finit en survêtement violet.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #MrBeast",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme mrbeast",
-     "hangar mrbeast",
-     "beast games",
-     "vlog anyme",
-     "anyme états-unis"
-    ],
-    "firstComment": "Toi, tu serais resté calme chez MrBeast ?",
-    "hashtags": [
-     "#Anyme023",
-     "#Anyme",
-     "#MrBeast"
-    ]
-   }
-  },
-  {
-   "num": 26,
-   "date": "2026-12-23",
-   "file": "clips/2026-12-23/enboucle_026.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "c6W0FHkRujQ",
-   "extrait": "top4",
-   "effet": "aucun",
-   "script": "Chez MrBeast, une pastille à la menthe fait débat. / Moralité : menthe ou liquide vaisselle… il n'a pas tranché.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#mrbeast",
-    "#humourtwitch",
-    "#momentdrole"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Menthe ou liquide vaisselle ? Le débat est lancé chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #humourtwitch #momentdrole",
-   "youtube": {
-    "titre": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
-    "description": "Chez MrBeast, une pastille à la menthe divise : menthe ou liquide vaisselle ? Anyme n'a pas tranché.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #MrBeast",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme mrbeast",
-     "beast games",
-     "pastille menthe",
-     "liquide vaisselle",
-     "moment drôle anyme"
-    ],
-    "firstComment": "Menthe ou liquide vaisselle : ton verdict ?",
-    "hashtags": [
-     "#Anyme023",
-     "#Anyme",
-     "#MrBeast"
-    ]
-   }
-  },
-  {
-   "num": 27,
-   "date": "2026-12-24",
-   "file": "clips/2026-12-24/enboucle_027.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "icV7iDMhRi4",
-   "extrait": "top3",
-   "effet": "aucun",
-   "script": "Sur une jetée, Anyme apprend à pêcher. / Moralité : il n'avait jamais pêché… et il a quand même un poisson.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtube",
-    "#humour"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Sur une jetée, Anyme apprend à pêcher et sort un poisson.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #humour",
-   "youtube": {
-    "titre": "Anyme apprend à pêcher sur une jetée… et attrape un poisson",
-    "description": "Sur une jetée, Anyme apprend à pêcher et finit par sortir un poisson.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #humour",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme pêche",
-     "anyme première pêche",
-     "jetée",
-     "poisson",
-     "anyme vlog"
-    ],
-    "firstComment": "Toi, tu aurais attrapé quelque chose ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtube",
-     "#humour"
-    ]
-   },
-   "tiktok": {}
-  },
-  {
-   "num": 28,
-   "date": "2026-12-24",
-   "file": "clips/2026-12-24/enboucle_028.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "z5rOra3nM_0",
-   "extrait": "top1",
-   "effet": "aucun",
-   "script": "Sur un circuit, Anyme et son pote se chamaillent : qui fait vraiment un mètre quatre-vingts ? / Moralité : un jour, il faudra sortir la toise.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubevideo",
-    "#streams"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Anyme et son pote se chamaillent : qui fait vraiment 1m80 ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideo #streams",
-   "youtube": {
-    "titre": "Anyme et son pote : qui fait vraiment 1m80 ?",
-    "description": "Sur un circuit, Anyme et son pote se chamaillent : qui fait vraiment 1m80 ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #streams",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme circuit",
-     "anyme 1m80",
-     "taille anyme",
-     "carte d'identité",
-     "moment drôle anyme"
-    ],
-    "firstComment": "Tu ferais confiance à sa carte d'identité ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideo",
-     "#streams"
-    ]
-   },
-   "tiktok": {}
-  },
-  {
-   "num": 29,
-   "date": "2026-12-24",
-   "file": "clips/2026-12-24/enboucle_029.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "XJlNGwZiX8E",
-   "extrait": "top3",
-   "effet": "aucun",
-   "script": "Dans un parc d'attractions, de nuit, Anyme monte sur une attraction trempée. / Moralité : qu'est-ce qu'on a fait pour arriver là ?",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubevideos",
-    "#fun"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "De nuit dans un parc, Anyme monte sur une attraction trempée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideos #fun",
-   "youtube": {
-    "titre": "Anyme de nuit dans un parc : une attraction trempée",
-    "description": "De nuit dans un parc d'attractions, Anyme monte sur une attraction trempée. La question finale : qu'est-ce qu'on a fait pour arriver là ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #fun",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme parc d'attractions",
-     "anyme attraction",
-     "moment drôle anyme",
-     "anyme vlog",
-     "anyme nuit"
-    ],
-    "firstComment": "Tu serais monté sur celle-là ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideos",
-     "#fun"
-    ]
-   },
-   "tiktok": {}
-  },
-  {
-   "num": 30,
-   "date": "2026-12-24",
-   "file": "clips/2026-12-24/enboucle_030.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "K2NgsXz_8Hs",
-   "extrait": "top3",
-   "effet": "aucun",
-   "script": "Au Vietnam, Anyme et ses potes parlent de la dernière fois qu'ils ont pleuré. / Moralité : parfois, il faut vider la jauge de tristesse.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtubeclips",
-    "#drole"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Au Vietnam, la question tombe : c'est quoi la dernière fois que t'as pleuré ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubeclips #drole",
-   "youtube": {
-    "titre": "Anyme au Vietnam : c'est quoi la dernière fois que t'as pleuré ?",
-    "description": "Au Vietnam, la conversation avec ses potes tourne autour d'une question : c'est quoi la dernière fois que t'as pleuré ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #drole",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme vietnam",
-     "anyme vlog",
-     "jauge de tristesse",
-     "discussion anyme",
-     "moment attachant anyme"
-    ],
-    "firstComment": "Et toi, c'est quand la dernière fois ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#drole"
-    ]
-   },
-   "tiktok": {}
-  },
-  {
-   "num": 31,
-   "date": "2026-12-24",
-   "file": "clips/2026-12-24/enboucle_031.mp4",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "c6W0FHkRujQ",
-   "extrait": "top3",
-   "effet": "aucun",
-   "script": "Chez MrBeast, Anyme raconte ce qu'on lui a demandé pour sa pièce de stream. / Moralité : ils voulaient voir comment ça rend avec lui… et sans lui.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtube",
-    "#streamers"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Chez MrBeast, on lui demande les mesures de sa pièce de stream.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtube #streamers",
-   "youtube": {
-    "titre": "Anyme chez MrBeast : les mesures de sa pièce de stream",
-    "description": "Chez MrBeast, Anyme raconte ce qu'on lui a demandé pour sa pièce de stream : les mesures, les objets, un POV de sa caméra.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #streamers",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme mrbeast",
-     "beast games",
-     "pièce de stream",
-     "setup streamer",
-     "anyme vlog"
-    ],
-    "firstComment": "Tu aurais laissé tout filmer chez toi ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtube",
-     "#streamers"
-    ]
-   },
-   "tiktok": {}
-  },
-  {
-   "num": 32,
-   "date": "2026-12-25",
-   "file": "clips/2026-12-25/enboucle_032.mp4",
-   "miniature": "clips/2026-12-25/enboucle_032.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "MZgLdey5dZY",
-   "extrait": "top2 (0:04-0:11 + 1:21-1:30, resto)",
-   "effet": "aucun",
-   "script": "Au resto, Anyme et ses potes attendent le nectar. / Moralité : au menu, il n'y avait rien… à part des bouteilles.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubevideo",
-    "#humour"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Au resto, Anyme et ses potes attendent le nectar.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
-   "youtube": {
-    "titre": "Anyme au resto : le nectar se fait attendre",
-    "description": "Au resto, Anyme et ses potes attendent le nectar, jusqu'à une drôle de conclusion sur le menu.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #humour",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme resto",
-     "moment drôle anyme",
-     "anyme potes",
-     "anyme vlog"
-    ],
-    "firstComment": "Et toi, tu commanderais quoi dans ce resto ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideo",
-     "#humour"
-    ]
-   },
-   "tiktok": {},
-   "source_fichier": "MZgLdey5dZY_top2"
-  },
-  {
-   "num": 33,
-   "date": "2026-12-25",
-   "file": "clips/2026-12-25/enboucle_033.mp4",
-   "miniature": "clips/2026-12-25/enboucle_033.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "vyGfXk6LN4A",
-   "extrait": "top2 (voiture + ponton, Martinique)",
-   "effet": "aucun",
-   "script": "En Martinique, Anyme essaie de se rassurer avant sa première plongée. / Moralité : la plongée ne le stresse pas… à l'entendre.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtubevideos",
-    "#streams"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "En Martinique, Anyme essaie de se rassurer avant sa première plongée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideos #streams",
-   "youtube": {
-    "titre": "Anyme en Martinique : le stress avant sa première plongée",
-    "description": "En Martinique, Anyme se rassure comme il peut avant sa première plongée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #streams",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme martinique",
-     "anyme plongée",
-     "anyme vlog",
-     "anyme voyage"
-    ],
-    "firstComment": "Toi, la plongée, ça te stresse ou pas ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideos",
-     "#streams"
-    ]
-   },
-   "tiktok": {},
-   "source_fichier": "vyGfXk6LN4A_top2"
-  },
-  {
-   "num": 34,
-   "date": "2026-12-25",
-   "file": "clips/2026-12-25/enboucle_034.mp4",
-   "miniature": "clips/2026-12-25/enboucle_034.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "K2NgsXz_8Hs",
-   "extrait": "top2 (rue, clip du son)",
-   "effet": "aucun",
-   "script": "Au Vietnam, Anyme tourne un clip en pleine chaleur. / Moralité : il chante mal… mais le refrain est en vietnamien.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubeclips",
-    "#fun"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Au Vietnam, Anyme tourne un clip en pleine chaleur.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
-   "youtube": {
-    "titre": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
-    "description": "Au Vietnam, Anyme explique le clip de son son : un couplet en français, un refrain en vietnamien.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #fun",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme vietnam",
-     "anyme clip",
-     "anyme musique",
-     "anyme vlog"
-    ],
-    "firstComment": "Tu l'aurais chanté en vietnamien, toi ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#fun"
-    ]
-   },
-   "tiktok": {},
-   "source_fichier": "K2NgsXz_8Hs_top2"
-  },
-  {
-   "num": 36,
-   "date": "2026-12-25",
-   "file": "clips/2026-12-25/enboucle_036.mp4",
-   "miniature": "clips/2026-12-25/enboucle_036.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "hF7X_U-_1W8",
-   "extrait": "top2 (piscine à boules)",
-   "effet": "aucun",
-   "script": "Son bureau est noyé sous les boules. / Moralité : le setup est là… quelque part sous les boules.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtube",
-    "#streaming"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Son bureau est noyé sous les boules.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtube #streaming",
-   "youtube": {
-    "titre": "Anyme : son bureau noyé sous les boules",
-    "description": "Anyme filme son bureau depuis sa piscine à boules : le clavier est quelque part là-dessous.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #streaming",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme setup",
-     "anyme boules",
-     "anyme bureau",
-     "anyme vlog"
-    ],
-    "firstComment": "Tu t'en sortirais comment avec un bureau rempli de boules ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtube",
-     "#streaming"
-    ]
-   },
-   "tiktok": {},
-   "source_fichier": "hF7X_U-_1W8_top2"
-  },
-  {
-   "num": 37,
-   "date": "2026-12-25",
-   "file": "clips/2026-12-25/enboucle_037.mp4",
-   "miniature": "clips/2026-12-25/enboucle_037.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "youtube_id": "-A1kjhoa2eQ",
-   "extrait": "top2 (vestiaire)",
-   "effet": "aucun",
-   "script": "Dans les vestiaires, ça parle chaussettes. / Moralité : dans ce vestiaire, il y a des chaussettes… et une pomme de terre.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtubeclips",
-    "#drole"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Dans les vestiaires, ça parle chaussettes.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubeclips #drole",
-   "youtube": {
-    "titre": "Anyme dans le vestiaire : ça parle chaussettes",
-    "description": "Dans les vestiaires, Anyme et ses potes parlent chaussettes, et une pomme de terre s'invite.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #drole",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "best of anyme",
-     "twitch français",
-     "streamer français",
-     "anyme vestiaire",
-     "anyme chaussettes",
-     "anyme circuit",
-     "anyme vlog"
-    ],
-    "firstComment": "Ça sent comment, chez toi, après le sport ?",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#drole"
-    ]
-   },
-   "tiktok": {},
-   "source_fichier": "-A1kjhoa2eQ_top2"
-  },
-  {
-   "num": 38,
-   "date": "2026-12-26",
-   "file": "clips/2026-12-26/enboucle_038.mp4",
-   "miniature": "clips/2026-12-26/enboucle_038.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Anyme embarque avec SuperCarMamie, sur circuit. Il annonce 72 degrés. / Moralité : quand Anyme présente, la météo exagère.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubevideos",
-    "#humours"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Sur circuit avec SuperCarMamie, Anyme annonce 72°C.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideos #humours",
-   "youtube": {
-    "titre": "Anyme annonce 72°C sur circuit… avec SuperCarMamie",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideos",
-     "#humours"
-    ],
-    "firstComment": "À la place de Mamie, tu aurais osé monter ?",
-    "zernio_post": "6b2f4d8182a7d52cf472b21d"
-   },
-   "tiktok": {},
-   "youtube_id": "U9uXPtl_A7I",
-   "extrait": "top1 (circuit, SuperCarMamie)",
-   "source_fichier": "U9uXPtl_A7I_top1",
-   "hook": "72 degrés. Avec Mamie."
-  },
-  {
-   "num": 41,
-   "date": "2026-12-26",
-   "file": "clips/2026-12-26/enboucle_041.mp4",
-   "miniature": "clips/2026-12-26/enboucle_041.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Cravate de Noël pour Anyme. Les messages de dons ont un avis. / Moralité : à Noël, même la cravate se fait vanner.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#twitchclips",
-    "#drole"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Une cravate de Noël, et le chat qui commente via les dons.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
-   "youtube": {
-    "titre": "Anyme met une cravate de Noël, le chat sort le cerf-volant",
-    "hashtags": [
-     "#anyme023",
-     "#twitchclips",
-     "#drole"
-    ],
-    "firstComment": "Quelle est la pire vanne que tu aurais lancée sur sa cravate ?",
-    "zernio_post": "6b2f4d9f324e60830dbfe3cb"
-   },
-   "tiktok": {},
-   "twitch_clip": "CuteNastyTapirSmoocherZ-Aqj1YUJNi2pX5CP7",
-   "extrait": "La cravate (19/12)",
-   "hook": "Une cravate. Le chat s'en mêle."
-  },
-  {
-   "num": 40,
-   "date": "2026-12-26",
-   "file": "clips/2026-12-26/enboucle_040.mp4",
-   "miniature": "clips/2026-12-26/enboucle_040.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Une pièce noyée sous les boules. Au programme : un cache-cache. / Moralité : en piscine à boules, tout le monde perd la boule.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtube",
-    "#fun"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "11 secondes pour se cacher dans la piscine à boules : les règles d'Anyme.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #fun",
-   "youtube": {
-    "titre": "Anyme : 11 secondes pour se cacher dans la piscine à boules",
-    "hashtags": [
-     "#anyme023",
-     "#youtube",
-     "#fun"
-    ],
-    "firstComment": "Où te serais-tu caché en 11 secondes ?",
-    "zernio_post": "6b2f4da2fee570807676a6df"
-   },
-   "tiktok": {},
-   "youtube_id": "hF7X_U-_1W8",
-   "extrait": "top3 (cache-cache, piscine à boules)",
-   "source_fichier": "hF7X_U-_1W8_top3",
-   "hook": "11 secondes pour se cacher"
-  },
-  {
-   "num": 42,
-   "date": "2026-12-26",
-   "file": "clips/2026-12-26/enboucle_042.mp4",
-   "miniature": "clips/2026-12-26/enboucle_042.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Casque de chantier, bleu de travail : Anyme est prêt. / Moralité : le casque protège la tête, pas la dignité.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#twitchlive",
-    "#streams"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Casque de chantier, bleu de travail… et Noël ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #streams",
-   "youtube": {
-    "titre": "Anyme en bleu de travail : « Comment ça, Noël ? »",
-    "hashtags": [
-     "#anyme023",
-     "#twitchlive",
-     "#streams"
-    ],
-    "firstComment": "Casque de chantier ou bonnet de Père Noël : lequel te va le mieux ?",
-    "zernio_post": "6b2f4da4324e60830dbfe3f7"
-   },
-   "tiktok": {},
-   "twitch_clip": "BlatantHelpfulGoshawkHassanChop-MHGQoam0Q-3gWaQn",
-   "extrait": "Anyme en mode chantier (22/12)",
-   "hook": "Chantier de Noël ?"
-  },
-  {
-   "num": 39,
-   "date": "2026-12-26",
-   "file": "clips/2026-12-26/enboucle_039.mp4",
-   "miniature": "clips/2026-12-26/enboucle_039.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Anyme s'est fait une barbe. Il demande l'avis de tout le monde. / Moralité : tout n'est que maquillage… même le charisme.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#twitchclips",
-    "#drole"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Il se trouve charismatique, mais tout n'est que maquillage.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
-   "youtube": {
-    "titre": "Anyme se trouve « charismatique de ouf »… avec sa barbe",
-    "hashtags": [
-     "#anyme023",
-     "#twitchclips",
-     "#drole"
-    ],
-    "firstComment": "Barbe ou pas barbe : tu lui donnes combien sur 10 ?",
-    "zernio_post": "6b2f4e340a8f59ad12f7a0a8"
-   },
-   "tiktok": {},
-   "twitch_clip": "ImpossibleRoundNewtJonCarnage-qz0___faLJxAzeaT",
-   "extrait": "Barbe (22/12)",
-   "hook": "Il se trouve charismatique."
-  },
-  {
-   "num": 43,
-   "date": "2026-12-27",
-   "file": "clips/2026-12-27/enboucle_043.mp4",
-   "miniature": "clips/2026-12-27/enboucle_043.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "On lui prête des voitures. Une est revenue rayée. Anyme s'explique. / Moralité : assis, le muret n'existe pas.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubevideo",
-    "#humour"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Voiture rayée, muret invisible… et des bruitages pour tout expliquer.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
-   "youtube": {
-    "titre": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideo",
-     "#humour"
-    ],
-    "firstComment": "Toi, tu aurais vu le muret en reculant ?",
-    "zernio_post": "6b309d3001c0174b67bb58b5"
-   },
-   "tiktok": {
-    "zernio_post": "6b309d4725f289c813b0efbe"
-   },
-   "extrait": "top1 (live Noël, voiture Cupra rayée)",
-   "hook": "Voiture prêtée. Retour : rayée.",
-   "youtube_id": "6_vLPrjErlw",
-   "duree": 39.0
-  },
-  {
-   "num": 44,
-   "date": "2026-12-27",
-   "file": "clips/2026-12-27/enboucle_044.mp4",
-   "miniature": "clips/2026-12-27/enboucle_044.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Ce soir, Anyme a un plan. Un plan de Noël. / Moralité : venus pour une fille, repartis avec une dinde.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#twitchstream",
-    "#fun"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Une dinde de Noël de 1m95… et un appât à clics assumé.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchstream #fun",
-   "youtube": {
-    "titre": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
-    "hashtags": [
-     "#anyme023",
-     "#twitchstream",
-     "#fun"
-    ],
-    "firstComment": "Tu serais venu pour la dinde ou pour le reste ?",
-    "zernio_post": "6b309d48ad96d8bada06c53a"
-   },
-   "tiktok": {
-    "zernio_post": "6b309d4bb7ff0e5f7f5f48d8"
-   },
-   "extrait": "Dinde de Noël géante (22/12)",
-   "hook": "Une dinde géante. Il rentre dedans ?",
-   "twitch_vod": 2966140973,
-   "offset": 543,
-   "twitch_clip": "(scène VOD 22/12 autour de 543 s, clip « MDRR » @543)",
-   "duree": 39.7
-  },
-  {
-   "num": 45,
-   "date": "2026-12-27",
-   "file": "clips/2026-12-27/enboucle_045.mp4",
-   "miniature": "clips/2026-12-27/enboucle_045.jpg",
-   "format": "raconte",
-   "rubrique": "RÉCIT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Anyme essaie des extincteurs dans son studio. Sauf que celui-ci est au CO2. / Moralité : éteindre le feu, facile. Respirer, moins.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubeclips",
-    "#streamers"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Il teste des extincteurs. Un seul est au CO2, et l'ambiance change.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #streamers",
-   "youtube": {
-    "titre": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#streamers"
-    ],
-    "firstComment": "À sa place, tu aurais ouvert la fenêtre avant ou après ?",
-    "zernio_post": "6b309d4ccc16781d976554b2"
-   },
-   "tiktok": {
-    "zernio_post": "6b309d4e7e6c63a3727e4f71"
-   },
-   "extrait": "top1 (live, extincteur au CO2)",
-   "hook": "Extincteur au CO2. Plus d'oxygène ?",
-   "youtube_id": "71egLhEpC2k",
-   "duree": 37.8
-  },
-  {
-   "num": 46,
-   "date": "2026-12-27",
-   "file": "clips/2026-12-27/enboucle_046.mp4",
-   "miniature": "clips/2026-12-27/enboucle_046.jpg",
-   "format": "raconte",
-   "rubrique": "LE CHAOS",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Anyme met l'ambiance chez lui, avec une machine à fumée. / Moralité : trop d'ambiance, plus de visibilité.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#twitchlive",
-    "#drole_videos"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Il met l'ambiance chez lui. La machine à fumée a pris le dessus.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #drole_videos",
-   "youtube": {
-    "titre": "Anyme et la machine à fumée : « On voit rien du tout »",
-    "hashtags": [
-     "#anyme023",
-     "#twitchlive",
-     "#drole_videos"
-    ],
-    "firstComment": "Tu aurais débranché la machine avant ou après avoir ouvert la fenêtre ?",
-    "zernio_post": "6b309d60b7ff0e5f7f5f493b"
-   },
-   "tiktok": {
-    "zernio_post": "6b309d62b7ff0e5f7f5f494a"
-   },
-   "extrait": "Machine à fumée (22/12)",
-   "hook": "Il met l'ambiance. Trop.",
-   "twitch_vod": 2966140973,
-   "offset": 411,
-   "twitch_clip": "DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
-   "duree": 39.1
-  },
-  {
-   "num": 47,
-   "date": "2026-12-27",
-   "file": "clips/2026-12-27/enboucle_047.mp4",
-   "miniature": "clips/2026-12-27/enboucle_047.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Un spectateur lui demande des nouvelles de sa dernière soirée. / Moralité : expulsé de la fête, mais très à l'aise.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtubevideos",
-    "#humours"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Il raconte sa dernière soirée… et ça ne s'est pas passé comme prévu.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideos #humours",
-   "youtube": {
-    "titre": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideos",
-     "#humours"
-    ],
-    "firstComment": "Div 1 ou div 2 : tu prends quoi ?",
-    "zernio_post": "6b309d6380add41a17f6ace4"
-   },
-   "tiktok": {
-    "zernio_post": "6b309d65b7ff0e5f7f5f4961"
-   },
-   "extrait": "top3 (live, dernière soirée / div 2)",
-   "hook": "Sa dernière soirée ? Expulsé.",
-   "youtube_id": "kZIFyDGYD7U",
-   "duree": 31.0
-  },
-  {
-   "num": 50,
-   "date": "2026-12-28",
-   "file": "clips/2026-12-28/enboucle_050.mp4",
-   "miniature": "clips/2026-12-28/enboucle_050.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Un sketch façon Retour vers le futur… et soudain, Anyme est en live. / Moralité : le futur, c'est un live sans préavis.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtube",
-    "#streams"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Un sketch façon Retour vers le futur, puis Anyme jure qu'il est bel et bien en live.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtube #streams",
-   "youtube": {
-    "titre": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
-    "hashtags": [
-     "#anyme023",
-     "#youtube",
-     "#streams"
-    ],
-    "firstComment": "Tu aurais deviné qu'il était déjà en live ?",
-    "zernio_post": "6b31f0d8cd9c9cb5e5d80444"
-   },
-   "tiktok": {
-    "zernio_post": "6b31f0d6548ebad0b1ca2400"
-   },
-   "extrait": "top1 (live, sketch Retour vers le futur puis « je suis en live »)",
-   "hook": "Doc, Marty… et le live.",
-   "duree": 46.6,
-   "youtube_id": "kZIFyDGYD7U"
-  },
-  {
-   "num": 49,
-   "date": "2026-12-28",
-   "file": "clips/2026-12-28/enboucle_049.mp4",
-   "miniature": "clips/2026-12-28/enboucle_049.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Réveillon de Noël. Anyme sort sa chanson. / Moralité : même sans foie gras, il met l'ambiance.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#twitchclips",
-    "#drolehumour"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Réveillon de Noël : Anyme sort sa chanson, et les paroles dérapent.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drolehumour",
-   "youtube": {
-    "titre": "Anyme et son chant de Noël : « Même pas de foie gras »",
-    "hashtags": [
-     "#anyme023",
-     "#twitchclips",
-     "#drolehumour"
-    ],
-    "firstComment": "Le meilleur couplet : le foie gras ou la piquette ?",
-    "zernio_post": "6b31f0ee47f71e274827e1ff"
-   },
-   "tiktok": {
-    "zernio_post": "6b31f0ea297c860759148f7f"
-   },
-   "extrait": "Chant de Noël parodique (24/12)",
-   "hook": "Chant de Noël. Paroles douteuses.",
-   "duree": 50.0,
-   "twitch_vod": 2967943559,
-   "offset": 9272,
-   "twitch_clip": "EnticingSlipperyAnteaterPupper-6JxPacOLy0wzGiJy"
-  },
-  {
-   "num": 52,
-   "date": "2026-12-28",
-   "file": "clips/2026-12-28/enboucle_052.mp4",
-   "miniature": "clips/2026-12-28/enboucle_052.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Anyme essaie ses chaussures de ski. / Moralité : débutant au ski, expert en cris.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtubevideo",
-    "#drole"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Chaussures de ski en magasin : Anyme n'a skié qu'une fois, avec sa mamie.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideo #drole",
-   "youtube": {
-    "titre": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideo",
-     "#drole"
-    ],
-    "firstComment": "Des chaussures de ski, ça t'a déjà serré autant que lui ?",
-    "zernio_post": "6b31f0f447f71e274827e22c"
-   },
-   "tiktok": {
-    "zernio_post": "6b31f0f247f71e274827e215"
-   },
-   "extrait": "top1 (vlog ski, chaussures de ski)",
-   "hook": "1 seule fois au ski. Avec mamie.",
-   "duree": 34.6,
-   "youtube_id": "0ez3Jxq6cCc"
-  },
-  {
-   "num": 51,
-   "date": "2026-12-28",
-   "file": "clips/2026-12-28/enboucle_051.mp4",
-   "miniature": "clips/2026-12-28/enboucle_051.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "On lui demande sa routine make-up. / Moralité : il nie la perruque. Pas le tuto.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubeclips",
-    "#fun"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Anyme répond à une question make-up… et nie en direct la perruque.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
-   "youtube": {
-    "titre": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#fun"
-    ],
-    "firstComment": "Perruque ou pas perruque : tu le crois ?",
-    "zernio_post": "6b31f233912d3045d0f404df"
-   },
-   "tiktok": {
-    "zernio_post": "6b31f230cd9c9cb5e5d80814"
-   },
-   "extrait": "top5 (live, tuto make-up / perruque)",
-   "hook": "Ses pores. Sa perruque. Son tuto.",
-   "duree": 36.8,
-   "youtube_id": "71egLhEpC2k"
-  },
-  {
-   "num": 53,
-   "date": "2026-12-28",
-   "file": "clips/2026-12-28/enboucle_053.mp4",
-   "miniature": "clips/2026-12-28/enboucle_053.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Dans le chat, un défi : un litre de Sprite sans roter. / Moralité : défi accepté. Chaise abandonnée.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#twitchstream",
-    "#streamers"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Un défi du chat : un litre de Sprite sans roter. Anyme se lance.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchstream #streamers",
-   "youtube": {
-    "titre": "Anyme et le défi du chat : un litre de Sprite sans roter",
-    "hashtags": [
-     "#anyme023",
-     "#twitchstream",
-     "#streamers"
-    ],
-    "firstComment": "Un litre de Sprite sans roter : tu tiendrais combien de temps ?",
-    "zernio_post": "6b31f4a17528c48453058017"
-   },
-   "tiktok": {
-    "zernio_post": "6b31f49f7528c4845305800c"
-   },
-   "extrait": "Défi Sprite sans roter (06/12)",
-   "hook": "1 litre de Sprite. Sans roter.",
-   "duree": 50.2,
-   "twitch_vod": 2951385947,
-   "offset": 839,
-   "twitch_clip": "LongPowerfulLatteChefFrank-zWF8K9aRUjrfCKui"
-  },
-  {
-   "num": 57,
-   "date": "2026-12-29",
-   "file": "clips/2026-12-29/enboucle_057.mp4",
-   "miniature": "clips/2026-12-29/enboucle_057.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Un coiffeur au Vietnam, la veille du départ. / Moralité : la confiance, c'est beau. Jusqu'au miroir.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubevideo",
-    "#humour"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Anyme chez le coiffeur au Vietnam, la veille de son départ. Confiance totale ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
-   "youtube": {
-    "titre": "Anyme se fait couper les cheveux la veille de son départ",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideo",
-     "#humour"
-    ],
-    "description": "Anyme chez le coiffeur au Vietnam, la veille de son départ. Confiance totale ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #humour",
-    "firstComment": "Tu ferais confiance à un coiffeur la veille d'un départ ?",
-    "zernio_post": "6b3347ca794ba2f1edad4a03"
-   },
-   "tiktok": {
-    "zernio_post": "6b33477ebc8fe5f576388a07"
-   },
-   "extrait": "top5 (vlog Vietnam, coiffeur la veille du départ)",
-   "hook": "Coupe de cheveux. Il part demain.",
-   "duree": 32.0,
-   "voix_off": "f57",
-   "youtube_id": "PSh4fBfX0KM"
-  },
-  {
-   "num": 54,
-   "date": "2026-12-29",
-   "file": "clips/2026-12-29/enboucle_054.mp4",
-   "miniature": "clips/2026-12-29/enboucle_054.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Un raccourci, et son live démarre tout seul. / Moralité : on ne s'excuse qu'auprès du chat.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#twitchclips",
-    "#drole"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Un faux geste, et le live d'Anyme démarre tout seul. Qui doit des excuses à qui ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
-   "youtube": {
-    "titre": "Anyme exige des excuses : son live est parti sans lui",
-    "hashtags": [
-     "#anyme023",
-     "#twitchclips",
-     "#drole"
-    ],
-    "description": "Un faux geste, et le live d'Anyme démarre tout seul. Qui doit des excuses à qui ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchclips #drole",
-    "firstComment": "Tu t'excuserais auprès du chat, toi aussi ?",
-    "zernio_post": "6b3347cb00195a651df5a728"
-   },
-   "tiktok": {
-    "zernio_post": "6b33477f00195a651df5a53f"
-   },
-   "extrait": "Live lancé par accident (VOD du 15/12)",
-   "hook": "Son live démarre. Sans lui.",
-   "duree": 49.0,
-   "voix_off": "a54,f54",
-   "twitch_vod": 2959722856,
-   "offset": 120,
-   "twitch_clip": "LovelyMildConsolePeanutButterJellyTime-TWblTeDhsTsnc417"
-  },
-  {
-   "num": 56,
-   "date": "2026-12-29",
-   "file": "clips/2026-12-29/enboucle_056.mp4",
-   "miniature": "clips/2026-12-29/enboucle_056.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Moralité : les chevaux ont des prénoms. Eux, la frousse.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubeclips",
-    "#fun"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Anyme et Pidi ont peur des chevaux. Direction le centre équestre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
-   "youtube": {
-    "titre": "Anyme a peur des chevaux… direction le centre équestre",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#fun"
-    ],
-    "description": "Anyme et Pidi ont peur des chevaux. Direction le centre équestre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #fun",
-    "firstComment": "Tu serais monté à cheval à sa place ?",
-    "zernio_post": "6b3347cc3e774c9f8c5aa093"
-   },
-   "tiktok": {
-    "zernio_post": "6b334780bc8fe5f576388a16"
-   },
-   "extrait": "top1 (vlog centre équestre, Anyme et Pidi)",
-   "hook": "Peur des chevaux. Ils y vont.",
-   "duree": 34.4,
-   "voix_off": "f56",
-   "youtube_id": "TlmYP8BspZs"
-  },
-  {
-   "num": 55,
-   "date": "2026-12-29",
-   "file": "clips/2026-12-29/enboucle_055.mp4",
-   "miniature": "clips/2026-12-29/enboucle_055.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Une boîte de hachis parmentier, une cuillère, et un blocage de longue date. / Moralité : ingrédients, sel, œuf… et regrets.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#twitchlive",
-    "#humour"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Anyme goûte un hachis parmentier en boîte. Le verdict ne tarde pas.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #humour",
-   "youtube": {
-    "titre": "Anyme goûte le hachis en boîte : « un truc de chat »",
-    "hashtags": [
-     "#anyme023",
-     "#twitchlive",
-     "#humour"
-    ],
-    "description": "Anyme goûte un hachis parmentier en boîte. Le verdict ne tarde pas.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchlive #humour",
-    "firstComment": "Hachis en boîte : tu goûterais, toi ?",
-    "zernio_post": "6b3347cdbc8fe5f576388b72"
-   },
-   "tiktok": {
-    "zernio_post": "6b334782bc8fe5f576388a1d"
-   },
-   "extrait": "Hachis parmentier en boîte (VOD du 06/12)",
-   "hook": "Hachis parmentier… ou Whiskas ?",
-   "duree": 44.0,
-   "voix_off": "a55,f55",
-   "twitch_vod": 2951385947,
-   "offset": 7271,
-   "twitch_clip": "DependableCoweringMosquitoMau5-B3xDto_xS_Mlfh3a"
-  },
-  {
-   "num": 58,
-   "date": "2026-12-30",
-   "file": "clips/2026-12-30/enboucle_058.mp4",
-   "miniature": "clips/2026-12-30/enboucle_058.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Au Vietnam, Anyme veut se faire tatouer. Problème : il ne sait pas quoi. / Moralité : un QR code vers rien, c'est déjà un projet.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtube",
-    "#drole"
-   ],
-   "creneau": "07:30",
-   "legende_tiktok": "Au Vietnam, Anyme veut un tatouage. Reste à savoir lequel.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #drole",
-   "youtube": {
-    "titre": "Anyme veut un tatouage… mais n'a AUCUNE idée",
-    "hashtags": [
-     "#anyme023",
-     "#youtube",
-     "#drole"
-    ],
-    "description": "Au Vietnam, Anyme veut un tatouage. Reste à savoir lequel.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #drole",
-    "firstComment": "Toi, tu te ferais tatouer quoi ?",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "clip anyme023",
-     "streamer anyme",
-     "twitch français",
-     "streamer français",
-     "anyme vietnam",
-     "anyme tatouage",
-     "tatouage vietnam",
-     "anyme vlog",
-     "best of anyme"
-    ],
-    "zernio_post": "6b349064166461702eceedcb"
-   },
-   "tiktok": {
-    "zernio_post": "6b34903ca8c811f0b07ed7bd"
-   },
-   "extrait": "top1 (vlog Vietnam, salon de tatouage)",
-   "hook": "Un tatouage ? Zéro idée.",
-   "duree": 31.6,
-   "voix_off": "a58,f58",
-   "youtube_id": "PSh4fBfX0KM"
-  },
-  {
-   "num": 59,
-   "date": "2026-12-30",
-   "file": "clips/2026-12-30/enboucle_059.mp4",
-   "miniature": "clips/2026-12-30/enboucle_059.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Anyme a noyé sa pièce sous des sacs de billes de polystyrène. / Moralité : les chats sont en sécurité. Lui, moins.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubevideos",
-    "#drolehumour"
-   ],
-   "creneau": "12:30",
-   "legende_tiktok": "Anyme, des sacs de polystyrène et une envie très étrange d'avoir mal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideos #drolehumour",
-   "youtube": {
-    "titre": "Anyme dans la piscine de polystyrène : « j'ai envie d'avoir mal »",
-    "hashtags": [
-     "#anyme023",
-     "#youtubevideos",
-     "#drolehumour"
-    ],
-    "description": "Anyme, des sacs de polystyrène et une envie très étrange d'avoir mal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #drolehumour",
-    "firstComment": "Tu te serais jeté dedans, toi ?",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "clip anyme023",
-     "streamer anyme",
-     "twitch français",
-     "streamer français",
-     "anyme polystyrène",
-     "piscine de polystyrène",
-     "anyme défi",
-     "moment drôle anyme",
-     "best of anyme"
-    ],
-    "zernio_post": "6b34906687795ebcaaa62b16"
-   },
-   "tiktok": {
-    "zernio_post": "6b349049166461702eceed18"
-   },
-   "extrait": "top1 (live, salle remplie de billes de polystyrène)",
-   "hook": "Il a mal. Il adore ça.",
-   "duree": 50.0,
-   "voix_off": "a59,f59",
-   "youtube_id": "QG5yHauQPkU"
-  },
-  {
-   "num": 60,
-   "date": "2026-12-30",
-   "file": "clips/2026-12-30/enboucle_060.mp4",
-   "miniature": "clips/2026-12-30/enboucle_060.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "youtube",
-   "effet": "aucun",
-   "script": "Au centre équestre, Anyme découvre le business des chevaux. / Moralité : adopter coûte moins cher que le pedigree.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubeclips",
-    "#streams"
-   ],
-   "creneau": "18:45",
-   "legende_tiktok": "Au centre équestre, Anyme parle business des chevaux et du prix d'un animal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubeclips #streams",
-   "youtube": {
-    "titre": "Anyme découvre le business des chevaux… 4 000 € l'animal",
-    "hashtags": [
-     "#anyme023",
-     "#youtubeclips",
-     "#streams"
-    ],
-    "description": "Au centre équestre, Anyme parle business des chevaux et du prix d'un animal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #streams",
-    "firstComment": "4 000 € pour un animal, tu paierais ?",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "clip anyme023",
-     "streamer anyme",
-     "twitch français",
-     "streamer français",
-     "anyme chevaux",
-     "centre équestre",
-     "business des chevaux",
-     "anyme vlog",
-     "best of anyme"
-    ],
-    "zernio_post": "6b349068166461702eceede1"
-   },
-   "tiktok": {
-    "zernio_post": "6b34904d87795ebcaaa62aa7"
-   },
-   "extrait": "top2 (vlog centre équestre, business des chevaux)",
-   "hook": "4 000 € l'animal. Normal ?",
-   "duree": 39.1,
-   "voix_off": "a60,f60",
-   "youtube_id": "TlmYP8BspZs"
-  },
-  {
-   "num": 61,
-   "date": "2026-12-30",
-   "file": "clips/2026-12-30/enboucle_061.mp4",
-   "miniature": "clips/2026-12-30/enboucle_061.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Le soir du réveillon, Anyme fait la raclette en live, avec sa deuxième famille : son chat. / Moralité : la raclette, c'est lourd. Surtout pour l'estomac.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#twitchstream",
-    "#humours"
-   ],
-   "creneau": "10:00",
-   "legende_tiktok": "Le soir du réveillon, Anyme annonce sa soirée : radio raclette, en live avec son chat.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchstream #humours",
-   "youtube": {
-    "titre": "Anyme fait le réveillon en live : « ce soir, radio raclette »",
-    "hashtags": [
-     "#anyme023",
-     "#twitchstream",
-     "#humours"
-    ],
-    "description": "Le soir du réveillon, Anyme annonce sa soirée : radio raclette, en live avec son chat.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchstream #humours",
-    "firstComment": "Ton réveillon, c'était raclette aussi ?",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "clip anyme023",
-     "streamer anyme",
-     "live anyme",
-     "twitch français",
-     "streamer français",
-     "clips twitch",
-     "anyme réveillon",
-     "radio raclette",
-     "raclette en live"
-    ],
-    "zernio_post": "6b3490657535297593994cf4"
-   },
-   "tiktok": {
-    "zernio_post": "6b3490487535297593994c4a"
-   },
-   "extrait": "Réveillon, radio raclette (VOD du 24/12)",
-   "hook": "Son réveillon, c'est vous.",
-   "duree": 39.9,
-   "voix_off": "a61,f61",
-   "twitch_vod": 2967943559,
-   "offset": 408,
-   "twitch_clip": "DependableReliableCocoaShadyLulu-A4wxy_NLSkghI3ML"
-  },
-  {
-   "num": 62,
-   "date": "2026-12-30",
-   "file": "clips/2026-12-30/enboucle_062.mp4",
-   "miniature": "clips/2026-12-30/enboucle_062.jpg",
-   "format": "raconte",
-   "rubrique": "LE MOMENT",
-   "source": "twitch",
-   "effet": "aucun",
-   "script": "Sur Twitch, Anyme joue l'agent immobilier et fait visiter un logement étudiant. / Moralité : à Paris, neuf mètres carrés valent un château.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#twitchclips",
-    "#fun"
-   ],
-   "creneau": "16:30",
-   "legende_tiktok": "Sur son live, Anyme joue l'agent immobilier et fait visiter un logement de 9 m².\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchclips #fun",
-   "youtube": {
-    "titre": "Anyme, agent immobilier : 9 m² à Paris pour 2 000 €",
-    "hashtags": [
-     "#anyme023",
-     "#twitchclips",
-     "#fun"
-    ],
-    "description": "Sur son live, Anyme joue l'agent immobilier et fait visiter un logement de 9 m².\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchclips #fun",
-    "firstComment": "Tu le prendrais, ce 9 m² ?",
-    "tags": [
-     "anyme",
-     "anyme023",
-     "anyme twitch",
-     "clip anyme",
-     "clip anyme023",
-     "streamer anyme",
-     "live anyme",
-     "twitch français",
-     "streamer français",
-     "clips twitch",
-     "anyme agent immobilier",
-     "logement étudiant",
-     "9 m2 Paris"
-    ],
-    "zernio_post": "6b3490677535297593994d03"
-   },
-   "tiktok": {
-    "zernio_post": "6b34904b7535297593994c55"
-   },
-   "extrait": "Agent immobilier 9 m² (VOD du 28/12)",
-   "hook": "9 m² à Paris. 2000 €.",
-   "duree": 42.9,
-   "voix_off": "a62,f62",
-   "twitch_vod": 2966140973,
-   "offset": 10283,
-   "twitch_clip": "AmazingChillyPeppermintBigBrother-BjBq-CQT18dLzt1e"
-  },
-  {
-   "num": 64,
-   "date": "2026-12-31",
-   "file": "clips/2026-12-31/enboucle_064.mp4",
-   "miniature": "clips/2026-12-31/enboucle_064.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "5Xw3sGfjUUs",
-   "extrait": "top5 (catch, Anyme aux cheveux roses)",
-   "duree": 34.92,
-   "effet": "aucun",
-   "hook": "Faux muscles. Vrai ring.",
-   "titre": "Anyme au catch : faux muscles, vrai ring",
-   "voix_off": "Anyme découvre le catch, avec un faux torse et des cheveux roses.",
-   "moralite": "Moralité : torse en mousse, énergie de champion.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubevideo",
-    "#fun"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#youtubevideo",
-    "#fun"
-   ],
-   "creneau": "10:00",
-   "tiktok": {
-    "zernio_post": "6b35e4cfc6d6b140f640d65a",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b35e4d1c6d6b140f640d65f",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 65,
-   "date": "2026-12-31",
-   "file": "clips/2026-12-31/enboucle_065.mp4",
-   "miniature": "clips/2026-12-31/enboucle_065.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "71egLhEpC2k",
-   "extrait": "top4 (live, première clim, kaizen)",
-   "duree": 38.57,
-   "effet": "aucun",
-   "hook": "Il n'a jamais eu de clim.",
-   "titre": "Anyme et sa première clim : « c'est kaizen ici »",
-   "voix_off": "Nouvel appartement pour Anyme. Et première découverte : la clim.",
-   "moralite": "Moralité : kaizen d'abord, télécommande ensuite.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#youtubeclips",
-    "#streams"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#youtubeclips",
-    "#streams"
-   ],
-   "creneau": "12:30",
-   "tiktok": {
-    "zernio_post": "6b35e4d1f2a9b4eb37ccc0d2",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b35e4d39d1a19a2924ba7ea",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 67,
-   "date": "2026-12-31",
-   "file": "clips/2026-12-31/enboucle_067.mp4",
-   "miniature": "clips/2026-12-31/enboucle_067.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "QG5yHauQPkU",
-   "extrait": "top2 (live, polystyrène, le souffleur)",
-   "duree": 37.74,
-   "effet": "aucun",
-   "hook": "10 sacs. Puis le souffleur.",
-   "titre": "Anyme : dix sacs de polystyrène… puis le souffleur",
-   "voix_off": "Dix sacs de polystyrène dans le salon. Et Anyme veut sortir le souffleur.",
-   "moralite": "Moralité : chez lui, il neige en intérieur.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubevideos",
-    "#drolehumour"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#youtubevideos",
-    "#drolehumour"
-   ],
-   "creneau": "16:30",
-   "tiktok": {
-    "zernio_post": "6b35e4d39d1a19a2924ba7f6",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b35e4d5c6d6b140f640d679",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 68,
-   "date": "2026-12-31",
-   "file": "clips/2026-12-31/enboucle_068.mp4",
-   "miniature": "clips/2026-12-31/enboucle_068.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "twitch",
-   "twitch_vod": "2956942245",
-   "offset": 1808,
-   "twitch_clip": "TameCrispyPepperTheTarFu-tFUwZfO5pimTr5Go",
-   "duree": 44.84,
-   "effet": "aucun",
-   "hook": "Il a promis un poker face.",
-   "titre": "Anyme jure un poker face… sur son premier manège",
-   "voix_off": "Il avait promis un poker face sur chaque manège. Première attraction.",
-   "moralite": "Moralité : poker face, c'est jusqu'au démarrage.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#twitchstream",
-    "#drolehumour"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#twitchstream",
-    "#drolehumour"
-   ],
-   "creneau": "07:30",
-   "tiktok": {
-    "zernio_post": "6b35e4ccaf238bbe3a30b707",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b35e4ceaf238bbe3a30b70e",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 69,
-   "date": "2027-01-01",
-   "file": "clips/2027-01-01/enboucle_069.mp4",
-   "miniature": "clips/2027-01-01/enboucle_069.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "twitch",
-   "twitch_vod": "2967943559",
-   "offset": 21883,
-   "twitch_clip": "Anyme fin de live 25/12 (VOD du 24/12)",
-   "duree": 53.43,
-   "effet": "aucun",
-   "hook": "Année magnifique. Pas encore fier.",
-   "titre": "Anyme dit adieu à 2026… « je suis pas encore fier »",
-   "voix_off": "Dernier live de l'année. Anyme dit merci à tout le monde.",
-   "moralite": "Moralité : content de 2026. Pas encore fier.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#twitchlive",
-    "#streamers"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#twitchlive",
-    "#streamers"
-   ],
-   "creneau": "07:30",
-   "tiktok": {
-    "zernio_post": "6b37317a56d8bf102cd971fa",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b37319f56d8bf102cd972a1",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 70,
-   "date": "2027-01-01",
-   "file": "clips/2027-01-01/enboucle_070.mp4",
-   "miniature": "clips/2027-01-01/enboucle_070.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "71egLhEpC2k",
-   "extrait": "top6 (live, un million d'heures = 114 ans)",
-   "duree": 37.99,
-   "effet": "aucun",
-   "hook": "Un million d'heures de live ?",
-   "titre": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
-   "voix_off": "Twitch efface les vieux lives. Anyme fait le calcul, et ça ne colle pas.",
-   "moralite": "Moralité : un million d'heures. Même lui n'y croit pas.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubeclips",
-    "#humours"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#youtubeclips",
-    "#humours"
-   ],
-   "creneau": "10:00",
-   "tiktok": {
-    "zernio_post": "6b37318a56d8bf102cd97231",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b3731a056d8bf102cd972ad",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 71,
-   "date": "2027-01-01",
-   "file": "clips/2027-01-01/enboucle_071.mp4",
-   "miniature": "clips/2027-01-01/enboucle_071.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "twitch",
-   "twitch_vod": "2963380811",
-   "offset": 2413,
-   "twitch_clip": "FiveAnymeFou (clip 'anyme fou')",
-   "duree": 46.07,
-   "effet": "aucun",
-   "hook": "Dans 3 mois, une machine.",
-   "titre": "Anyme se met au sport : « dans trois mois, je suis une machine »",
-   "voix_off": "Anyme vient de se mettre au sport. Et il a déjà un pronostic.",
-   "moralite": "Moralité : le cardio est une option. Le pronostic, non.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymecore",
-    "#twitchclips",
-    "#fun"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#twitchclips",
-    "#fun"
-   ],
-   "creneau": "12:30",
-   "tiktok": {
-    "zernio_post": "6b37318b82c69e796df9eddd",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b3731a156d8bf102cd972b4",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 72,
-   "date": "2027-01-01",
-   "file": "clips/2027-01-01/enboucle_072.mp4",
-   "miniature": "clips/2027-01-01/enboucle_072.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "0ez3Jxq6cCc",
-   "extrait": "top4 (ski, pizza, procès de la poudreuse)",
-   "duree": 37.43,
-   "effet": "aucun",
-   "hook": "Bloqué 1 h. À cause de lui.",
-   "titre": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
-   "voix_off": "Retour du ski, pause pizza. Et déjà, le procès de la poudreuse.",
-   "moralite": "Moralité : en montagne, tout le monde skie mieux que les autres.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymeedit",
-    "#youtubevideos",
-    "#drole"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#youtubevideos",
-    "#drole"
-   ],
-   "creneau": "16:30",
-   "tiktok": {
-    "zernio_post": "6b37318dcdefdbf55d5460ca",
-    "statut": "scheduled",
-    "draft": false
-   },
-   "youtube": {
-    "zernio_post": "6b3731a3cdefdbf55d54612b",
-    "statut": "scheduled"
-   }
-  },
-  {
-   "num": 73,
-   "date": "2027-01-01",
-   "file": "clips/2027-01-01/enboucle_073.mp4",
-   "miniature": "clips/2027-01-01/enboucle_073.jpg",
-   "rubrique": "LE MOMENT",
-   "format": "raconte",
-   "source": "youtube",
-   "youtube_id": "TlmYP8BspZs",
-   "extrait": "top5 (centre équestre, Anyme et le cheval)",
-   "duree": 34.84,
-   "effet": "aucun",
-   "hook": "Jamais monté. Déjà étalon.",
-   "titre": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
-   "voix_off": "Centre équestre. Anyme n'a jamais monté à cheval. Ça ne l'empêche pas de se vanter.",
-   "moralite": "Moralité : grand étalon, jusqu'à ce que le cheval bouge.",
-   "hashtags": [
-    "#anyme023",
-    "#anyme",
-    "#anymesvideos",
-    "#youtubevideo",
-    "#drolehumour"
-   ],
-   "hashtags_youtube": [
-    "#anyme023",
-    "#youtubevideo",
-    "#drolehumour"
-   ],
-   "creneau": "18:45"
-  }
- ]
+  "next_num": 74,
+  "clips": [
+    {
+      "num": 1,
+      "date": "2026-12-18",
+      "file": "clips/2026-12-18/enboucle_001.mp4",
+      "rubrique": "LE MOMENT",
+      "twitch_clip": "DiligentScaryTruffleSSSsss-jcj_qQseObqdgXIr",
+      "effet": "sticker:choque",
+      "format": "devine",
+      "tiktok": {
+        "erreur_publication_directe": "6b255adb87084dfc78527dcd",
+        "brouillon": "6b2566bc75278eaee4866dae"
+      },
+      "youtube": {
+        "zernio_post": "6b255adfbd279bb89f8607f9",
+        "publie": "2026-12-18T17:35"
+      },
+      "test_bout_en_bout": true
+    },
+    {
+      "num": 2,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_002.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "twitch_clip": "TallPolishedRutabagaPupper-QYSxy0kbKMmzfvhB",
+      "effet": "aucun",
+      "script": "Dans GTA 6, des agents tiennent un furry en joue. Anyme regarde la scène. / Moralité : dans GTA 6, il a choisi son camp. Celui du furry.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#gtarp",
+        "#twitchfr",
+        "#humourtwitch"
+      ],
+      "creneau": "12:30",
+      "tiktok": {
+        "brouillon": "6b2642a29b849cb855e658f9",
+        "creneau_conseille": "12:30"
+      },
+      "youtube": {
+        "zernio_post": "6b2642db29daefbdf8297e39",
+        "programme": "2026-12-19T12:30+01:00",
+        "titre": "Anyme sauve un furry dans GTA 6"
+      },
+      "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
+    },
+    {
+      "num": 3,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_003.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "twitch_clip": "AlertTastyAlligatorKreygasm-zqWW5O8qfwrWwaQk",
+      "effet": "sticker:mort_de_rire",
+      "script": "Anyme fait défiler les sapins de Noël envoyés par sa communauté. Puis il tombe sur cette vidéo. / Il cherchait le plus beau sapin. Il a trouvé le plus drôle.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#fourire",
+        "#momentdrole"
+      ],
+      "creneau": "15:30",
+      "tiktok": {
+        "brouillon": "6b2642b3150e48749af6b8b0",
+        "creneau_conseille": "15:30"
+      },
+      "youtube": {
+        "zernio_post": "6b2642dc3b38898d7bbf664a",
+        "programme": "2026-12-19T15:30+01:00",
+        "titre": "Anyme craque devant le sapin d'un viewer"
+      },
+      "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
+    },
+    {
+      "num": 4,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_004.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "twitch_clip": "RepleteEmpathicClipsmomCoolStoryBob-3KT6Y2O20BUpTqCR",
+      "effet": "aucun",
+      "script": "Son live s'est lancé alors qu'il n'avait rien prévu. Anyme désigne le coupable : son caméraman. / Moralité : il n'y a pas de live ce soir. Enfin… presque.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#twitchfr",
+        "#humourtwitch",
+        "#momentdrole"
+      ],
+      "creneau": "18:30",
+      "tiktok": {
+        "brouillon": "6b2642b62274c15748c0c794",
+        "creneau_conseille": "18:30"
+      },
+      "youtube": {
+        "zernio_post": "6b2642dc2274c15748c0c841",
+        "programme": "2026-12-19T18:30+01:00",
+        "titre": "Anyme exige des excuses de son caméraman"
+      },
+      "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
+    },
+    {
+      "num": 5,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_005.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "twitch_clip": "GlamorousViscousLatteCoolCat-QOTalf4vdUS-2vxd",
+      "effet": "sticker:suspect",
+      "script": "Anyme roule tranquillement dans GTA 6. Puis une passante croise sa portière. / Il s'excuse en anglais, puis en français… puis plus du tout. / Pour lui, c'était de l'autodéfense.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#gtarp",
+        "#clipsdetwitch",
+        "#wtf"
+      ],
+      "creneau": "20:30",
+      "tiktok": {
+        "brouillon": "6b2642bb29daefbdf8297dbd",
+        "creneau_conseille": "20:30"
+      },
+      "youtube": {
+        "zernio_post": "6b2642dc2274c15748c0c847",
+        "programme": "2026-12-19T20:30+01:00",
+        "titre": "Anyme et le coup de portière dans GTA 6"
+      },
+      "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
+    },
+    {
+      "num": 6,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_006.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "twitch_clip": "WrongYawningGnatResidentSleeper-iF5fNXYFDBAXD6mc",
+      "effet": "aucun",
+      "script": "Dans GTA 6, Anyme fuit la police. Avec le furry qu'il vient de sauver. / Il voulait sauver un furry. Il a trouvé toute la famille.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#gtarp",
+        "#insolite",
+        "#momentinsolite"
+      ],
+      "creneau": "22:30",
+      "tiktok": {
+        "brouillon": "6b2642bfb8c590105b526ea9",
+        "creneau_conseille": "22:30"
+      },
+      "youtube": {
+        "zernio_post": "6b2642dd2274c15748c0c850",
+        "programme": "2026-12-19T22:30+01:00",
+        "titre": "Anyme découvre un groupe de furries dans GTA 6"
+      },
+      "statut": "SUPPRIMÉ le 19/12 par Mathieu (mauvais choix : gameplay GTA, Anyme invisible, pas drôle) — ne jamais réutiliser comme modèle"
+    },
+    {
+      "num": 7,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_007.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "vyGfXk6LN4A",
+      "extrait": "top3 (24,8 s → 66,6 s)",
+      "titre_source": "MEETING MY NEW GIRLFRIEND (MARTINIQUE VLOG)",
+      "effet": "aucun",
+      "voix_off": [
+        "En Martinique, Anyme croise des gars du coin… et une voix lui dit quelque chose.",
+        "Le gars dont il écoute les sons… était juste devant lui.",
+        "Moralité : en Martinique, la star… c'était pas lui."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#vlog",
+        "#martinique",
+        "#fourire"
+      ],
+      "creneau": "2026-12-19 16:30",
+      "valide_par": "Mathieu (19/12, 11:03)",
+      "tiktok": {
+        "mode": "publié à la main par Mathieu (limite de brouillons TikTok)"
+      },
+      "youtube": {
+        "zernio_post": "6b265e2b1535b61adb67f5f3",
+        "programme": "2026-12-19 16:30",
+        "miniature": "clips/2026-12-19/miniature_007.jpg"
+      }
+    },
+    {
+      "num": 8,
+      "date": "2026-12-19",
+      "file": "clips/2026-12-19/enboucle_008.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "XJlNGwZiX8E",
+      "extrait": "top2 (34,6 s → 77,2 s)",
+      "titre_source": "ANYME ASTERIX PARK (Anyme TV)",
+      "effet": "aucun",
+      "voix_off": [
+        "Parc Astérix, première attraction. Anyme a l'air très confiant.",
+        "Spoiler : c'était pas pour les petits.",
+        "Moralité : à Astérix… c'est le manège qui a gagné."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#parcasterix",
+        "#leaelui",
+        "#fourire"
+      ],
+      "creneau": "2026-12-19 18:45",
+      "valide_par": "Mathieu (19/12, 11:29)",
+      "tiktok": {
+        "mode": "publié à la main par Mathieu (limite de brouillons TikTok)"
+      },
+      "youtube": {
+        "zernio_post": "6b265e2c9bf2a6d238beec4d",
+        "programme": "2026-12-19 18:45",
+        "miniature": "clips/2026-12-19/miniature_008.jpg"
+      }
+    },
+    {
+      "num": 9,
+      "date": "2026-12-20",
+      "file": "clips/2026-12-20/enboucle_009.mp4",
+      "format": "raconte",
+      "source": "twitch",
+      "twitch_clip": "AffluentHilariousBaguetteCharlieBitMe-KsnFxJxHaEF3ufov",
+      "extrait": "0 → 28,4 s (live du 13/12)",
+      "effet": "aucun",
+      "voix_off": [
+        "Anyme en costard, version présentateur télé. Et ce soir, il est sans pitié.",
+        "Puis arrive un don. Un abonné qui fait des clips… sur Anyme.",
+        "Moralité : nous aussi, on fait des clips sur Anyme… mais on n'a rien demandé."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#twitchfr",
+        "#humourtwitch",
+        "#momentdrole"
+      ],
+      "creneau_conseille": "2026-12-20 12:30",
+      "miniature": "clips/2026-12-20/miniature_009.jpg",
+      "tiktok": {
+        "zernio_post": "6b2759fba1f39ef3250b59cd",
+        "statut": "refusé (Spam_risk_too_many_pending_share), import manuel"
+      },
+      "youtube": {
+        "zernio_post": "6b275a0969d908793934f18f",
+        "video_id": "kCaka0tfCq0",
+        "visibilite": "privée",
+        "titre": "Anyme refuse de reposter les clips d'un abonné en plein live"
+      }
+    },
+    {
+      "num": 10,
+      "date": "2026-12-20",
+      "file": "clips/2026-12-20/enboucle_010.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "icV7iDMhRi4",
+      "extrait": "top1 (17,6 s → 70,4 s)",
+      "titre_source": "JE DÉCOUVRE UNE ILE INCROYABLE ! (VLOG A LA RÉUNION)",
+      "effet": "aucun",
+      "voix_off": [
+        "À La Réunion, on lui sert un plat créole… à manger avec les mains.",
+        "Moralité : meilleur plat de sa vie… c'est aussi le seul qu'il a goûté."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#vlog",
+        "#lareunion",
+        "#cuisinecreole"
+      ],
+      "creneau_conseille": "2026-12-20 16:30",
+      "miniature": "clips/2026-12-20/miniature_010.jpg",
+      "fait_par": "session manuelle (rattrapage 20/12)",
+      "tiktok": {
+        "zernio_post": "6b27ade689e49b8c9d6e7d91",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b27adcc7be644376f1d596f",
+        "video_id": "MXw0JrA1dLU",
+        "visibilite": "privée"
+      }
+    },
+    {
+      "num": 11,
+      "date": "2026-12-20",
+      "file": "clips/2026-12-20/enboucle_011.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "icV7iDMhRi4",
+      "extrait": "top3 (44,6 s → 84,3 s)",
+      "titre_source": "JE DÉCOUVRE UNE ILE INCROYABLE ! (VLOG A LA RÉUNION)",
+      "effet": "aucun",
+      "voix_off": [
+        "À La Réunion, on lui met une canne à pêche dans les mains. Petit problème : il n'a jamais pêché.",
+        "Moralité : premier poisson de sa vie… et il en est dégoûté."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#vlog",
+        "#lareunion",
+        "#peche"
+      ],
+      "creneau_conseille": "2026-12-20 18:45",
+      "miniature": "clips/2026-12-20/miniature_011.jpg",
+      "fait_par": "session manuelle (rattrapage 20/12)",
+      "tiktok": {
+        "zernio_post": "6b27adeeb13cec2bb7b6b169",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b27add829a26486a1494ca8",
+        "video_id": "ym5H3jGizZE",
+        "visibilite": "privée"
+      }
+    },
+    {
+      "num": 12,
+      "date": "2026-12-21",
+      "file": "clips/2026-12-21/enboucle_012.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "sW8dPpSoexg",
+      "extrait": "top1 (parc aquatique, toboggans)",
+      "titre_source": "Vlog parc aquatique d'Anyme",
+      "effet": "aucun",
+      "voix_off": [
+        "Dans un parc aquatique, Anyme se prépare à tester les toboggans.",
+        "Moralité : la pente était plus grande que lui."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#vlog",
+        "#toboggan"
+      ],
+      "creneau_conseille": "2026-12-21 10:00",
+      "miniature": "clips/2026-12-21/miniature_012.jpg",
+      "legende_tiktok": "Premier toboggan, première pente… et Anyme n'était pas prêt 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #vlog #toboggan",
+      "fait_par": "tâche planifiée 21/12",
+      "tiktok": {
+        "zernio_post": "6b28af2359958d59edbada9b",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b28af0aeb5060cde8faaee9",
+        "visibilite": "publique programmée",
+        "programme": "2026-12-21 10:00"
+      }
+    },
+    {
+      "num": 13,
+      "date": "2026-12-21",
+      "file": "clips/2026-12-21/enboucle_013.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "sW8dPpSoexg",
+      "extrait": "top3 (en haut du toboggan)",
+      "titre_source": "Vlog parc aquatique d'Anyme",
+      "effet": "aucun",
+      "voix_off": [
+        "En haut d'un toboggan, Anyme n'a pas l'air rassuré.",
+        "Moralité : à quatorze mètres de haut, personne n'est rassuré."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#vlog",
+        "#toboggan"
+      ],
+      "creneau_conseille": "2026-12-21 16:30",
+      "miniature": "clips/2026-12-21/miniature_013.jpg",
+      "legende_tiktok": "À quatorze mètres de haut, Anyme n'est pas du tout rassuré 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #vlog #toboggan",
+      "fait_par": "tâche planifiée 21/12",
+      "tiktok": {
+        "zernio_post": "6b28af2c725bafb0386cc6f6",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b28af0da2d8d651e2249fb7",
+        "visibilite": "publique programmée",
+        "programme": "2026-12-21 16:30"
+      }
+    },
+    {
+      "num": 14,
+      "date": "2026-12-21",
+      "file": "clips/2026-12-21/enboucle_014.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "XJlNGwZiX8E",
+      "extrait": "top3 (attraction de nuit)",
+      "titre_source": "Anyme TV au Parc Astérix",
+      "effet": "aucun",
+      "voix_off": [
+        "Parc Astérix, de nuit. Anyme monte dans une attraction, et il a déjà peur.",
+        "Moralité : il avait raison d'avoir peur… de tout."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#parcasterix",
+        "#reaction"
+      ],
+      "creneau_conseille": "2026-12-21 18:45",
+      "miniature": "clips/2026-12-21/miniature_014.jpg",
+      "legende_tiktok": "Siège trempé, attraction qui bouge : Anyme a peur de tout 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #parcasterix #reaction",
+      "fait_par": "tâche planifiée 21/12",
+      "tiktok": {
+        "zernio_post": "6b28af30eb5060cde8faafa9",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b28af0eeb5060cde8faaefe",
+        "visibilite": "publique programmée",
+        "programme": "2026-12-21 18:45"
+      }
+    },
+    {
+      "num": 15,
+      "date": "2026-12-21",
+      "file": "clips/2026-12-21/enboucle_015.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "fTJ90DUgtSU",
+      "extrait": "top4 (Live Explosif, bras de fer + fin)",
+      "titre_source": "Le Live Explosif d'Anyme (collaboration)",
+      "effet": "aucun",
+      "voix_off": [
+        "Au Live Explosif, Anyme se lance dans un bras de fer.",
+        "Moralité : il connaît très bien le produit… enfin, il le dit."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#liveexplosif",
+        "#humourtwitch"
+      ],
+      "creneau_conseille": "2026-12-21 07:30",
+      "miniature": "clips/2026-12-21/miniature_015.jpg",
+      "legende_tiktok": "Un bras de fer, de la peinture partout et un Anyme qui connaît « très bien le produit » 😭\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #liveexplosif #humourtwitch",
+      "fait_par": "tâche planifiée 21/12",
+      "tiktok": {
+        "zernio_post": "6b28af1e339bb63dc9ff93e2",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b28aef0eb5060cde8faae16",
+        "visibilite": "publique programmée",
+        "programme": "2026-12-21 07:30"
+      }
+    },
+    {
+      "num": 16,
+      "date": "2026-12-21",
+      "file": "clips/2026-12-21/enboucle_016.mp4",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "XJlNGwZiX8E",
+      "extrait": "top1 (Parc Astérix de nuit, déguisement)",
+      "titre_source": "Anyme TV au Parc Astérix",
+      "effet": "aucun",
+      "voix_off": [
+        "Parc Astérix, la nuit. Anyme part chercher son invitée, déguisé façon Astérix.",
+        "Moralité : il a une moustache… et aucune idée d'où il va."
+      ],
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#parcasterix",
+        "#insolite"
+      ],
+      "creneau_conseille": "2026-12-21 12:30",
+      "miniature": "clips/2026-12-21/miniature_016.jpg",
+      "legende_tiktok": "Déguisé façon Astérix, Anyme traverse le parc de nuit… sans savoir où il va 💀\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #parcasterix #insolite",
+      "fait_par": "tâche planifiée 21/12",
+      "tiktok": {
+        "zernio_post": "6b28af28725bafb0386cc6e8",
+        "statut": "brouillon envoyé"
+      },
+      "youtube": {
+        "zernio_post": "6b28af0ba2d8d651e2249fad",
+        "visibilite": "publique programmée",
+        "programme": "2026-12-21 12:30"
+      }
+    },
+    {
+      "num": 17,
+      "date": "2026-12-22",
+      "file": "clips/2026-12-22/enboucle_017.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "c6W0FHkRujQ",
+      "extrait": "top1",
+      "effet": "aucun",
+      "script": "Anyme a failli rater son avion. / Moralité : dans un avion, personne ne sait ce qu'est un streamer.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#insolite",
+        "#momentdrole",
+        "#twitchfr"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Course contre la montre à l'aéroport, puis la question qui tue dans l'avion.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #insolite #momentdrole #twitchfr",
+      "youtube": {
+        "titre": "Anyme a failli rater son avion (et personne ne sait ce qu'est un streamer)",
+        "description": "Course à l'aéroport, puis la question qui fâche dans l'avion : « Vous êtes un groupe de musique ? »\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "aéroport",
+          "avion",
+          "vlog",
+          "streamers",
+          "youtubeur"
+        ],
+        "first_comment": "Dans l'avion, quelqu'un lui demande s'il est dans un groupe de musique. À ton avis, c'est quoi la meilleure réponse ?"
+      }
+    },
+    {
+      "num": 18,
+      "date": "2026-12-22",
+      "file": "clips/2026-12-22/enboucle_018.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "U9uXPtl_A7I",
+      "extrait": "top4",
+      "effet": "aucun",
+      "script": "Le défi : perdre le moins d'affaires possible sur la piste. Avec Mamie. / Moralité : en voiture avec Mamie, on s'accroche.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#humourtwitch",
+        "#foudire",
+        "#twitchfr"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Défi circuit avec Mamie : le fou rire d'Anyme vaut le détour.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #humourtwitch #foudire #twitchfr",
+      "youtube": {
+        "titre": "Anyme et Mamie en voiture sur circuit : on s'accroche",
+        "description": "Défi circuit avec SuperCarMamie : Anyme au volant, fou rire et portière.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "supercarmamie",
+          "circuit",
+          "défi voiture",
+          "fou rire"
+        ],
+        "first_comment": "Tu aurais osé monter en voiture avec Mamie ?"
+      }
+    },
+    {
+      "num": 19,
+      "date": "2026-12-22",
+      "file": "clips/2026-12-22/enboucle_019.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "c6W0FHkRujQ",
+      "extrait": "top5",
+      "effet": "aucun",
+      "script": "Chez MrBeast, Anyme sort son plus beau tour de cartes. / Moralité : il a dit je suis un magicien… et l'autre n'a rien compris.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#mrbeast",
+        "#tourdemagie",
+        "#momentdrole"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Anyme se prend pour un magicien chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #tourdemagie #momentdrole",
+      "youtube": {
+        "titre": "Anyme sort un tour de cartes chez MrBeast",
+        "description": "Anyme se prend pour un magicien en plein tournage chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "mrbeast",
+          "tour de magie",
+          "tour de cartes",
+          "vlog"
+        ],
+        "first_comment": "Tu as trouvé le tour de magie ?"
+      }
+    },
+    {
+      "num": 20,
+      "date": "2026-12-22",
+      "file": "clips/2026-12-22/enboucle_020.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "U9uXPtl_A7I",
+      "extrait": "top5",
+      "effet": "aucun",
+      "script": "Anyme prend le volant, Mamie à côté. / Moralité : Mamie était prête. Anyme, moins sûr.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#humourtwitch",
+        "#supercarmamie",
+        "#twitchfr"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "« T'es prête pour ma vie ? » Mamie a dit oui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #humourtwitch #supercarmamie #twitchfr",
+      "youtube": {
+        "titre": "Anyme au volant avec Mamie : « T'es prête pour ma vie ? »",
+        "description": "Mamie monte à côté d'Anyme dans une cabriolet sur circuit. Elle a dit oui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "supercarmamie",
+          "circuit",
+          "cabriolet",
+          "drift"
+        ],
+        "first_comment": "À sa place, tu aurais dit oui ?"
+      }
+    },
+    {
+      "num": 21,
+      "date": "2026-12-22",
+      "file": "clips/2026-12-22/enboucle_021.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "sW8dPpSoexg",
+      "extrait": "top2",
+      "effet": "aucun",
+      "script": "Au Gliss Park, Anyme fait la tournée des toboggans. / Moralité : au Gliss Park, mieux vaut passer aux toilettes avant.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#glisspark",
+        "#momentdrole",
+        "#twitchfr"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Au Gliss Park, certaines envies ne peuvent pas attendre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #glisspark #momentdrole #twitchfr",
+      "youtube": {
+        "titre": "Anyme au Gliss Park : l'envie pressante",
+        "description": "Au Gliss Park, entre deux toboggans, une envie qui ne peut pas attendre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "gliss park",
+          "toboggans",
+          "parc aquatique",
+          "vlog"
+        ],
+        "first_comment": "Ça t'est déjà arrivé en pleine file d'attente ?"
+      }
+    },
+    {
+      "num": 22,
+      "date": "2026-12-23",
+      "file": "clips/2026-12-23/enboucle_022.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "K2NgsXz_8Hs",
+      "extrait": "top1",
+      "effet": "aucun",
+      "script": "Au Vietnam, un chauffeur de moto lui fait visiter la ville. / Moralité : au Vietnam, la plus belle visite… c'est la poste.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#insolite",
+        "#vietnam",
+        "#momentdrole"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Un chauffeur de moto, une visite guidée du Vietnam… qui finit à la poste.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #insolite #vietnam #momentdrole",
+      "youtube": {
+        "titre": "Anyme visite le Vietnam avec un chauffeur de moto… jusqu'à la poste",
+        "description": "Un chauffeur de moto fait visiter la ville à Anyme au Vietnam, et la visite se termine à la poste.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #Insolite",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vietnam",
+          "chauffeur de moto",
+          "visite guidée",
+          "bureau de poste",
+          "vlog anyme"
+        ],
+        "firstComment": "Toi, tu aurais fini la visite à la poste ?",
+        "hashtags": [
+          "#Anyme023",
+          "#Anyme",
+          "#Insolite"
+        ]
+      }
+    },
+    {
+      "num": 23,
+      "date": "2026-12-23",
+      "file": "clips/2026-12-23/enboucle_023.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "K2NgsXz_8Hs",
+      "extrait": "top5",
+      "effet": "aucun",
+      "script": "Au Vietnam, Anyme cherche un cadeau pour un ami. / Moralité : l'ami en question, c'était lui.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#momentdrole",
+        "#humourtwitch",
+        "#mickey"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Il cherche un cadeau pour un pote… et c'est pour lui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #momentdrole #humourtwitch #mickey",
+      "youtube": {
+        "titre": "Anyme cherche un cadeau pour son meilleur pote : lui-même",
+        "description": "Anyme fait ses courses au Vietnam et cherche un cadeau pour un ami. L'ami, c'est lui.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vietnam",
+          "mickey",
+          "collection",
+          "blind box",
+          "vlog anyme"
+        ],
+        "firstComment": "Tu t'offres des cadeaux à toi-même aussi ?",
+        "hashtags": [
+          "#Anyme023",
+          "#Anyme",
+          "#HumourTwitch"
+        ]
+      }
+    },
+    {
+      "num": 24,
+      "date": "2026-12-23",
+      "file": "clips/2026-12-23/enboucle_024.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "vyGfXk6LN4A",
+      "extrait": "top1",
+      "effet": "aucun",
+      "script": "Anyme goûte le petit déjeuner local : un chocolat épicé. / Moralité : pas d'heure pour l'apéro… ni pour la coupe de cheveux.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#momentdrole",
+        "#humourtwitch",
+        "#vlog"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Un chocolat épicé, de l'apéro au petit déj, et une coupe de cheveux annoncée moche.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #momentdrole #humourtwitch #vlog",
+      "youtube": {
+        "titre": "Anyme goûte un chocolat épicé au petit déjeuner (et annonce sa coupe de cheveux)",
+        "description": "Petit déjeuner local pour Anyme : un chocolat épicé, de l'apéro après manger, et une coupe de cheveux qui s'annonce très moche.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #HumourTwitch",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme petit déjeuner",
+          "chocolat épicé",
+          "coupe de cheveux",
+          "vlog anyme",
+          "moment drôle anyme"
+        ],
+        "firstComment": "Apéro après le repas : tu valides ou pas ?",
+        "hashtags": [
+          "#Anyme023",
+          "#Anyme",
+          "#HumourTwitch"
+        ]
+      }
+    },
+    {
+      "num": 25,
+      "date": "2026-12-23",
+      "file": "clips/2026-12-23/enboucle_025.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "c6W0FHkRujQ",
+      "extrait": "top2",
+      "effet": "aucun",
+      "script": "Anyme débarque dans le hangar de MrBeast, à vingt-deux heures. / Moralité : arrivé en rose, reparti en violet.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#mrbeast",
+        "#insolite",
+        "#momentdrole"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Anyme débarque dans le hangar de MrBeast. Arrivé en rose, reparti en violet.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #insolite #momentdrole",
+      "youtube": {
+        "titre": "Anyme débarque dans le hangar de MrBeast",
+        "description": "Anyme arrive dans le hangar de MrBeast à 22h, essaie les tenues, et finit en survêtement violet.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #MrBeast",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme mrbeast",
+          "hangar mrbeast",
+          "beast games",
+          "vlog anyme",
+          "anyme états-unis"
+        ],
+        "firstComment": "Toi, tu serais resté calme chez MrBeast ?",
+        "hashtags": [
+          "#Anyme023",
+          "#Anyme",
+          "#MrBeast"
+        ]
+      }
+    },
+    {
+      "num": 26,
+      "date": "2026-12-23",
+      "file": "clips/2026-12-23/enboucle_026.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "c6W0FHkRujQ",
+      "extrait": "top4",
+      "effet": "aucun",
+      "script": "Chez MrBeast, une pastille à la menthe fait débat. / Moralité : menthe ou liquide vaisselle… il n'a pas tranché.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#mrbeast",
+        "#humourtwitch",
+        "#momentdrole"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Menthe ou liquide vaisselle ? Le débat est lancé chez MrBeast.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #mrbeast #humourtwitch #momentdrole",
+      "youtube": {
+        "titre": "Anyme chez MrBeast : une pastille à la menthe qui fait débat",
+        "description": "Chez MrBeast, une pastille à la menthe divise : menthe ou liquide vaisselle ? Anyme n'a pas tranché.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#Anyme023 #Anyme #MrBeast",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme mrbeast",
+          "beast games",
+          "pastille menthe",
+          "liquide vaisselle",
+          "moment drôle anyme"
+        ],
+        "firstComment": "Menthe ou liquide vaisselle : ton verdict ?",
+        "hashtags": [
+          "#Anyme023",
+          "#Anyme",
+          "#MrBeast"
+        ]
+      }
+    },
+    {
+      "num": 27,
+      "date": "2026-12-24",
+      "file": "clips/2026-12-24/enboucle_027.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "icV7iDMhRi4",
+      "extrait": "top3",
+      "effet": "aucun",
+      "script": "Sur une jetée, Anyme apprend à pêcher. / Moralité : il n'avait jamais pêché… et il a quand même un poisson.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtube",
+        "#humour"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Sur une jetée, Anyme apprend à pêcher et sort un poisson.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #humour",
+      "youtube": {
+        "titre": "Anyme apprend à pêcher sur une jetée… et attrape un poisson",
+        "description": "Sur une jetée, Anyme apprend à pêcher et finit par sortir un poisson.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #humour",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme pêche",
+          "anyme première pêche",
+          "jetée",
+          "poisson",
+          "anyme vlog"
+        ],
+        "firstComment": "Toi, tu aurais attrapé quelque chose ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#humour"
+        ]
+      },
+      "tiktok": {}
+    },
+    {
+      "num": 28,
+      "date": "2026-12-24",
+      "file": "clips/2026-12-24/enboucle_028.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "z5rOra3nM_0",
+      "extrait": "top1",
+      "effet": "aucun",
+      "script": "Sur un circuit, Anyme et son pote se chamaillent : qui fait vraiment un mètre quatre-vingts ? / Moralité : un jour, il faudra sortir la toise.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideo",
+        "#streams"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Anyme et son pote se chamaillent : qui fait vraiment 1m80 ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideo #streams",
+      "youtube": {
+        "titre": "Anyme et son pote : qui fait vraiment 1m80 ?",
+        "description": "Sur un circuit, Anyme et son pote se chamaillent : qui fait vraiment 1m80 ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #streams",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme circuit",
+          "anyme 1m80",
+          "taille anyme",
+          "carte d'identité",
+          "moment drôle anyme"
+        ],
+        "firstComment": "Tu ferais confiance à sa carte d'identité ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideo",
+          "#streams"
+        ]
+      },
+      "tiktok": {}
+    },
+    {
+      "num": 29,
+      "date": "2026-12-24",
+      "file": "clips/2026-12-24/enboucle_029.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "XJlNGwZiX8E",
+      "extrait": "top3",
+      "effet": "aucun",
+      "script": "Dans un parc d'attractions, de nuit, Anyme monte sur une attraction trempée. / Moralité : qu'est-ce qu'on a fait pour arriver là ?",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideos",
+        "#fun"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "De nuit dans un parc, Anyme monte sur une attraction trempée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideos #fun",
+      "youtube": {
+        "titre": "Anyme de nuit dans un parc : une attraction trempée",
+        "description": "De nuit dans un parc d'attractions, Anyme monte sur une attraction trempée. La question finale : qu'est-ce qu'on a fait pour arriver là ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #fun",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme parc d'attractions",
+          "anyme attraction",
+          "moment drôle anyme",
+          "anyme vlog",
+          "anyme nuit"
+        ],
+        "firstComment": "Tu serais monté sur celle-là ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideos",
+          "#fun"
+        ]
+      },
+      "tiktok": {}
+    },
+    {
+      "num": 30,
+      "date": "2026-12-24",
+      "file": "clips/2026-12-24/enboucle_030.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "K2NgsXz_8Hs",
+      "extrait": "top3",
+      "effet": "aucun",
+      "script": "Au Vietnam, Anyme et ses potes parlent de la dernière fois qu'ils ont pleuré. / Moralité : parfois, il faut vider la jauge de tristesse.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubeclips",
+        "#drole"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Au Vietnam, la question tombe : c'est quoi la dernière fois que t'as pleuré ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubeclips #drole",
+      "youtube": {
+        "titre": "Anyme au Vietnam : c'est quoi la dernière fois que t'as pleuré ?",
+        "description": "Au Vietnam, la conversation avec ses potes tourne autour d'une question : c'est quoi la dernière fois que t'as pleuré ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #drole",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vietnam",
+          "anyme vlog",
+          "jauge de tristesse",
+          "discussion anyme",
+          "moment attachant anyme"
+        ],
+        "firstComment": "Et toi, c'est quand la dernière fois ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#drole"
+        ]
+      },
+      "tiktok": {}
+    },
+    {
+      "num": 31,
+      "date": "2026-12-24",
+      "file": "clips/2026-12-24/enboucle_031.mp4",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "c6W0FHkRujQ",
+      "extrait": "top3",
+      "effet": "aucun",
+      "script": "Chez MrBeast, Anyme raconte ce qu'on lui a demandé pour sa pièce de stream. / Moralité : ils voulaient voir comment ça rend avec lui… et sans lui.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtube",
+        "#streamers"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Chez MrBeast, on lui demande les mesures de sa pièce de stream.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtube #streamers",
+      "youtube": {
+        "titre": "Anyme chez MrBeast : les mesures de sa pièce de stream",
+        "description": "Chez MrBeast, Anyme raconte ce qu'on lui a demandé pour sa pièce de stream : les mesures, les objets, un POV de sa caméra.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #streamers",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme mrbeast",
+          "beast games",
+          "pièce de stream",
+          "setup streamer",
+          "anyme vlog"
+        ],
+        "firstComment": "Tu aurais laissé tout filmer chez toi ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#streamers"
+        ]
+      },
+      "tiktok": {}
+    },
+    {
+      "num": 32,
+      "date": "2026-12-25",
+      "file": "clips/2026-12-25/enboucle_032.mp4",
+      "miniature": "clips/2026-12-25/enboucle_032.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "MZgLdey5dZY",
+      "extrait": "top2 (0:04-0:11 + 1:21-1:30, resto)",
+      "effet": "aucun",
+      "script": "Au resto, Anyme et ses potes attendent le nectar. / Moralité : au menu, il n'y avait rien… à part des bouteilles.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideo",
+        "#humour"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Au resto, Anyme et ses potes attendent le nectar.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
+      "youtube": {
+        "titre": "Anyme au resto : le nectar se fait attendre",
+        "description": "Au resto, Anyme et ses potes attendent le nectar, jusqu'à une drôle de conclusion sur le menu.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #humour",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme resto",
+          "moment drôle anyme",
+          "anyme potes",
+          "anyme vlog"
+        ],
+        "firstComment": "Et toi, tu commanderais quoi dans ce resto ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideo",
+          "#humour"
+        ]
+      },
+      "tiktok": {},
+      "source_fichier": "MZgLdey5dZY_top2"
+    },
+    {
+      "num": 33,
+      "date": "2026-12-25",
+      "file": "clips/2026-12-25/enboucle_033.mp4",
+      "miniature": "clips/2026-12-25/enboucle_033.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "vyGfXk6LN4A",
+      "extrait": "top2 (voiture + ponton, Martinique)",
+      "effet": "aucun",
+      "script": "En Martinique, Anyme essaie de se rassurer avant sa première plongée. / Moralité : la plongée ne le stresse pas… à l'entendre.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubevideos",
+        "#streams"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "En Martinique, Anyme essaie de se rassurer avant sa première plongée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideos #streams",
+      "youtube": {
+        "titre": "Anyme en Martinique : le stress avant sa première plongée",
+        "description": "En Martinique, Anyme se rassure comme il peut avant sa première plongée.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #streams",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme martinique",
+          "anyme plongée",
+          "anyme vlog",
+          "anyme voyage"
+        ],
+        "firstComment": "Toi, la plongée, ça te stresse ou pas ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideos",
+          "#streams"
+        ]
+      },
+      "tiktok": {},
+      "source_fichier": "vyGfXk6LN4A_top2"
+    },
+    {
+      "num": 34,
+      "date": "2026-12-25",
+      "file": "clips/2026-12-25/enboucle_034.mp4",
+      "miniature": "clips/2026-12-25/enboucle_034.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "K2NgsXz_8Hs",
+      "extrait": "top2 (rue, clip du son)",
+      "effet": "aucun",
+      "script": "Au Vietnam, Anyme tourne un clip en pleine chaleur. / Moralité : il chante mal… mais le refrain est en vietnamien.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubeclips",
+        "#fun"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Au Vietnam, Anyme tourne un clip en pleine chaleur.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
+      "youtube": {
+        "titre": "Anyme au Vietnam : tourner un clip sous une chaleur de plomb",
+        "description": "Au Vietnam, Anyme explique le clip de son son : un couplet en français, un refrain en vietnamien.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #fun",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vietnam",
+          "anyme clip",
+          "anyme musique",
+          "anyme vlog"
+        ],
+        "firstComment": "Tu l'aurais chanté en vietnamien, toi ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#fun"
+        ]
+      },
+      "tiktok": {},
+      "source_fichier": "K2NgsXz_8Hs_top2"
+    },
+    {
+      "num": 36,
+      "date": "2026-12-25",
+      "file": "clips/2026-12-25/enboucle_036.mp4",
+      "miniature": "clips/2026-12-25/enboucle_036.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "hF7X_U-_1W8",
+      "extrait": "top2 (piscine à boules)",
+      "effet": "aucun",
+      "script": "Son bureau est noyé sous les boules. / Moralité : le setup est là… quelque part sous les boules.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtube",
+        "#streaming"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Son bureau est noyé sous les boules.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtube #streaming",
+      "youtube": {
+        "titre": "Anyme : son bureau noyé sous les boules",
+        "description": "Anyme filme son bureau depuis sa piscine à boules : le clavier est quelque part là-dessous.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #streaming",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme setup",
+          "anyme boules",
+          "anyme bureau",
+          "anyme vlog"
+        ],
+        "firstComment": "Tu t'en sortirais comment avec un bureau rempli de boules ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#streaming"
+        ]
+      },
+      "tiktok": {},
+      "source_fichier": "hF7X_U-_1W8_top2"
+    },
+    {
+      "num": 37,
+      "date": "2026-12-25",
+      "file": "clips/2026-12-25/enboucle_037.mp4",
+      "miniature": "clips/2026-12-25/enboucle_037.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "youtube_id": "-A1kjhoa2eQ",
+      "extrait": "top2 (vestiaire)",
+      "effet": "aucun",
+      "script": "Dans les vestiaires, ça parle chaussettes. / Moralité : dans ce vestiaire, il y a des chaussettes… et une pomme de terre.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubeclips",
+        "#drole"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Dans les vestiaires, ça parle chaussettes.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubeclips #drole",
+      "youtube": {
+        "titre": "Anyme dans le vestiaire : ça parle chaussettes",
+        "description": "Dans les vestiaires, Anyme et ses potes parlent chaussettes, et une pomme de terre s'invite.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #drole",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "best of anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vestiaire",
+          "anyme chaussettes",
+          "anyme circuit",
+          "anyme vlog"
+        ],
+        "firstComment": "Ça sent comment, chez toi, après le sport ?",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#drole"
+        ]
+      },
+      "tiktok": {},
+      "source_fichier": "-A1kjhoa2eQ_top2"
+    },
+    {
+      "num": 38,
+      "date": "2026-12-26",
+      "file": "clips/2026-12-26/enboucle_038.mp4",
+      "miniature": "clips/2026-12-26/enboucle_038.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Anyme embarque avec SuperCarMamie, sur circuit. Il annonce 72 degrés. / Moralité : quand Anyme présente, la météo exagère.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideos",
+        "#humours"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Sur circuit avec SuperCarMamie, Anyme annonce 72°C.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideos #humours",
+      "youtube": {
+        "titre": "Anyme annonce 72°C sur circuit… avec SuperCarMamie",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideos",
+          "#humours"
+        ],
+        "firstComment": "À la place de Mamie, tu aurais osé monter ?",
+        "zernio_post": "6b2f4d8182a7d52cf472b21d"
+      },
+      "tiktok": {},
+      "youtube_id": "U9uXPtl_A7I",
+      "extrait": "top1 (circuit, SuperCarMamie)",
+      "source_fichier": "U9uXPtl_A7I_top1",
+      "hook": "72 degrés. Avec Mamie."
+    },
+    {
+      "num": 41,
+      "date": "2026-12-26",
+      "file": "clips/2026-12-26/enboucle_041.mp4",
+      "miniature": "clips/2026-12-26/enboucle_041.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Cravate de Noël pour Anyme. Les messages de dons ont un avis. / Moralité : à Noël, même la cravate se fait vanner.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#twitchclips",
+        "#drole"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Une cravate de Noël, et le chat qui commente via les dons.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
+      "youtube": {
+        "titre": "Anyme met une cravate de Noël, le chat sort le cerf-volant",
+        "hashtags": [
+          "#anyme023",
+          "#twitchclips",
+          "#drole"
+        ],
+        "firstComment": "Quelle est la pire vanne que tu aurais lancée sur sa cravate ?",
+        "zernio_post": "6b2f4d9f324e60830dbfe3cb"
+      },
+      "tiktok": {},
+      "twitch_clip": "CuteNastyTapirSmoocherZ-Aqj1YUJNi2pX5CP7",
+      "extrait": "La cravate (19/12)",
+      "hook": "Une cravate. Le chat s'en mêle."
+    },
+    {
+      "num": 40,
+      "date": "2026-12-26",
+      "file": "clips/2026-12-26/enboucle_040.mp4",
+      "miniature": "clips/2026-12-26/enboucle_040.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Une pièce noyée sous les boules. Au programme : un cache-cache. / Moralité : en piscine à boules, tout le monde perd la boule.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtube",
+        "#fun"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "11 secondes pour se cacher dans la piscine à boules : les règles d'Anyme.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #fun",
+      "youtube": {
+        "titre": "Anyme : 11 secondes pour se cacher dans la piscine à boules",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#fun"
+        ],
+        "firstComment": "Où te serais-tu caché en 11 secondes ?",
+        "zernio_post": "6b2f4da2fee570807676a6df"
+      },
+      "tiktok": {},
+      "youtube_id": "hF7X_U-_1W8",
+      "extrait": "top3 (cache-cache, piscine à boules)",
+      "source_fichier": "hF7X_U-_1W8_top3",
+      "hook": "11 secondes pour se cacher"
+    },
+    {
+      "num": 42,
+      "date": "2026-12-26",
+      "file": "clips/2026-12-26/enboucle_042.mp4",
+      "miniature": "clips/2026-12-26/enboucle_042.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Casque de chantier, bleu de travail : Anyme est prêt. / Moralité : le casque protège la tête, pas la dignité.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#twitchlive",
+        "#streams"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Casque de chantier, bleu de travail… et Noël ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #streams",
+      "youtube": {
+        "titre": "Anyme en bleu de travail : « Comment ça, Noël ? »",
+        "hashtags": [
+          "#anyme023",
+          "#twitchlive",
+          "#streams"
+        ],
+        "firstComment": "Casque de chantier ou bonnet de Père Noël : lequel te va le mieux ?",
+        "zernio_post": "6b2f4da4324e60830dbfe3f7"
+      },
+      "tiktok": {},
+      "twitch_clip": "BlatantHelpfulGoshawkHassanChop-MHGQoam0Q-3gWaQn",
+      "extrait": "Anyme en mode chantier (22/12)",
+      "hook": "Chantier de Noël ?"
+    },
+    {
+      "num": 39,
+      "date": "2026-12-26",
+      "file": "clips/2026-12-26/enboucle_039.mp4",
+      "miniature": "clips/2026-12-26/enboucle_039.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Anyme s'est fait une barbe. Il demande l'avis de tout le monde. / Moralité : tout n'est que maquillage… même le charisme.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#twitchclips",
+        "#drole"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Il se trouve charismatique, mais tout n'est que maquillage.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
+      "youtube": {
+        "titre": "Anyme se trouve « charismatique de ouf »… avec sa barbe",
+        "hashtags": [
+          "#anyme023",
+          "#twitchclips",
+          "#drole"
+        ],
+        "firstComment": "Barbe ou pas barbe : tu lui donnes combien sur 10 ?",
+        "zernio_post": "6b2f4e340a8f59ad12f7a0a8"
+      },
+      "tiktok": {},
+      "twitch_clip": "ImpossibleRoundNewtJonCarnage-qz0___faLJxAzeaT",
+      "extrait": "Barbe (22/12)",
+      "hook": "Il se trouve charismatique."
+    },
+    {
+      "num": 43,
+      "date": "2026-12-27",
+      "file": "clips/2026-12-27/enboucle_043.mp4",
+      "miniature": "clips/2026-12-27/enboucle_043.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "On lui prête des voitures. Une est revenue rayée. Anyme s'explique. / Moralité : assis, le muret n'existe pas.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideo",
+        "#humour"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Voiture rayée, muret invisible… et des bruitages pour tout expliquer.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
+      "youtube": {
+        "titre": "Anyme rend une voiture rayée : « Le muret, on le voit pas »",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideo",
+          "#humour"
+        ],
+        "firstComment": "Toi, tu aurais vu le muret en reculant ?",
+        "zernio_post": "6b309d3001c0174b67bb58b5"
+      },
+      "tiktok": {
+        "zernio_post": "6b309d4725f289c813b0efbe"
+      },
+      "extrait": "top1 (live Noël, voiture Cupra rayée)",
+      "hook": "Voiture prêtée. Retour : rayée.",
+      "youtube_id": "6_vLPrjErlw",
+      "duree": 39.0
+    },
+    {
+      "num": 44,
+      "date": "2026-12-27",
+      "file": "clips/2026-12-27/enboucle_044.mp4",
+      "miniature": "clips/2026-12-27/enboucle_044.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Ce soir, Anyme a un plan. Un plan de Noël. / Moralité : venus pour une fille, repartis avec une dinde.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#twitchstream",
+        "#fun"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Une dinde de Noël de 1m95… et un appât à clics assumé.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchstream #fun",
+      "youtube": {
+        "titre": "Anyme construit une dinde de Noël de 1m95 (pour rentrer dedans)",
+        "hashtags": [
+          "#anyme023",
+          "#twitchstream",
+          "#fun"
+        ],
+        "firstComment": "Tu serais venu pour la dinde ou pour le reste ?",
+        "zernio_post": "6b309d48ad96d8bada06c53a"
+      },
+      "tiktok": {
+        "zernio_post": "6b309d4bb7ff0e5f7f5f48d8"
+      },
+      "extrait": "Dinde de Noël géante (22/12)",
+      "hook": "Une dinde géante. Il rentre dedans ?",
+      "twitch_vod": 2966140973,
+      "offset": 543,
+      "twitch_clip": "(scène VOD 22/12 autour de 543 s, clip « MDRR » @543)",
+      "duree": 39.7
+    },
+    {
+      "num": 45,
+      "date": "2026-12-27",
+      "file": "clips/2026-12-27/enboucle_045.mp4",
+      "miniature": "clips/2026-12-27/enboucle_045.jpg",
+      "format": "raconte",
+      "rubrique": "RÉCIT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Anyme essaie des extincteurs dans son studio. Sauf que celui-ci est au CO2. / Moralité : éteindre le feu, facile. Respirer, moins.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubeclips",
+        "#streamers"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Il teste des extincteurs. Un seul est au CO2, et l'ambiance change.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #streamers",
+      "youtube": {
+        "titre": "Anyme et l'extincteur au CO2 : « On va vraiment mourir »",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#streamers"
+        ],
+        "firstComment": "À sa place, tu aurais ouvert la fenêtre avant ou après ?",
+        "zernio_post": "6b309d4ccc16781d976554b2"
+      },
+      "tiktok": {
+        "zernio_post": "6b309d4e7e6c63a3727e4f71"
+      },
+      "extrait": "top1 (live, extincteur au CO2)",
+      "hook": "Extincteur au CO2. Plus d'oxygène ?",
+      "youtube_id": "71egLhEpC2k",
+      "duree": 37.8
+    },
+    {
+      "num": 46,
+      "date": "2026-12-27",
+      "file": "clips/2026-12-27/enboucle_046.mp4",
+      "miniature": "clips/2026-12-27/enboucle_046.jpg",
+      "format": "raconte",
+      "rubrique": "LE CHAOS",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Anyme met l'ambiance chez lui, avec une machine à fumée. / Moralité : trop d'ambiance, plus de visibilité.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#twitchlive",
+        "#drole_videos"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Il met l'ambiance chez lui. La machine à fumée a pris le dessus.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #drole_videos",
+      "youtube": {
+        "titre": "Anyme et la machine à fumée : « On voit rien du tout »",
+        "hashtags": [
+          "#anyme023",
+          "#twitchlive",
+          "#drole_videos"
+        ],
+        "firstComment": "Tu aurais débranché la machine avant ou après avoir ouvert la fenêtre ?",
+        "zernio_post": "6b309d60b7ff0e5f7f5f493b"
+      },
+      "tiktok": {
+        "zernio_post": "6b309d62b7ff0e5f7f5f494a"
+      },
+      "extrait": "Machine à fumée (22/12)",
+      "hook": "Il met l'ambiance. Trop.",
+      "twitch_vod": 2966140973,
+      "offset": 411,
+      "twitch_clip": "DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
+      "duree": 39.1
+    },
+    {
+      "num": 47,
+      "date": "2026-12-27",
+      "file": "clips/2026-12-27/enboucle_047.mp4",
+      "miniature": "clips/2026-12-27/enboucle_047.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Un spectateur lui demande des nouvelles de sa dernière soirée. / Moralité : expulsé de la fête, mais très à l'aise.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubevideos",
+        "#humours"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Il raconte sa dernière soirée… et ça ne s'est pas passé comme prévu.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideos #humours",
+      "youtube": {
+        "titre": "Anyme sur sa dernière soirée : « J'ai été complètement expulsé »",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideos",
+          "#humours"
+        ],
+        "firstComment": "Div 1 ou div 2 : tu prends quoi ?",
+        "zernio_post": "6b309d6380add41a17f6ace4"
+      },
+      "tiktok": {
+        "zernio_post": "6b309d65b7ff0e5f7f5f4961"
+      },
+      "extrait": "top3 (live, dernière soirée / div 2)",
+      "hook": "Sa dernière soirée ? Expulsé.",
+      "youtube_id": "kZIFyDGYD7U",
+      "duree": 31.0
+    },
+    {
+      "num": 50,
+      "date": "2026-12-28",
+      "file": "clips/2026-12-28/enboucle_050.mp4",
+      "miniature": "clips/2026-12-28/enboucle_050.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Un sketch façon Retour vers le futur… et soudain, Anyme est en live. / Moralité : le futur, c'est un live sans préavis.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtube",
+        "#streams"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Un sketch façon Retour vers le futur, puis Anyme jure qu'il est bel et bien en live.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtube #streams",
+      "youtube": {
+        "titre": "Anyme : un sketch Retour vers le futur, puis « je suis en live »",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#streams"
+        ],
+        "firstComment": "Tu aurais deviné qu'il était déjà en live ?",
+        "zernio_post": "6b31f0d8cd9c9cb5e5d80444"
+      },
+      "tiktok": {
+        "zernio_post": "6b31f0d6548ebad0b1ca2400"
+      },
+      "extrait": "top1 (live, sketch Retour vers le futur puis « je suis en live »)",
+      "hook": "Doc, Marty… et le live.",
+      "duree": 46.6,
+      "youtube_id": "kZIFyDGYD7U"
+    },
+    {
+      "num": 49,
+      "date": "2026-12-28",
+      "file": "clips/2026-12-28/enboucle_049.mp4",
+      "miniature": "clips/2026-12-28/enboucle_049.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Réveillon de Noël. Anyme sort sa chanson. / Moralité : même sans foie gras, il met l'ambiance.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#twitchclips",
+        "#drolehumour"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Réveillon de Noël : Anyme sort sa chanson, et les paroles dérapent.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drolehumour",
+      "youtube": {
+        "titre": "Anyme et son chant de Noël : « Même pas de foie gras »",
+        "hashtags": [
+          "#anyme023",
+          "#twitchclips",
+          "#drolehumour"
+        ],
+        "firstComment": "Le meilleur couplet : le foie gras ou la piquette ?",
+        "zernio_post": "6b31f0ee47f71e274827e1ff"
+      },
+      "tiktok": {
+        "zernio_post": "6b31f0ea297c860759148f7f"
+      },
+      "extrait": "Chant de Noël parodique (24/12)",
+      "hook": "Chant de Noël. Paroles douteuses.",
+      "duree": 50.0,
+      "twitch_vod": 2967943559,
+      "offset": 9272,
+      "twitch_clip": "EnticingSlipperyAnteaterPupper-6JxPacOLy0wzGiJy"
+    },
+    {
+      "num": 52,
+      "date": "2026-12-28",
+      "file": "clips/2026-12-28/enboucle_052.mp4",
+      "miniature": "clips/2026-12-28/enboucle_052.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Anyme essaie ses chaussures de ski. / Moralité : débutant au ski, expert en cris.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubevideo",
+        "#drole"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Chaussures de ski en magasin : Anyme n'a skié qu'une fois, avec sa mamie.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtubevideo #drole",
+      "youtube": {
+        "titre": "Anyme au ski : « Pardon, je crie, je m'en rends pas compte »",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideo",
+          "#drole"
+        ],
+        "firstComment": "Des chaussures de ski, ça t'a déjà serré autant que lui ?",
+        "zernio_post": "6b31f0f447f71e274827e22c"
+      },
+      "tiktok": {
+        "zernio_post": "6b31f0f247f71e274827e215"
+      },
+      "extrait": "top1 (vlog ski, chaussures de ski)",
+      "hook": "1 seule fois au ski. Avec mamie.",
+      "duree": 34.6,
+      "youtube_id": "0ez3Jxq6cCc"
+    },
+    {
+      "num": 51,
+      "date": "2026-12-28",
+      "file": "clips/2026-12-28/enboucle_051.mp4",
+      "miniature": "clips/2026-12-28/enboucle_051.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "On lui demande sa routine make-up. / Moralité : il nie la perruque. Pas le tuto.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubeclips",
+        "#fun"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Anyme répond à une question make-up… et nie en direct la perruque.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
+      "youtube": {
+        "titre": "Anyme : « Ce n'est pas ma perruque », son tuto make-up",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#fun"
+        ],
+        "firstComment": "Perruque ou pas perruque : tu le crois ?",
+        "zernio_post": "6b31f233912d3045d0f404df"
+      },
+      "tiktok": {
+        "zernio_post": "6b31f230cd9c9cb5e5d80814"
+      },
+      "extrait": "top5 (live, tuto make-up / perruque)",
+      "hook": "Ses pores. Sa perruque. Son tuto.",
+      "duree": 36.8,
+      "youtube_id": "71egLhEpC2k"
+    },
+    {
+      "num": 53,
+      "date": "2026-12-28",
+      "file": "clips/2026-12-28/enboucle_053.mp4",
+      "miniature": "clips/2026-12-28/enboucle_053.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Dans le chat, un défi : un litre de Sprite sans roter. / Moralité : défi accepté. Chaise abandonnée.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#twitchstream",
+        "#streamers"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Un défi du chat : un litre de Sprite sans roter. Anyme se lance.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchstream #streamers",
+      "youtube": {
+        "titre": "Anyme et le défi du chat : un litre de Sprite sans roter",
+        "hashtags": [
+          "#anyme023",
+          "#twitchstream",
+          "#streamers"
+        ],
+        "firstComment": "Un litre de Sprite sans roter : tu tiendrais combien de temps ?",
+        "zernio_post": "6b31f4a17528c48453058017"
+      },
+      "tiktok": {
+        "zernio_post": "6b31f49f7528c4845305800c"
+      },
+      "extrait": "Défi Sprite sans roter (06/12)",
+      "hook": "1 litre de Sprite. Sans roter.",
+      "duree": 50.2,
+      "twitch_vod": 2951385947,
+      "offset": 839,
+      "twitch_clip": "LongPowerfulLatteChefFrank-zWF8K9aRUjrfCKui"
+    },
+    {
+      "num": 57,
+      "date": "2026-12-29",
+      "file": "clips/2026-12-29/enboucle_057.mp4",
+      "miniature": "clips/2026-12-29/enboucle_057.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Un coiffeur au Vietnam, la veille du départ. / Moralité : la confiance, c'est beau. Jusqu'au miroir.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideo",
+        "#humour"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Anyme chez le coiffeur au Vietnam, la veille de son départ. Confiance totale ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubevideo #humour",
+      "youtube": {
+        "titre": "Anyme se fait couper les cheveux la veille de son départ",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideo",
+          "#humour"
+        ],
+        "description": "Anyme chez le coiffeur au Vietnam, la veille de son départ. Confiance totale ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideo #humour",
+        "firstComment": "Tu ferais confiance à un coiffeur la veille d'un départ ?",
+        "zernio_post": "6b3347ca794ba2f1edad4a03"
+      },
+      "tiktok": {
+        "zernio_post": "6b33477ebc8fe5f576388a07"
+      },
+      "extrait": "top5 (vlog Vietnam, coiffeur la veille du départ)",
+      "hook": "Coupe de cheveux. Il part demain.",
+      "duree": 32.0,
+      "voix_off": "f57",
+      "youtube_id": "PSh4fBfX0KM"
+    },
+    {
+      "num": 54,
+      "date": "2026-12-29",
+      "file": "clips/2026-12-29/enboucle_054.mp4",
+      "miniature": "clips/2026-12-29/enboucle_054.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Un raccourci, et son live démarre tout seul. / Moralité : on ne s'excuse qu'auprès du chat.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#twitchclips",
+        "#drole"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Un faux geste, et le live d'Anyme démarre tout seul. Qui doit des excuses à qui ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchclips #drole",
+      "youtube": {
+        "titre": "Anyme exige des excuses : son live est parti sans lui",
+        "hashtags": [
+          "#anyme023",
+          "#twitchclips",
+          "#drole"
+        ],
+        "description": "Un faux geste, et le live d'Anyme démarre tout seul. Qui doit des excuses à qui ?\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchclips #drole",
+        "firstComment": "Tu t'excuserais auprès du chat, toi aussi ?",
+        "zernio_post": "6b3347cb00195a651df5a728"
+      },
+      "tiktok": {
+        "zernio_post": "6b33477f00195a651df5a53f"
+      },
+      "extrait": "Live lancé par accident (VOD du 15/12)",
+      "hook": "Son live démarre. Sans lui.",
+      "duree": 49.0,
+      "voix_off": "a54,f54",
+      "twitch_vod": 2959722856,
+      "offset": 120,
+      "twitch_clip": "LovelyMildConsolePeanutButterJellyTime-TWblTeDhsTsnc417"
+    },
+    {
+      "num": 56,
+      "date": "2026-12-29",
+      "file": "clips/2026-12-29/enboucle_056.mp4",
+      "miniature": "clips/2026-12-29/enboucle_056.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Moralité : les chevaux ont des prénoms. Eux, la frousse.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubeclips",
+        "#fun"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Anyme et Pidi ont peur des chevaux. Direction le centre équestre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubeclips #fun",
+      "youtube": {
+        "titre": "Anyme a peur des chevaux… direction le centre équestre",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#fun"
+        ],
+        "description": "Anyme et Pidi ont peur des chevaux. Direction le centre équestre.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #fun",
+        "firstComment": "Tu serais monté à cheval à sa place ?",
+        "zernio_post": "6b3347cc3e774c9f8c5aa093"
+      },
+      "tiktok": {
+        "zernio_post": "6b334780bc8fe5f576388a16"
+      },
+      "extrait": "top1 (vlog centre équestre, Anyme et Pidi)",
+      "hook": "Peur des chevaux. Ils y vont.",
+      "duree": 34.4,
+      "voix_off": "f56",
+      "youtube_id": "TlmYP8BspZs"
+    },
+    {
+      "num": 55,
+      "date": "2026-12-29",
+      "file": "clips/2026-12-29/enboucle_055.mp4",
+      "miniature": "clips/2026-12-29/enboucle_055.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Une boîte de hachis parmentier, une cuillère, et un blocage de longue date. / Moralité : ingrédients, sel, œuf… et regrets.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#twitchlive",
+        "#humour"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Anyme goûte un hachis parmentier en boîte. Le verdict ne tarde pas.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #twitchlive #humour",
+      "youtube": {
+        "titre": "Anyme goûte le hachis en boîte : « un truc de chat »",
+        "hashtags": [
+          "#anyme023",
+          "#twitchlive",
+          "#humour"
+        ],
+        "description": "Anyme goûte un hachis parmentier en boîte. Le verdict ne tarde pas.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchlive #humour",
+        "firstComment": "Hachis en boîte : tu goûterais, toi ?",
+        "zernio_post": "6b3347cdbc8fe5f576388b72"
+      },
+      "tiktok": {
+        "zernio_post": "6b334782bc8fe5f576388a1d"
+      },
+      "extrait": "Hachis parmentier en boîte (VOD du 06/12)",
+      "hook": "Hachis parmentier… ou Whiskas ?",
+      "duree": 44.0,
+      "voix_off": "a55,f55",
+      "twitch_vod": 2951385947,
+      "offset": 7271,
+      "twitch_clip": "DependableCoweringMosquitoMau5-B3xDto_xS_Mlfh3a"
+    },
+    {
+      "num": 58,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_058.mp4",
+      "miniature": "clips/2026-12-30/enboucle_058.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Au Vietnam, Anyme veut se faire tatouer. Problème : il ne sait pas quoi. / Moralité : un QR code vers rien, c'est déjà un projet.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtube",
+        "#drole"
+      ],
+      "creneau": "07:30",
+      "legende_tiktok": "Au Vietnam, Anyme veut un tatouage. Reste à savoir lequel.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #youtube #drole",
+      "youtube": {
+        "titre": "Anyme veut un tatouage… mais n'a AUCUNE idée",
+        "hashtags": [
+          "#anyme023",
+          "#youtube",
+          "#drole"
+        ],
+        "description": "Au Vietnam, Anyme veut un tatouage. Reste à savoir lequel.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtube #drole",
+        "firstComment": "Toi, tu te ferais tatouer quoi ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "twitch français",
+          "streamer français",
+          "anyme vietnam",
+          "anyme tatouage",
+          "tatouage vietnam",
+          "anyme vlog",
+          "best of anyme"
+        ],
+        "zernio_post": "6b349064166461702eceedcb"
+      },
+      "tiktok": {
+        "zernio_post": "6b34903ca8c811f0b07ed7bd"
+      },
+      "extrait": "top1 (vlog Vietnam, salon de tatouage)",
+      "hook": "Un tatouage ? Zéro idée.",
+      "duree": 31.6,
+      "voix_off": "a58,f58",
+      "youtube_id": "PSh4fBfX0KM"
+    },
+    {
+      "num": 59,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_059.mp4",
+      "miniature": "clips/2026-12-30/enboucle_059.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Anyme a noyé sa pièce sous des sacs de billes de polystyrène. / Moralité : les chats sont en sécurité. Lui, moins.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideos",
+        "#drolehumour"
+      ],
+      "creneau": "12:30",
+      "legende_tiktok": "Anyme, des sacs de polystyrène et une envie très étrange d'avoir mal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #youtubevideos #drolehumour",
+      "youtube": {
+        "titre": "Anyme dans la piscine de polystyrène : « j'ai envie d'avoir mal »",
+        "hashtags": [
+          "#anyme023",
+          "#youtubevideos",
+          "#drolehumour"
+        ],
+        "description": "Anyme, des sacs de polystyrène et une envie très étrange d'avoir mal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubevideos #drolehumour",
+        "firstComment": "Tu te serais jeté dedans, toi ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "twitch français",
+          "streamer français",
+          "anyme polystyrène",
+          "piscine de polystyrène",
+          "anyme défi",
+          "moment drôle anyme",
+          "best of anyme"
+        ],
+        "zernio_post": "6b34906687795ebcaaa62b16"
+      },
+      "tiktok": {
+        "zernio_post": "6b349049166461702eceed18"
+      },
+      "extrait": "top1 (live, salle remplie de billes de polystyrène)",
+      "hook": "Il a mal. Il adore ça.",
+      "duree": 50.0,
+      "voix_off": "a59,f59",
+      "youtube_id": "QG5yHauQPkU"
+    },
+    {
+      "num": 60,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_060.mp4",
+      "miniature": "clips/2026-12-30/enboucle_060.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "youtube",
+      "effet": "aucun",
+      "script": "Au centre équestre, Anyme découvre le business des chevaux. / Moralité : adopter coûte moins cher que le pedigree.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubeclips",
+        "#streams"
+      ],
+      "creneau": "18:45",
+      "legende_tiktok": "Au centre équestre, Anyme parle business des chevaux et du prix d'un animal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymesvideos #youtubeclips #streams",
+      "youtube": {
+        "titre": "Anyme découvre le business des chevaux… 4 000 € l'animal",
+        "hashtags": [
+          "#anyme023",
+          "#youtubeclips",
+          "#streams"
+        ],
+        "description": "Au centre équestre, Anyme parle business des chevaux et du prix d'un animal.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #youtubeclips #streams",
+        "firstComment": "4 000 € pour un animal, tu paierais ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "twitch français",
+          "streamer français",
+          "anyme chevaux",
+          "centre équestre",
+          "business des chevaux",
+          "anyme vlog",
+          "best of anyme"
+        ],
+        "zernio_post": "6b349068166461702eceede1"
+      },
+      "tiktok": {
+        "zernio_post": "6b34904d87795ebcaaa62aa7"
+      },
+      "extrait": "top2 (vlog centre équestre, business des chevaux)",
+      "hook": "4 000 € l'animal. Normal ?",
+      "duree": 39.1,
+      "voix_off": "a60,f60",
+      "youtube_id": "TlmYP8BspZs"
+    },
+    {
+      "num": 61,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_061.mp4",
+      "miniature": "clips/2026-12-30/enboucle_061.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Le soir du réveillon, Anyme fait la raclette en live, avec sa deuxième famille : son chat. / Moralité : la raclette, c'est lourd. Surtout pour l'estomac.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#twitchstream",
+        "#humours"
+      ],
+      "creneau": "10:00",
+      "legende_tiktok": "Le soir du réveillon, Anyme annonce sa soirée : radio raclette, en live avec son chat.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymeedit #twitchstream #humours",
+      "youtube": {
+        "titre": "Anyme fait le réveillon en live : « ce soir, radio raclette »",
+        "hashtags": [
+          "#anyme023",
+          "#twitchstream",
+          "#humours"
+        ],
+        "description": "Le soir du réveillon, Anyme annonce sa soirée : radio raclette, en live avec son chat.\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchstream #humours",
+        "firstComment": "Ton réveillon, c'était raclette aussi ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "live anyme",
+          "twitch français",
+          "streamer français",
+          "clips twitch",
+          "anyme réveillon",
+          "radio raclette",
+          "raclette en live"
+        ],
+        "zernio_post": "6b3490657535297593994cf4"
+      },
+      "tiktok": {
+        "zernio_post": "6b3490487535297593994c4a"
+      },
+      "extrait": "Réveillon, radio raclette (VOD du 24/12)",
+      "hook": "Son réveillon, c'est vous.",
+      "duree": 39.9,
+      "voix_off": "a61,f61",
+      "twitch_vod": 2967943559,
+      "offset": 408,
+      "twitch_clip": "DependableReliableCocoaShadyLulu-A4wxy_NLSkghI3ML"
+    },
+    {
+      "num": 62,
+      "date": "2026-12-30",
+      "file": "clips/2026-12-30/enboucle_062.mp4",
+      "miniature": "clips/2026-12-30/enboucle_062.jpg",
+      "format": "raconte",
+      "rubrique": "LE MOMENT",
+      "source": "twitch",
+      "effet": "aucun",
+      "script": "Sur Twitch, Anyme joue l'agent immobilier et fait visiter un logement étudiant. / Moralité : à Paris, neuf mètres carrés valent un château.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#twitchclips",
+        "#fun"
+      ],
+      "creneau": "16:30",
+      "legende_tiktok": "Sur son live, Anyme joue l'agent immobilier et fait visiter un logement de 9 m².\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #anyme #anymecore #twitchclips #fun",
+      "youtube": {
+        "titre": "Anyme, agent immobilier : 9 m² à Paris pour 2 000 €",
+        "hashtags": [
+          "#anyme023",
+          "#twitchclips",
+          "#fun"
+        ],
+        "description": "Sur son live, Anyme joue l'agent immobilier et fait visiter un logement de 9 m².\n\nLe meilleur d'Anyme. Encore et encore. ↻\n\n#anyme023 #twitchclips #fun",
+        "firstComment": "Tu le prendrais, ce 9 m² ?",
+        "tags": [
+          "anyme",
+          "anyme023",
+          "anyme twitch",
+          "clip anyme",
+          "clip anyme023",
+          "streamer anyme",
+          "live anyme",
+          "twitch français",
+          "streamer français",
+          "clips twitch",
+          "anyme agent immobilier",
+          "logement étudiant",
+          "9 m2 Paris"
+        ],
+        "zernio_post": "6b3490677535297593994d03"
+      },
+      "tiktok": {
+        "zernio_post": "6b34904b7535297593994c55"
+      },
+      "extrait": "Agent immobilier 9 m² (VOD du 28/12)",
+      "hook": "9 m² à Paris. 2000 €.",
+      "duree": 42.9,
+      "voix_off": "a62,f62",
+      "twitch_vod": 2966140973,
+      "offset": 10283,
+      "twitch_clip": "AmazingChillyPeppermintBigBrother-BjBq-CQT18dLzt1e"
+    },
+    {
+      "num": 64,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_064.mp4",
+      "miniature": "clips/2026-12-31/enboucle_064.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "5Xw3sGfjUUs",
+      "extrait": "top5 (catch, Anyme aux cheveux roses)",
+      "duree": 34.92,
+      "effet": "aucun",
+      "hook": "Faux muscles. Vrai ring.",
+      "titre": "Anyme au catch : faux muscles, vrai ring",
+      "voix_off": "Anyme découvre le catch, avec un faux torse et des cheveux roses.",
+      "moralite": "Moralité : torse en mousse, énergie de champion.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideo",
+        "#fun"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubevideo",
+        "#fun"
+      ],
+      "creneau": "10:00",
+      "tiktok": {
+        "zernio_post": "6b35e4cfc6d6b140f640d65a",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4d1c6d6b140f640d65f",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 65,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_065.mp4",
+      "miniature": "clips/2026-12-31/enboucle_065.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "71egLhEpC2k",
+      "extrait": "top4 (live, première clim, kaizen)",
+      "duree": 38.57,
+      "effet": "aucun",
+      "hook": "Il n'a jamais eu de clim.",
+      "titre": "Anyme et sa première clim : « c'est kaizen ici »",
+      "voix_off": "Nouvel appartement pour Anyme. Et première découverte : la clim.",
+      "moralite": "Moralité : kaizen d'abord, télécommande ensuite.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#youtubeclips",
+        "#streams"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubeclips",
+        "#streams"
+      ],
+      "creneau": "12:30",
+      "tiktok": {
+        "zernio_post": "6b35e4d1f2a9b4eb37ccc0d2",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4d39d1a19a2924ba7ea",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 67,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_067.mp4",
+      "miniature": "clips/2026-12-31/enboucle_067.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "QG5yHauQPkU",
+      "extrait": "top2 (live, polystyrène, le souffleur)",
+      "duree": 37.74,
+      "effet": "aucun",
+      "hook": "10 sacs. Puis le souffleur.",
+      "titre": "Anyme : dix sacs de polystyrène… puis le souffleur",
+      "voix_off": "Dix sacs de polystyrène dans le salon. Et Anyme veut sortir le souffleur.",
+      "moralite": "Moralité : chez lui, il neige en intérieur.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideos",
+        "#drolehumour"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubevideos",
+        "#drolehumour"
+      ],
+      "creneau": "16:30",
+      "tiktok": {
+        "zernio_post": "6b35e4d39d1a19a2924ba7f6",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4d5c6d6b140f640d679",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 68,
+      "date": "2026-12-31",
+      "file": "clips/2026-12-31/enboucle_068.mp4",
+      "miniature": "clips/2026-12-31/enboucle_068.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "twitch",
+      "twitch_vod": "2956942245",
+      "offset": 1808,
+      "twitch_clip": "TameCrispyPepperTheTarFu-tFUwZfO5pimTr5Go",
+      "duree": 44.84,
+      "effet": "aucun",
+      "hook": "Il a promis un poker face.",
+      "titre": "Anyme jure un poker face… sur son premier manège",
+      "voix_off": "Il avait promis un poker face sur chaque manège. Première attraction.",
+      "moralite": "Moralité : poker face, c'est jusqu'au démarrage.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#twitchstream",
+        "#drolehumour"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#twitchstream",
+        "#drolehumour"
+      ],
+      "creneau": "07:30",
+      "tiktok": {
+        "zernio_post": "6b35e4ccaf238bbe3a30b707",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b35e4ceaf238bbe3a30b70e",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 69,
+      "date": "2027-01-01",
+      "file": "clips/2027-01-01/enboucle_069.mp4",
+      "miniature": "clips/2027-01-01/enboucle_069.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "twitch",
+      "twitch_vod": "2967943559",
+      "offset": 21883,
+      "twitch_clip": "Anyme fin de live 25/12 (VOD du 24/12)",
+      "duree": 53.43,
+      "effet": "aucun",
+      "hook": "Année magnifique. Pas encore fier.",
+      "titre": "Anyme dit adieu à 2026… « je suis pas encore fier »",
+      "voix_off": "Dernier live de l'année. Anyme dit merci à tout le monde.",
+      "moralite": "Moralité : content de 2026. Pas encore fier.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#twitchlive",
+        "#streamers"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#twitchlive",
+        "#streamers"
+      ],
+      "creneau": "07:30",
+      "tiktok": {
+        "zernio_post": "6b37317a56d8bf102cd971fa",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b37319f56d8bf102cd972a1",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 70,
+      "date": "2027-01-01",
+      "file": "clips/2027-01-01/enboucle_070.mp4",
+      "miniature": "clips/2027-01-01/enboucle_070.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "71egLhEpC2k",
+      "extrait": "top6 (live, un million d'heures = 114 ans)",
+      "duree": 37.99,
+      "effet": "aucun",
+      "hook": "Un million d'heures de live ?",
+      "titre": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
+      "voix_off": "Twitch efface les vieux lives. Anyme fait le calcul, et ça ne colle pas.",
+      "moralite": "Moralité : un million d'heures. Même lui n'y croit pas.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubeclips",
+        "#humours"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubeclips",
+        "#humours"
+      ],
+      "creneau": "10:00",
+      "tiktok": {
+        "zernio_post": "6b37318a56d8bf102cd97231",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b3731a056d8bf102cd972ad",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 71,
+      "date": "2027-01-01",
+      "file": "clips/2027-01-01/enboucle_071.mp4",
+      "miniature": "clips/2027-01-01/enboucle_071.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "twitch",
+      "twitch_vod": "2963380811",
+      "offset": 2413,
+      "twitch_clip": "FiveAnymeFou (clip 'anyme fou')",
+      "duree": 46.07,
+      "effet": "aucun",
+      "hook": "Dans 3 mois, une machine.",
+      "titre": "Anyme se met au sport : « dans trois mois, je suis une machine »",
+      "voix_off": "Anyme vient de se mettre au sport. Et il a déjà un pronostic.",
+      "moralite": "Moralité : le cardio est une option. Le pronostic, non.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymecore",
+        "#twitchclips",
+        "#fun"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#twitchclips",
+        "#fun"
+      ],
+      "creneau": "12:30",
+      "tiktok": {
+        "zernio_post": "6b37318b82c69e796df9eddd",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b3731a156d8bf102cd972b4",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 72,
+      "date": "2027-01-01",
+      "file": "clips/2027-01-01/enboucle_072.mp4",
+      "miniature": "clips/2027-01-01/enboucle_072.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "0ez3Jxq6cCc",
+      "extrait": "top4 (ski, pizza, procès de la poudreuse)",
+      "duree": 37.43,
+      "effet": "aucun",
+      "hook": "Bloqué 1 h. À cause de lui.",
+      "titre": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
+      "voix_off": "Retour du ski, pause pizza. Et déjà, le procès de la poudreuse.",
+      "moralite": "Moralité : en montagne, tout le monde skie mieux que les autres.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymeedit",
+        "#youtubevideos",
+        "#drole"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubevideos",
+        "#drole"
+      ],
+      "creneau": "16:30",
+      "tiktok": {
+        "zernio_post": "6b37318dcdefdbf55d5460ca",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b3731a3cdefdbf55d54612b",
+        "statut": "scheduled"
+      }
+    },
+    {
+      "num": 73,
+      "date": "2027-01-01",
+      "file": "clips/2027-01-01/enboucle_073.mp4",
+      "miniature": "clips/2027-01-01/enboucle_073.jpg",
+      "rubrique": "LE MOMENT",
+      "format": "raconte",
+      "source": "youtube",
+      "youtube_id": "TlmYP8BspZs",
+      "extrait": "top5 (centre équestre, Anyme et le cheval)",
+      "duree": 34.84,
+      "effet": "aucun",
+      "hook": "Jamais monté. Déjà étalon.",
+      "titre": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
+      "voix_off": "Centre équestre. Anyme n'a jamais monté à cheval. Ça ne l'empêche pas de se vanter.",
+      "moralite": "Moralité : grand étalon, jusqu'à ce que le cheval bouge.",
+      "hashtags": [
+        "#anyme023",
+        "#anyme",
+        "#anymesvideos",
+        "#youtubevideo",
+        "#drolehumour"
+      ],
+      "hashtags_youtube": [
+        "#anyme023",
+        "#youtubevideo",
+        "#drolehumour"
+      ],
+      "creneau": "18:45",
+      "tiktok": {
+        "zernio_post": "6b3761f22d03cc5a6993b1c9",
+        "statut": "scheduled",
+        "draft": false
+      },
+      "youtube": {
+        "zernio_post": "6b3761f32515e4be5cf74990",
+        "statut": "scheduled"
+      }
+    }
+  ]
 }
