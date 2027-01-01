@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T06:20:00+01:00",
- "date_label": "Jeudi 31 décembre",
+ "updated": "2027-01-01T07:00:00+01:00",
+ "date_label": "Vendredi 1er janvier",
  "alerts": [
-  "Seulement 4 clips sur 5 : trop peu de moments Twitch/YouTube où Anyme est bien visible (règle n°1) ; le 5e créneau (18:45) est libre."
+  "Seulement 4 clips sur 5 : le 5e (18:45) reste libre faute de moment où Anyme est bien visible."
  ],
  "channel": {
   "headline": [
    "EN BOUCLE : 4 clips programmés sur 5",
-   "YouTube + TikTok, 31/12 (3 YouTube + 1 Twitch)"
+   "YouTube + TikTok, 01/01 (2 YouTube + 2 Twitch)"
   ],
-  "summary": "4 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30), tous publics, mention IA cochée. Le 5e manque : sources visibles insuffisantes ; un moment Twitch déjà publié (fumée) a été écarté en doublon.",
+  "summary": "4 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30), tous publics, mention IA cochée. Le 5e manque : un clip de manoir hanté a été écarté (visage d'Anyme pas assez visible), environ 25 moments Twitch examinés.",
   "kpis": [
    {
     "platform": "TikTok",
@@ -37,61 +37,61 @@
    {
     "time": "07:30",
     "platform": "YouTube",
-    "title": "Anyme jure un poker face… sur son premier manège",
+    "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
     "status": "programmé"
    },
    {
     "time": "07:30",
     "platform": "TikTok",
-    "title": "Anyme jure un poker face… sur son premier manège",
+    "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "YouTube",
-    "title": "Anyme au catch : faux muscles, vrai ring",
+    "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
     "status": "programmé"
    },
    {
     "time": "10:00",
     "platform": "TikTok",
-    "title": "Anyme au catch : faux muscles, vrai ring",
+    "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "YouTube",
-    "title": "Anyme et sa première clim : « c'est kaizen ici »",
+    "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
     "status": "programmé"
    },
    {
     "time": "12:30",
     "platform": "TikTok",
-    "title": "Anyme et sa première clim : « c'est kaizen ici »",
+    "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "YouTube",
-    "title": "Anyme : dix sacs de polystyrène… puis le souffleur",
+    "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
     "status": "programmé"
    },
    {
     "time": "16:30",
     "platform": "TikTok",
-    "title": "Anyme : dix sacs de polystyrène… puis le souffleur",
+    "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
     "status": "programmé"
    }
   ],
   "upcoming": [
    {
     "day": "Ce soir",
-    "text": "Mac : 2 nouvelles vidéos dans sources/todo.txt (lhNyQWKHeps, 5Xw3sGfjUUs)"
+    "text": "Mac : aucune nouvelle ligne (pas de nouveauté hors jeux et musique)"
    }
   ],
   "notes": [
-   "Beaucoup d'extraits de la Release écartés : Anyme trop petit à l'image, sponsor ou QR code, contenu vulgaire ou doublon d'une scène déjà publiée.",
-   "Clips de 35 à 50 s. 3 YouTube + 2 Twitch (aucun moment Twitch assez net pour faire 2 + 3)."
+   "Clips de 37 à 53 s. 2 YouTube + 2 Twitch : peu de moments Twitch où la webcam ou le visage est net.",
+   "Les clips de jeu à petite webcam, les plans IRL où Anyme est de dos ou trop loin, et les scènes vulgaires ont été écartés."
   ]
  }
 }

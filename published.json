@@ -2557,7 +2557,16 @@
     "#twitchlive",
     "#streamers"
    ],
-   "creneau": "07:30"
+   "creneau": "07:30",
+   "tiktok": {
+    "zernio_post": "6b37317a56d8bf102cd971fa",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b37319f56d8bf102cd972a1",
+    "statut": "scheduled"
+   }
   },
   {
    "num": 70,
@@ -2587,7 +2596,16 @@
     "#youtubeclips",
     "#humours"
    ],
-   "creneau": "10:00"
+   "creneau": "10:00",
+   "tiktok": {
+    "zernio_post": "6b37318a56d8bf102cd97231",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b3731a056d8bf102cd972ad",
+    "statut": "scheduled"
+   }
   },
   {
    "num": 71,
@@ -2618,7 +2636,16 @@
     "#twitchclips",
     "#fun"
    ],
-   "creneau": "12:30"
+   "creneau": "12:30",
+   "tiktok": {
+    "zernio_post": "6b37318b82c69e796df9eddd",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b3731a156d8bf102cd972b4",
+    "statut": "scheduled"
+   }
   },
   {
    "num": 72,
@@ -2648,7 +2675,16 @@
     "#youtubevideos",
     "#drole"
    ],
-   "creneau": "16:30"
+   "creneau": "16:30",
+   "tiktok": {
+    "zernio_post": "6b37318dcdefdbf55d5460ca",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b3731a3cdefdbf55d54612b",
+    "statut": "scheduled"
+   }
   }
  ]
 }
