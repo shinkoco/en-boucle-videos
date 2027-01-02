@@ -216,3 +216,21 @@ Constat : les grosses chaînes de clips postent des dizaines de vidéos par jour
 
 ## RÉCAP COURT (Mathieu, 02/01/2027 — FAIT FOI, remplace le détail de l'étape 6 du récap)
 Le récap final est COURT : X/5 clips programmés ; pour chaque clip une ligne (créneau, durée, source, titre, lien YouTube s'il existe) ; une phrase sur la raison si moins de 5. Rien d'autre : pas de détail des moments examinés ni des écartés, pas de check-list, pas de détail technique. Mentionner seulement un vrai problème qui demande une action de Mathieu.
+
+## 2 NOUVEAUX FORMATS (Mathieu, 02/01/2027 — FAIT FOI) : COMPILATION THÉMATIQUE + RÉCAP DE LA SEMAINE
+But : avoir assez de matière sans baisser la qualité. RÈGLE N°1 inchangée (on voit Anyme sur chaque moment).
+Outil : tools/make_raconte.py accepte désormais, par morceau de timeline, "src" (autre vidéo), "speech" (sous-titres de ce morceau, en temps de sa source) et "label" (étiquette « N°3 », « MARDI »…).
+
+### A. COMPILATION THÉMATIQUE — 1 par jour (remplace 1 des 5 clips classiques, créneau 16:30)
+- 4 ou 5 mini-moments de 7 à 12 s chacun, tous sur UN thème précis et drôle : « Anyme face à la peur », « Anyme et la mauvaise foi », « Anyme perd ses nerfs », « Anyme en cuisine », « Les réactions d'Anyme aux cadeaux »… Format « TOP » : du N°4/N°3 au N°1 (le plus fort en dernier), label par morceau.
+- Matière : les moments trop courts pour un clip seul, les passages secondaires des extraits YouTube et des VOD Twitch, et AUSSI des moments déjà publiés (le format est différent ; jamais plus de 2 moments déjà publiés par compilation).
+- Voix off : 1 phrase d'intro (le thème), rien entre les moments (juste le label), moralité punchy à la fin. Chaque moment garde sa chute et ses sous-titres.
+- Durée 45 à 58 s. Accroche = le thème en tension (« Il ne perd JAMAIS… presque »). Titre : « Anyme : top 4 de ses pires mauvaises fois ».
+- published.json : "format": "compilation", "moments": [{source, id ou vod, début, fin}], pour ne jamais refaire la même compilation ; un thème ne revient pas avant 14 jours.
+
+### B. RÉCAP DE LA SEMAINE — le DIMANCHE (en plus de la compilation, remplace 1 autre clip classique, créneau 18:45)
+- Les 5 meilleurs moments des 7 derniers jours (les clips EN BOUCLE qui ont le plus de vues cette semaine, via Zernio / analytics si disponible, sinon ceux choisis comme les plus forts), 8 à 11 s chacun, label par jour (« LUNDI », « MERCREDI »…) ou par rang.
+- Accroche : « Sa semaine en 50 secondes ». Titre : « Anyme : sa semaine la plus folle (du 29/12 au 04/01) » avec les vraies dates. Moralité punchy.
+- published.json : "format": "recap", "semaine": "AAAA-Www".
+
+Répartition : lundi à samedi = 4 clips classiques + 1 compilation ; dimanche = 3 clips classiques + 1 compilation + 1 récap. Si une compilation ou un récap n'atteint pas le niveau (moins de 4 bons moments), on met un clip classique à la place.

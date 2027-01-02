@@ -12,6 +12,10 @@ Fiche JSON :
   "speech": [[8.1, 10.2, "Non mais les gars, c'est pas *prévu*"]],   # en temps source
   "end_vo": "vo/A2.wav", "end_vocap": "texte", "end_secs": 2.5
 }
+COMPILATION / RÉCAP (02/01/2027) : chaque morceau peut avoir sa propre source et ses propres sous-titres :
+  {"clip": [12, 20], "src": "autre.mp4", "speech": [[12.5, 14, "texte"]], "label": "N°3"}
+  "src" absent = source principale ; "speech" du morceau en temps de SA source (sinon "speech" global si même source) ;
+  "label" = petite étiquette vert acide sous le bandeau-titre pendant tout le morceau (ex. « N°2 », « MARDI »).
 Pas de badge EN BOUCLE pendant le clip : la signature n'apparaît que sur la carte de fin.
 """
 import json, os, subprocess, sys, tempfile
@@ -108,10 +112,25 @@ def main(spec_path, out):
     caps = []
     for i, (a, b, txt) in enumerate(spec.get("speech", [])):
         M.caption_png(txt, P(f"c{i}.png")); caps.append((P(f"c{i}.png"), a, b))
+    caps_main = caps
     parts, elapsed, last_keys = [], 0.0, [(0, cx)]
+    main_src = src
     for i, seg in enumerate(spec["timeline"]):
         a, b = seg["clip"]; sp = seg.get("speed", 1.0); vo = seg.get("vo")
+        src = A(seg["src"]) if seg.get("src") else main_src
+        if "speech" in seg:
+            caps = []
+            for k, (ca, cbb, txt) in enumerate(seg["speech"]):
+                M.caption_png(txt, P(f"c{i}_{k}.png")); caps.append((P(f"c{i}_{k}.png"), ca, cbb))
+        elif src != main_src:
+            caps = []
+        else:
+            caps = caps_main
         L = []
+        if seg.get("label"):
+            im = M.canvas(); d = ImageDraw.Draw(im)
+            M.band_text(d, M.SAFE_L, M.SAFE_T + 70, seg["label"], M.font("Unbounded", 44, 900), INK, LIME, M.SAFE_R - M.SAFE_L, 64)
+            im.save(P(f"lab{i}.png")); L.append((P(f"lab{i}.png"), 0, b - a))
         if elapsed < hs:  # accroche au tout début, puis bandeau-titre discret
             L.append((P("hook.png"), 0, min(b - a, (hs - elapsed) * sp)))
             L.append((P("title.png"), min(b - a, (hs - elapsed) * sp), b - a))
