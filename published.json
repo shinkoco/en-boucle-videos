@@ -2751,10 +2751,20 @@
     "#twitchclips",
     "#humour"
    ],
-   "creneau": "10:00",
+   "creneau": "07:30",
    "twitch_vod": "2966140973",
    "offset": 10283,
-   "twitch_clip": "AmazingChillyPeppermintBigBrother-BjBq-CQT18dLzt1e"
+   "twitch_clip": "AmazingChillyPeppermintBigBrother-BjBq-CQT18dLzt1e",
+   "legende_tiktok": "voir Zernio",
+   "tiktok": {
+    "zernio_post": "6b388821c37cd56424bd753b",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b388822c37cd56424bd7543",
+    "statut": "scheduled"
+   }
   },
   {
    "num": 75,
@@ -2782,9 +2792,19 @@
     "#youtubeclips",
     "#streams"
    ],
-   "creneau": "12:30",
+   "creneau": "10:00",
    "youtube_id": "71egLhEpC2k",
-   "extrait": "top1 (live, extincteur CO2)"
+   "extrait": "top1 (live, extincteur CO2)",
+   "legende_tiktok": "voir Zernio",
+   "tiktok": {
+    "zernio_post": "6b388831c37cd56424bd757d",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b388832d17ea733eedc5d43",
+    "statut": "scheduled"
+   }
   },
   {
    "num": 76,
@@ -2812,9 +2832,19 @@
     "#youtubevideos",
     "#drole"
    ],
-   "creneau": "16:30",
+   "creneau": "12:30",
    "youtube_id": "ePFZI5xOPf0",
-   "extrait": "top3 (maison, infrarouge, la porte)"
+   "extrait": "top3 (maison, infrarouge, la porte)",
+   "legende_tiktok": "voir Zernio",
+   "tiktok": {
+    "zernio_post": "6b388833d17ea733eedc5d48",
+    "statut": "scheduled",
+    "draft": false
+   },
+   "youtube": {
+    "zernio_post": "6b3888347d04850d344dded0",
+    "statut": "scheduled"
+   }
   }
  ]
 }

@@ -1,18 +1,20 @@
 {
-  "updated": "2027-01-01T07:00:00+01:00",
-  "date_label": "Vendredi 1er janvier",
-  "alerts": [],
+  "updated": "2027-01-02T06:20:00+01:00",
+  "date_label": "Samedi 2 janvier",
+  "alerts": [
+    "Seulement 3 clips sur 5 : sources insuffisantes (voir récap)."
+  ],
   "channel": {
     "headline": [
-      "EN BOUCLE : 5 clips programmés sur 5",
-      "YouTube + TikTok, 01/01 (3 YouTube + 2 Twitch)"
+      "EN BOUCLE : 3 clips programmés (objectif 5)",
+      "YouTube + TikTok, 02/01 (1 Twitch + 2 YouTube) — pénurie de bons moments"
     ],
-    "summary": "5 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30, 16:30, 18:45), tous publics, mention IA cochée. Environ 25 moments Twitch examinés : peu exploitables (webcam petite, Anyme de dos ou scènes vulgaires).",
+    "summary": "3 clips programmés sur YouTube et TikTok (07:30, 10:00, 12:30), publics, mention IA cochée. Environ 20 moments Twitch et 20 extraits de la Release examinés : beaucoup de webcams minuscules, Anyme masqué (casque, masque, ski) ou contenu sponsorisé. 2 clips refusés (visage absent de la 1re image).",
     "kpis": [
       {
         "platform": "TikTok",
         "label": "Vidéos programmées",
-        "detail": "5 publiques, créneaux auto",
+        "detail": "3 publiques, créneaux auto",
         "value": null,
         "unit": "vues",
         "bar": 0
@@ -20,7 +22,7 @@
       {
         "platform": "YouTube",
         "label": "Shorts programmés",
-        "detail": "5 publiques, créneaux auto",
+        "detail": "3 publiques, créneaux auto",
         "value": null,
         "unit": "vues",
         "bar": 0
@@ -34,62 +36,20 @@
     "today": [
       {
         "time": "07:30",
-        "platform": "YouTube",
-        "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
-        "status": "programmé"
-      },
-      {
-        "time": "07:30",
-        "platform": "TikTok",
-        "title": "Anyme dit adieu à 2026… « je suis pas encore fier »",
+        "platform": "YouTube + TikTok",
+        "title": "Anyme fait visiter 9 m² : vue tour Eiffel… de loin",
         "status": "programmé"
       },
       {
         "time": "10:00",
-        "platform": "YouTube",
-        "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
-        "status": "programmé"
-      },
-      {
-        "time": "10:00",
-        "platform": "TikTok",
-        "title": "Anyme fait le calcul : un million d'heures de live, ça fait 114 ans",
+        "platform": "YouTube + TikTok",
+        "title": "Anyme teste un extincteur CO2 dans sa chambre… et panique",
         "status": "programmé"
       },
       {
         "time": "12:30",
-        "platform": "YouTube",
-        "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
-        "status": "programmé"
-      },
-      {
-        "time": "12:30",
-        "platform": "TikTok",
-        "title": "Anyme se met au sport : « dans trois mois, je suis une machine »",
-        "status": "programmé"
-      },
-      {
-        "time": "16:30",
-        "platform": "YouTube",
-        "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
-        "status": "programmé"
-      },
-      {
-        "time": "16:30",
-        "platform": "TikTok",
-        "title": "Anyme et ses potes bloqués 1 h dans la poudreuse… la faute à qui ?",
-        "status": "programmé"
-      },
-      {
-        "time": "18:45",
-        "platform": "YouTube",
-        "title": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
-        "status": "programmé"
-      },
-      {
-        "time": "18:45",
-        "platform": "TikTok",
-        "title": "Anyme n'a jamais monté à cheval… mais il se dit déjà étalon",
+        "platform": "YouTube + TikTok",
+        "title": "Anyme refuse d'ouvrir la porte… puis se prend pour le monstre",
         "status": "programmé"
       }
     ],
