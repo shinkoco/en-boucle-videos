@@ -212,3 +212,7 @@ Constat : les grosses chaînes de clips postent des dizaines de vidéos par jour
 4. Twitch peut fournir PLUS de la moitié des clips si YouTube manque (et inversement) : 5 clips visés.
 5. 4 CLIPS ACCEPTÉS les jours de vraie pénurie (Mathieu, 31/12) : mieux vaut 4 bons clips qu'un 5e moyen, à condition d'avoir réellement examiné au moins 15 moments Twitch + toute la Release. Le récap dit combien de moments ont été examinés et pourquoi le 5e manque.
 6. Sources YouTube du Mac : la tâche ajoute jusqu'à 8 lignes par jour dans sources/todo.txt (au lieu de 4).
+
+
+## RÉCAP COURT (Mathieu, 02/01/2027 — FAIT FOI, remplace le détail de l'étape 6 du récap)
+Le récap final est COURT : X/5 clips programmés ; pour chaque clip une ligne (créneau, durée, source, titre, lien YouTube s'il existe) ; une phrase sur la raison si moins de 5. Rien d'autre : pas de détail des moments examinés ni des écartés, pas de check-list, pas de détail technique. Mentionner seulement un vrai problème qui demande une action de Mathieu.
