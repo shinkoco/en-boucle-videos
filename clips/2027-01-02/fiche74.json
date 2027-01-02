@@ -1,0 +1,174 @@
+{
+ "src": "/tmp/tw/2966140973_10283.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 74,
+ "rubrique": "LE MOMENT",
+ "hook": "Vue tour Eiffel. De loin.",
+ "title": "ANYME FAIT VISITER 9 M²",
+ "speech": [
+  [
+   51.88,
+   54.5,
+   "Nous sommes sur un *logement* Crous,"
+  ],
+  [
+   55.84,
+   57.42,
+   "9 mètres *carrés*,"
+  ],
+  [
+   57.54,
+   60.22,
+   "d'une *valeur* de 250"
+  ],
+  [
+   60.24,
+   62.24,
+   "000 *euros* net,"
+  ],
+  [
+   69.68,
+   71.22,
+   "Nous sommes sur un *logement* 9"
+  ],
+  [
+   71.24,
+   73.32,
+   "mètres carrés, entrée *directement*,"
+  ],
+  [
+   73.54,
+   75.0,
+   "vue sur la Tour *Eiffel*."
+  ],
+  [
+   75.46,
+   76.14,
+   "*Enfin* de loin,"
+  ],
+  [
+   76.9,
+   77.44,
+   "*évidemment*."
+  ],
+  [
+   77.98,
+   78.8,
+   "*Tapis* au sol,"
+  ],
+  [
+   79.96,
+   81.14,
+   "500 *euros* de plus."
+  ],
+  [
+   81.88,
+   83.16,
+   "On a *l'entrée* juste ici,"
+  ],
+  [
+   83.46,
+   86.26,
+   "on a une chambre à *coucher*,"
+  ],
+  [
+   86.72,
+   89.44,
+   "tapis et canapés *dépliables* qui"
+  ],
+  [
+   89.46,
+   91.0,
+   "se *déplient* sur le balcon de"
+  ],
+  [
+   91.02,
+   91.54,
+   "*l'autre* voisin."
+  ],
+  [
+   91.98,
+   93.4,
+   "C'est un peu *contorsionnisme*,"
+  ],
+  [
+   93.42,
+   94.24,
+   "mais *quand* on va à la"
+  ],
+  [
+   95.12,
+   95.94,
+   "on perd des *concessions*."
+  ],
+  [
+   106.62,
+   107.4,
+   "Et *attention*, il y a une"
+  ],
+  [
+   107.42,
+   109.08,
+   "*option* qui est très sympa,"
+  ],
+  [
+   109.2,
+   110.16,
+   "c'est une option que *j'adore* sur"
+  ],
+  [
+   110.18,
+   110.84,
+   "ce *logement*."
+  ],
+  [
+   111.08,
+   113.24,
+   "Une option que *j'adore*,"
+  ],
+  [
+   113.74,
+   114.94,
+   "c'est que *directement*,"
+  ],
+  [
+   115.92,
+   116.86,
+   "il y a *l'option* chicha."
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    51.8,
+    62.0
+   ],
+   "vo": "/tmp/vo/a1.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Anyme joue l'agent immobilier. Au programme : un logement étudiant de neuf mètres carrés."
+  },
+  {
+   "clip": [
+    69.5,
+    81.2
+   ]
+  },
+  {
+   "clip": [
+    81.6,
+    96.1
+   ]
+  },
+  {
+   "clip": [
+    106.5,
+    116.8
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f1.wav",
+ "end_vocap": "Moralité : neuf mètres carrés, tapis en option.",
+ "end_secs": 2.5
+}

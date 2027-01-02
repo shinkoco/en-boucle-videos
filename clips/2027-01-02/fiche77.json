@@ -1,0 +1,134 @@
+{
+ "src": "/tmp/tw/2956942245_5034.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 77,
+ "rubrique": "LE MOMENT",
+ "hook": "Pardon. Pardon. Encore pardon.",
+ "title": "ANYME SUR LA GLACE",
+ "speech": [
+  [
+   39.46,
+   40.28,
+   "Il est fou,"
+  ],
+  [
+   40.36,
+   42.24,
+   "ce mec!"
+  ],
+  [
+   42.26,
+   43.1,
+   "Tu vas tuer *quelqu'un*!"
+  ],
+  [
+   43.12,
+   45.14,
+   "*Désolé*, désolé!"
+  ],
+  [
+   45.16,
+   45.86,
+   "Ça fait *trois* fois que je"
+  ],
+  [
+   45.88,
+   46.22,
+   "fais la *gaffe*,"
+  ],
+  [
+   46.24,
+   48.58,
+   "*trois* fois que j'ai..."
+  ],
+  [
+   58.68,
+   59.86,
+   "Ne me fais pas *tomber*,"
+  ],
+  [
+   60.06,
+   62.58,
+   "Vas-y, vas-y!"
+  ],
+  [
+   63.28,
+   64.84,
+   "On est dans le même *quart*!"
+  ],
+  [
+   72.64,
+   74.14,
+   "Tu ne me *donnes* pas envie"
+  ],
+  [
+   74.16,
+   76.1,
+   "de *sauter*, là!"
+  ],
+  [
+   77.8,
+   79.76,
+   "Tu vas me *balayer*?"
+  ],
+  [
+   79.78,
+   80.5,
+   "Tu voulais me *balayer*,"
+  ],
+  [
+   80.52,
+   81.62,
+   "sale bête?"
+  ],
+  [
+   81.64,
+   82.58,
+   "*Pardon*,"
+  ],
+  [
+   87.94,
+   89.96,
+   "Où ça?"
+  ],
+  [
+   89.98,
+   90.64,
+   "Vas-y, on est en"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    39.4,
+    48.8
+   ],
+   "vo": "/tmp/vo/d1.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Anyme sur la patinoire. Il fonce, il s'excuse, il refonce."
+  },
+  {
+   "clip": [
+    58.4,
+    64.6
+   ]
+  },
+  {
+   "clip": [
+    72.4,
+    83.4
+   ]
+  },
+  {
+   "clip": [
+    87.8,
+    91.0
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f4.wav",
+ "end_vocap": "Moralité : zéro chute. Beaucoup d'excuses.",
+ "end_secs": 2.5
+}

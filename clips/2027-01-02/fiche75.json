@@ -1,0 +1,199 @@
+{
+ "src": "/tmp/yt/71egLhEpC2k_top1.mp4",
+ "crop_x": 0.5,
+ "track": true,
+ "num": 75,
+ "rubrique": "LE MOMENT",
+ "hook": "Test d'extincteur. Il panique.",
+ "title": "ANYME ET L'EXTINCTEUR CO2",
+ "speech": [
+  [
+   21.96,
+   22.68,
+   "a un autre *derrière*,"
+  ],
+  [
+   22.74,
+   23.44,
+   "ouais mais *celui-là* il fait de"
+  ],
+  [
+   23.46,
+   24.4,
+   "la *mousse*, c'est à dire si"
+  ],
+  [
+   24.42,
+   24.88,
+   "j'en ai je"
+  ],
+  [
+   26.54,
+   28.1,
+   "ah oui c'est déjà *foutu*,"
+  ],
+  [
+   28.12,
+   29.12,
+   "fais *gaffe* c'est au CO2,"
+  ],
+  [
+   29.22,
+   30.34,
+   "donc là y'a plus *d'oxygène* là,"
+  ],
+  [
+   30.36,
+   31.16,
+   "ah on peut *mourir*,"
+  ],
+  [
+   31.46,
+   32.74,
+   "genre là y'a plus assez *d'oxygène*,"
+  ],
+  [
+   32.76,
+   33.28,
+   "je vais *mourir*,"
+  ],
+  [
+   33.3,
+   34.06,
+   "mais les gars *arrêtez* de dire"
+  ],
+  [
+   34.08,
+   35.08,
+   "des *conneries*, c'est pas parce que"
+  ],
+  [
+   35.1,
+   36.66,
+   "j'ai mis un *extincteur* au CO2"
+  ],
+  [
+   36.68,
+   37.76,
+   "que là y'a plus *d'oxygène*,"
+  ],
+  [
+   55.76,
+   57.08,
+   "ah tu peux *t'intoxiquer*,"
+  ],
+  [
+   57.4,
+   58.74,
+   "merde, faut tout *ouvrir*,"
+  ],
+  [
+   58.88,
+   59.74,
+   "arrête de *mentir*,"
+  ],
+  [
+   59.8,
+   60.48,
+   "mais *comment* on sait que c'est"
+  ],
+  [
+   60.5,
+   61.62,
+   "bon, mais je vais *hurler* dans"
+  ],
+  [
+   61.64,
+   63.0,
+   "la rue, oh le con,"
+  ],
+  [
+   73.32,
+   75.06,
+   "*Ouvrez* tout, il faut faire sortir"
+  ],
+  [
+   75.08,
+   76.36,
+   "le, en fait on va *mourir*"
+  ],
+  [
+   76.38,
+   77.68,
+   "là, on va *vraiment* mourir,"
+  ],
+  [
+   77.8,
+   78.3,
+   "bah en fait si on,"
+  ],
+  [
+   78.32,
+   78.94,
+   "eh les gars,"
+  ],
+  [
+   79.12,
+   80.28,
+   "si on *s'intoxique*,"
+  ],
+  [
+   80.44,
+   81.46,
+   "*franchement* ça va aller le coup,"
+  ],
+  [
+   81.62,
+   82.22,
+   "mais il est où le,"
+  ],
+  [
+   82.24,
+   83.18,
+   "les gars, les gars,"
+  ],
+  [
+   83.2,
+   84.26,
+   "les gars, où est le CO2,"
+  ],
+  [
+   84.4,
+   84.92,
+   "*dites* moi où il"
+  ]
+ ],
+ "timeline": [
+  {
+   "clip": [
+    21.9,
+    25.6
+   ],
+   "vo": "/tmp/vo/b1.wav",
+   "vo_at": 0.15,
+   "duck": 0.15,
+   "vocap": "Anyme teste des extincteurs. Dans sa chambre."
+  },
+  {
+   "clip": [
+    26.4,
+    37.9
+   ]
+  },
+  {
+   "clip": [
+    55.4,
+    63.0
+   ]
+  },
+  {
+   "clip": [
+    73.2,
+    85.2
+   ]
+  }
+ ],
+ "end_vo": "/tmp/vo/f2.wav",
+ "end_vocap": "Moralité : il a testé l'extincteur. Pas l'aération.",
+ "end_secs": 2.5
+}
